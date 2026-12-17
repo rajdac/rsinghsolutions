@@ -1,6 +1,6 @@
 # Media and assets
 
-Expected size (owner, 17 Dec 2026): a few ebooks and media, under 10 GB in total over the first six months.
+Expected size (owner, 17 Dec 2026): a few ebooks and media, up to 50 GB in total over the first six months.
 
 | What | Folder | On GitHub? |
 |---|---|---|
@@ -24,4 +24,4 @@ Rules
 - Use only media we own or have a licence for, and no customer faces or details without consent.
 - The private folders exist only on this Mac. Keep a second copy on an external drive or private cloud folder.
 
-When the site is live, paid files go to private object storage (M5). Site images travel inside the web image.
+When the site is live, paid files go to private object storage (M5). Site images travel inside the web image. Videos and other large media go to object storage or a video host, not the web image or Git. Choose which when the first video is needed.

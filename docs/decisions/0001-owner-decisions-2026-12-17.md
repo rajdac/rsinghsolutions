@@ -13,4 +13,4 @@ Decided by Rajeev.
 | No Supabase, Vercel or n8n Cloud | Everything self-hosted on the existing VPS |
 | Hermes Agent is a candidate for M16, not the MVP | Evaluate after launch |
 | Draft product formats: PDF for B01, B02, F01; ZIP (workflow file, setup guide, sample data) for T01, T02 | M3 and M4 build to these formats |
-| A few ebooks and media, under 10 GB over the first six months | Folders and rules are in assets/README.md; no separate media service for now |
+| A few ebooks and media, up to 50 GB over the first six months | Folders and rules are in assets/README.md; no separate media service for now |
