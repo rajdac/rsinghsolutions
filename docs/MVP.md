@@ -6,7 +6,7 @@
 - Start date: not set. Owner: Rajeev. No milestones accepted.
 - Verified 17 Dec: dependency install, preview at 375 and 1440 px, hot reload, lint, type check and build. `main` pushed to the public GitHub repo. Evidence is in the M0 file.
 - Installed: Superpowers and Playwright (Claude Code), Playwright CLI and its skill (Codex).
-- Not done: Superpowers for Codex, VPS measurements, fresh-session check in both assistants, independent review, owner acceptance.
+- Not done: Superpowers for Codex, VPS measurements, fresh-session check in Codex, independent review, owner acceptance.
 - Blockers: the local n8n 2.40.6 crashes at start because a compiled module needs a rebuild; needed by M4.
 - Next: owner adds Superpowers in the Codex app (Plugins screen).
 
