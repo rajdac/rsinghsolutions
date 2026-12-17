@@ -68,6 +68,7 @@ beginer/
 │   │   ├── README.md ............. ✅ How to trace a bug
 │   │   ├── BUG-TEMPLATE.md ....... ✅ Bug record template
 │   │   └── BUG-NNNN-*.md ......... ✅ One per bug (including BUG-0001)
+│   ├── designs/ .................. ⏳ (M1) One approved short design per new feature
 │   ├── decisions/
 │   │   └── 0001-public-repo.md ... ✅ Short decision records (public repo, Razorpay later, no Supabase)
 │   └── modules/ .................. ⏳ (after launch) one file per module
@@ -93,7 +94,8 @@ beginer/
 │       ├── rs-product/SKILL.md ... ✅ Prepare one product for a buyer test
 │       ├── rs-handoff/SKILL.md ... ✅ Update Current for the other assistant
 │       ├── rs-architect/SKILL.md . ✅ Architecture decisions within our stack
-│       └── rs-milestone/SKILL.md . ✅ Save, publish, close and recover milestones
+│       ├── rs-milestone/SKILL.md . ✅ Save, publish, close and recover milestones
+│       └── rs-brainstorm/SKILL.md  ✅ Agree what to build before any code
 ├── .agents/
 │   └── skills/
 │       ├── rs-feature/SKILL.md ... ✅ Same skill for Codex
@@ -101,6 +103,7 @@ beginer/
 │       ├── rs-handoff/SKILL.md ... ✅
 │       ├── rs-architect/SKILL.md . ✅
 │       ├── rs-milestone/SKILL.md . ✅
+│       ├── rs-brainstorm/SKILL.md  ✅
 │       └── playwright-cli/ ....... ✅ (playwright-cli install --skills=agents)
 │   (Codex Superpowers is a Codex plugin, installed from its Plugins screen, outside the repo) ✅
 ├── .vscode/

@@ -82,7 +82,7 @@ Planned services: PostgreSQL 17 and Redis 7, set in compose.local.yaml. Update t
 | Claude Code + Codex | Two assistants in one folder | One builds, the other reviews; both on $20 plans |
 | Plugins: superpowers, feature-dev, frontend-design, playwright, code-review | Method, feature flow, UI quality, browser checks, PR review | Official marketplace; project scope so both sessions in this folder match |
 | Installed in M0: superpowers 7.0.2 and playwright (Claude plugins), Playwright CLI 0.1.26 (global npm) with its skill in .agents/skills | Method and browser checks | Superpowers adds a short prompt at session start; the Playwright plugin downloads its server through npx when used |
-| Project skills: rs-feature, rs-product, rs-handoff, rs-architect, rs-milestone | Repeatable project tasks | Short, shared by both assistants |
+| Project skills: rs-feature, rs-product, rs-handoff, rs-architect, rs-milestone, rs-brainstorm | Repeatable project tasks | Short, shared by both assistants |
 | Anthropic document-skills (M3), skill-creator, Vercel React and web-design skills (M1), /security-review | PDFs for ebooks, new project skills, React quality, security checks | Fill gaps the five plugins don't cover; see docs/SKILLS-GUIDE.md |
 | Karpathy coding principles (in AGENTS.md) | Think first, keep it simple, change only what's needed, verify | Read by both assistants with no plugin cost; the Claude plugin version is optional |
 | ccusage | See plan usage | Keeps the $20 plans in budget |

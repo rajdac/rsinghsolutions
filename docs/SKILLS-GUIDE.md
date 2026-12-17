@@ -13,14 +13,14 @@ Install a plugin or skill only when the current milestone needs it, and ask the 
 | M3 | Anthropic document-skills |
 | Later | See the S1 backlog in ROADMAP.md |
 
-Project skills (rs-feature, rs-product, rs-handoff, rs-architect, rs-milestone) are kept in both .agents/skills and .claude/skills.
+Project skills (rs-feature, rs-product, rs-handoff, rs-architect, rs-milestone, rs-brainstorm) are kept in both .agents/skills and .claude/skills.
 
 ## Daily flow
 
 | Moment | Claude Code | Codex | Say this |
 |---|---|---|---|
 | Start of a session | rs-handoff (read side) | rs-handoff | "Read Current in docs/MVP.md and tell me the next step." |
-| New idea or unclear feature | Superpowers brainstorming, in "grill me" style | same | "Brainstorm W03 and grill me: one question at a time until nothing is unclear." |
+| New idea or unclear feature | rs-brainstorm | rs-brainstorm | "Use rs-brainstorm for W03." Add "one question at a time" if you prefer. |
 | Turn it into steps | Superpowers writing-plans | Superpowers writing-plans | "Write a plan for W03 with a check for each step." |
 | Decide where code goes, a new service, a data model | rs-architect | rs-architect | "Use rs-architect: where should order state live?" |
 | Build one feature | feature-dev, or rs-feature | rs-feature | "Use rs-feature for W01." |
@@ -99,7 +99,7 @@ From [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketings
 
 Install example: `npx skills add coreyhaines31/marketingskills --skill copywriting cro`. Review each SKILL.md first. Truthful copy only: no fake testimonials or invented results.
 
-Reviewed, not installed: mattpocock/skills. Its useful ideas are folded in instead of installing a second method next to Superpowers: "grill me" questioning (brainstorming row), testing at agreed seams (TDD row and rs-feature), and a shared glossary (docs/GLOSSARY.md). The full pack is in the S1 backlog.
+Reviewed, not installed: mattpocock/skills. Its useful ideas are folded in instead of installing a second method next to Superpowers: "grill me" questioning, glossary checks and throwaway prototypes (rs-brainstorm, which combines them with Superpowers brainstorming), testing at agreed seams (TDD row and rs-feature), and a shared glossary (docs/GLOSSARY.md). The full pack is in the S1 backlog.
 
 Reviewed, not installed: the third-party senior-architect skill (alirezarezvani/claude-skills, MIT). It is generic and recommends tools we ruled out, so rs-architect replaces it.
 

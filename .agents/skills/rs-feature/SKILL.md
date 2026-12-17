@@ -7,7 +7,7 @@ Read Current and the matching check in docs/FEATURES.md. Inspect status and agre
 
 ## New or unfamiliar work
 
-1. Brainstorm with the owner before any code (Superpowers brainstorming). Ask one question at a time, check current official documentation, and compare at most two options with their costs and risks. Use rs-architect if a service, dependency, data model or boundary is involved.
+1. Use rs-brainstorm with the owner before any code, until they approve a short design.
 2. Read "Lessons" in the earlier milestone files and the related docs/bugs/ records. Say which ones apply.
 3. Write a short plan with a check for each step, and get the owner's approval. If something is uncertain, try it first in a small throwaway test outside the main code.
 4. Build in small steps on a branch, with a test or visible result for each.

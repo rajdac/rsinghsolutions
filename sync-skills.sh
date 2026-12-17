@@ -1,6 +1,6 @@
 #!/bin/sh
 set -eu
-for skill in rs-feature rs-product rs-handoff rs-architect rs-milestone; do
+for skill in rs-feature rs-product rs-handoff rs-architect rs-milestone rs-brainstorm; do
   src=".agents/skills/$skill/SKILL.md"
   dest=".claude/skills/$skill/SKILL.md"
   test -f "$src"
