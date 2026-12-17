@@ -8,7 +8,7 @@ This repository is public. Never commit secrets, `.env` files, customer data, pa
 
 - Node 26 (see `.nvmrc`) and pnpm 12.29.0 (pinned in `package.json`)
 - Docker Desktop with Compose, for local Postgres, Redis and Mailpit
-- Optional: the local n8n at http://localhost:5678
+- Optional until M4: the local n8n at http://localhost:5678 (needs a rebuild, see docs/MVP.md)
 
 ## First run
 
@@ -49,7 +49,7 @@ pnpm build
 git diff --staged                  # look for secrets and paid files
 ```
 
-Commands here are recorded as they are verified in M0. Anything not yet verified is marked in docs/MVP.md.
+Install, preview, lint, typecheck and build were verified on 17 Dec 2026. The Docker Compose file is valid, but its services have not been started yet.
 
 ## Where things are
 

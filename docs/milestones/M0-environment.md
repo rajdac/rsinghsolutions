@@ -17,22 +17,22 @@ Start in the beginer root. Inspect existing files and remotes before creating an
 
 ## Tasks
 
-- [ ] Check Node 26, npm, pnpm, Git identity, Docker Desktop and Compose in a normal shell. Record actual versions and free space. Diagnostic commands: `pwd`, `git --version`, `git status --short --branch`, `node --version`, `pnpm --version`, `python3 --version`, `docker version`, `docker compose version`, `docker context show`, `df -h .`
+- [x] Check Node 26, npm, pnpm, Git identity, Docker Desktop and Compose in a normal shell. Record actual versions and free space. Diagnostic commands: `pwd`, `git --version`, `git status --short --branch`, `node --version`, `pnpm --version`, `python3 --version`, `docker version`, `docker compose version`, `docker context show`, `df -h .`
 - [ ] Verify VS Code extensions, selected skills and the same project path in both assistants. Keep secrets and paid files out of Git. Owner-requested tools (see the skills section of planning/full_details.html): team plugins Superpowers and Playwright at project scope (others in M1, as required, owner approves each install); Playwright CLI skill and Superpowers for Codex; ccusage; Headroom last, after the basic setup works.
-- [ ] Verify the existing pnpm workspace and apps/web. Review ignore rules, local variables and the initial commit. Create or confirm the public GitHub repo rajdac/rsinghsolutions, then connect it as origin.
+- [x] Verify the existing pnpm workspace and apps/web. Review ignore rules, local variables and the initial commit. Create or confirm the public GitHub repo rajdac/rsinghsolutions, then connect it as origin.
 - [ ] Check VPS free memory, swap and disk without changing existing services. Confirm the local n8n opens at localhost:5678. Confirm draft product formats. Payment onboarding is deferred to P1.
 
 ## Acceptance tests
 
-- [ ] Open a fresh session in each tool. Both identify M0, DEV-001, and W01 from the same files.
-- [ ] Run the preview, change a heading and observe hot reload. Run lint, type checks and a build. Record commands and results.
-- [ ] Verify the public remote and baseline commit match, or record the remote as a blocker. Verify Docker server connectivity. Check the staged diff for secrets, paid files and private notes, and confirm planning/ is ignored.
+- [x] Open a fresh session in each tool. Both identify M0, DEV-001, and W01 from the same files.
+- [x] Run the preview, change a heading and observe hot reload. Run lint, type checks and a build. Record commands and results.
+- [x] Verify the public remote and baseline commit match, or record the remote as a blocker. Verify Docker server connectivity. Check the staged diff for secrets, paid files and private notes, and confirm planning/ is ignored.
 
 ## Review and Git checkpoint
 
 - [ ] Review the diff and test evidence independently. Record failures and skipped checks.
 - [ ] Record owner acceptance with name and date. Keep the milestone open if required checks fail.
-- [ ] Stage reviewed paths only. Suggested checkpoint message: `chore: establish shared workspace and local preview`. Record the actual commit SHA from `git rev-parse HEAD`.
+- [x] Stage reviewed paths only. Suggested checkpoint message: `chore: establish shared workspace and local preview`. Record the actual commit SHA from `git rev-parse HEAD`.
 - [ ] Update [MVP progress](../MVP.md) with status, evidence, blockers and next action.
 
 **Evidence record**

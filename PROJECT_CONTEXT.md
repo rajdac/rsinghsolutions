@@ -12,8 +12,8 @@ The owner also wants hands-on experience developing, deploying and supporting th
 |---|---|
 | Workspace | Develop on the owner's Mac (Intel, 16 GB RAM) in the `beginer` folder. The name stays. |
 | Assistants | Claude Code and Codex both work in this same folder, one writer per file. Both are on entry plans, so keep sessions short and context small. |
-| Local tools | Node 26, pnpm (version pinned in package.json), Git, Docker 29.10.2. A local n8n is installed on the Mac. |
-| Repository | `rajdac/rsinghsolutions` on GitHub, **public** (free plan). Not yet connected to this folder. See "Public repository rules" below. |
+| Local tools | Node 26, pnpm (version pinned in package.json), Git, GitHub CLI, Docker 29.10.2. A local n8n is installed on the Mac but needs a rebuild before it starts. |
+| Repository | `rajdac/rsinghsolutions` on GitHub, **public** (free plan). Connected to this folder as `origin`. See "Public repository rules" below. |
 | VPS | Bluehost Ubuntu 24.04, 4 vCPU, 8 GB RAM, 200 GB, reachable. Runs Docker, Coolify, n8n (live, with its own PostgreSQL) and Ollama (llama3.2:3b). Measure free memory before adding workloads. Preserve existing services. |
 | Domain | rsinghsolutions.com is active but serves no site yet. DNS is on Cloudflare. |
 | Payments | Razorpay is deferred until after the development MVP (stage P1). No payment onboarding before then. |
@@ -39,7 +39,7 @@ The root holds only project files. All planning material lives in `planning/`, w
 | Tool | Use |
 |---|---|
 | Claude Code plugins (project scope, `.claude/settings.json`) | superpowers and playwright from `claude-plugins-official`, installed 17 Dec. feature-dev, frontend-design and code-review follow in M1. |
-| Codex | Superpowers skills and the Playwright CLI skill in `.agents/skills`; built-in `/review` |
+| Codex | Superpowers (Codex plugin) and the Playwright CLI skill in `.agents/skills`; built-in `/review` |
 | Project skills | rs-feature, rs-product, rs-handoff, rs-architect in both `.claude/skills` and `.agents/skills` |
 | Usage and context | `npx ccusage@latest` and `npx @ccusage/codex@latest`; Headroom only after the basic setup works |
 | Not needed now | Hermes Agent (candidate for M16); "antai" skill awaiting owner clarification |
@@ -48,7 +48,7 @@ One assistant builds, the other reviews. Tools, versions and reasons are in [doc
 
 ## Current status (17 December 2026)
 
-Planning is complete and M0 is in progress. The workspace, Next.js scaffold, ignore rules, starter docs and plugin settings exist. Still to do in M0: rerun `pnpm install` (the first install was interrupted), verify the preview, lint and build, initialise Git and connect the public repo, install the plugins and skills, and create the `.env` files. Check [docs/MVP.md](docs/MVP.md) for the live status.
+Planning is complete and M0 is in progress. The workspace, Next.js scaffold, ignore rules, starter docs and plugin settings exist. The site installs, previews, lints and builds, the public repo is connected, the M0 tools are installed, and both assistants pass the fresh-session check. Still to do in M0: VPS measurements, independent review and owner acceptance. Check [docs/MVP.md](docs/MVP.md) for the live status.
 
 ## How to resume with Claude Code or Codex
 
