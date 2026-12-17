@@ -1,6 +1,6 @@
 ---
 name: rs-brainstorm
-description: Work out what to build with the owner before any code. Use for a new feature, page, product, automation, service or any area the RSingh Solutions project has not tried before, or when the owner says brainstorm or grill me. Use this instead of superpowers:brainstorming in this project.
+description: Work out what to build with the owner before any code. Use for a new feature, page, product, automation, service or any area the RSingh Solutions project has not tried before, when the same functionality keeps being reworked, or when the owner says brainstorm or grill me. Use this instead of superpowers:brainstorming in this project.
 ---
 
 The goal is a shared understanding and a short design the owner has approved. No product code, installs or scaffolding before that. Small clear fixes skip this skill.
@@ -42,6 +42,15 @@ Save it as docs/designs/<ID>-<name>.md, one page where possible: why, what succe
 Reread it as a builder who missed the conversation and close the gaps. Then ask the owner to approve the document itself. A yes to an earlier idea is not approval of the design.
 
 Add a docs/decisions/ record only when the choice is hard to reverse, would surprise a later reader and had a real alternative.
+
+## When work keeps going round
+
+Use this at the third round of changes to the same functionality, counting earlier sessions shown in git log and docs/log/. Small planned steps that each move forward do not count.
+
+1. Tell the owner in one or two lines what keeps changing, and suggest stepping back. If they prefer to continue, continue.
+2. List what each round changed and why it did not settle.
+3. Find the cause. A bug that returns needs Superpowers systematic-debugging. An unclear goal needs the question rounds above. A design that no longer fits needs rs-architect. Work that has outgrown one page needs "Large projects" below.
+4. Agree what "done" looks like with a check, update the design, then continue. Record the lesson.
 
 ## Large projects
 

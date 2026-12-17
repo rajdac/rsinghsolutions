@@ -32,6 +32,7 @@ Karpathy-inspired guidelines, github.com/forrestchang/andrej-karpathy-skills:
 The owner wants the code, architecture and process to get better with each milestone.
 
 - For a new feature or an area the project has not tried before, follow "New or unfamiliar work" in the rs-feature skill: brainstorm (with rs-brainstorm, not superpowers:brainstorming), plan, build with past lessons, review. Small fixes can skip the brainstorm.
+- If the same functionality is being changed for the third time without settling, pause and tell the owner. Then follow "When work keeps going round" in rs-brainstorm.
 - When something goes wrong or a review finds a problem, fix it, then add the lesson to the skill, test or doc that would have caught it.
 - Improve code in the area you are working on when it helps the task. Propose larger changes separately, with the reason and cost, and put them in the S1 backlog in docs/ROADMAP.md if they can wait.
 - Explain what was learned to the owner in plain words.
