@@ -70,9 +70,9 @@ Planned services: PostgreSQL 17 and Redis 7, set in compose.local.yaml. Update t
 | GitHub access | GitHub CLI (gh) 2.108.0, via Homebrew | Sign in, push, pull requests from the terminal | Official tool; keeps the sign-in in the Mac keychain | M0 |
 | CI | GitHub Actions | Lint, test, build, publish image | Free for public repos; builds off the 8 GB VPS | M2 |
 | Images | Docker + GHCR (private package) | Package the site for deployment | Same tested image goes to staging and live | M2 |
-| Deploy | Coolify on the Bluehost VPS | Run staging and live containers | Already installed; manual digest promotion and easy rollback | M2 |
+| Deploy | Coolify on the VPS | Run staging and live containers | Already installed; manual digest promotion and easy rollback | M2 |
 | DNS and TLS | Cloudflare | Domain, HTTPS, protection | Domain already on Cloudflare | M2 |
-| Private admin | Tailscale | SSH, Coolify and DB access | Keeps admin tools off the public internet | M2 |
+| Private admin | Private network access | SSH, Coolify and DB access | Keeps admin tools off the public internet | M2 |
 | Local services | Docker Compose (compose.local.yaml) | Postgres, Redis, Mailpit on the Mac | Same services as the VPS, bound to localhost only | M0–M5 |
 
 ## Development team

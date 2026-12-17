@@ -222,12 +222,13 @@ beginer/
 │   └── dependabot.yml ............ ⏳ (M2) Dependency updates
 │
 │ ── Local only, never in Git 🔒 ───────────────────────────────────────────
-├── planning/ ...................... ✅🔒 All planning material, local only
+├── planning/ ...................... ✅ Plan and handbooks, public; archive/ 🔒 local only
 │   ├── README.md ................. ✅ What each file is
 │   ├── full_details.html ......... ✅ Master plan (update this one)
 │   ├── RSingh-Plan-v5.html ....... ✅ Source edition of the master plan
 │   ├── RSingh-Development.html ... ✅ Development handbook
 │   ├── RSingh-Skills.html ........ ✅ Skills and plugins handbook
+│   ├── *.md ...................... ✅ Markdown copy of each HTML file above
 │   ├── RSingh-Development-Kit-v5.zip ✅ Portable snapshot
 │   └── archive/ .................. ✅ Earlier drafts
 └── node_modules/ ................. ✅🔒 pnpm store (rerun pnpm install)

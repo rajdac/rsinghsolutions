@@ -35,8 +35,18 @@ automations/personal/
 *.pdf
 *.zip
 
-# Planning documents, handbooks, ZIP kit and archive, kept on this Mac only
-/planning/
+# Planning: only these reviewed files are public. The archive and anything new stay on this Mac.
+/planning/*
+!/planning/README.md
+!/planning/full_details.html
+!/planning/RSingh-Plan-v5.html
+!/planning/RSingh-Development.html
+!/planning/RSingh-Skills.html
+!/planning/RSingh-Development-Kit-v5.zip
+!/planning/full_details.md
+!/planning/RSingh-Plan-v5.md
+!/planning/RSingh-Development.md
+!/planning/RSingh-Skills.md
 *.docx
 ~$*
 

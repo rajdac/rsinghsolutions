@@ -72,7 +72,7 @@ To look back or undo safely:
 | `git log --oneline origin/main..HEAD` | Shows commits on main that are not on GitHub yet |
 | `git restore --staged README.md` | Unpicks a file but keeps the edits |
 
-Don't use `git clean`, `git reset --hard` or `git push --force` here. They can permanently delete work, and ignored files such as `planning/` have no copy on GitHub.
+Don't use `git clean`, `git reset --hard` or `git push --force` here. They can permanently delete work, and ignored files such as `planning/archive/` have no copy on GitHub.
 
 On a new Mac, also set the name and private email that appear on commits. GitHub shows the address under Settings → Emails:
 
@@ -102,7 +102,7 @@ git push origin m0-accepted
 
 Only `git restore` changes your files. It replaces the current copy, so commit your edits first, then review with `git diff` and commit the result.
 
-Git cannot recover files it ignores: `planning/`, `products/private/`, `automations/private/`, `automations/personal/` and the `.env` files. Back those up separately, for example with Time Machine.
+Git cannot recover files it ignores: `planning/archive/`, `products/private/`, `automations/private/`, `automations/personal/` and the `.env` files. Back those up separately, for example with Time Machine.
 
 ## Work with the assistants
 

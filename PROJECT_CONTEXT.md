@@ -14,14 +14,14 @@ The owner also wants hands-on experience developing, deploying and supporting th
 | Assistants | Claude Code and Codex both work in this same folder, one writer per file. Both are on entry plans, so keep sessions short and context small. |
 | Local tools | Node 26, pnpm (version pinned in package.json), Git, GitHub CLI, Docker 29.10.2. Local n8n 2.40.6 passed a clean startup check on 17 Dec. |
 | Repository | `rajdac/rsinghsolutions` on GitHub, **public** (free plan). Connected to this folder as `origin`. See "Public repository rules" below. |
-| VPS | Bluehost Ubuntu 24.04, 4 vCPU, 8 GB RAM, 200 GB, reachable. Runs Docker, Coolify, n8n (live, with its own PostgreSQL) and Ollama (llama3.2:3b). Measure free memory before adding workloads. Preserve existing services. |
+| VPS | Linux VPS, 4 vCPU, 8 GB RAM, 200 GB, reachable. Provider and access details are in planning/private-details.md (local only). Runs Docker, Coolify, n8n (live, with its own PostgreSQL) and Ollama (llama3.2:3b). Measure free memory before adding workloads. Preserve existing services. |
 | Domain | rsinghsolutions.com is active but serves no site yet. DNS is on Cloudflare. |
 | Payments | Razorpay is deferred until after the development MVP (stage P1). No payment onboarding before then. |
 | Master plan | `planning/full_details.html` holds everything, current and future. Plan v5 was merged into it. |
 
 ## Folder layout
 
-The root holds only project files. All planning material lives in `planning/`, which Git and Docker ignore. The full file-by-file plan is in [docs/STRUCTURE.md](docs/STRUCTURE.md).
+The root holds only project files. All planning material lives in `planning/`. Git ignores its archive, and Docker ignores the whole folder. The full file-by-file plan is in [docs/STRUCTURE.md](docs/STRUCTURE.md).
 
 | Folder or file | Holds |
 |---|---|
@@ -31,7 +31,7 @@ The root holds only project files. All planning material lives in `planning/`, w
 | `automations/` | n8n notes; `automations/private/` and `personal/` (ignored) hold exports |
 | `infra/` | Inactive Docker and CI templates; scripts later |
 | `.claude/`, `.agents/`, `.vscode/` | Plugins and skills for each assistant, editor settings |
-| `planning/` | Local only: full_details.html, handbooks, starter ZIP, archive |
+| `planning/` | full_details.html, Plan v5, handbooks and starter ZIP (public); archive (local only) |
 | Root files | README (commands), PROJECT_CONTEXT, AGENTS/CLAUDE (assistant rules), CONTRIBUTING (workflow), SECURITY (public-repo rules), package and compose files |
 
 ## Development team
@@ -94,8 +94,8 @@ The GitHub repository is public, so anyone can read every committed file and eve
 - Paid products live in `products/private/` and internal workflow exports in `automations/private/`. Both are ignored by Git and the Docker build. Git keeps only a manifest with version and checksum.
 - Secrets go in GitHub Actions secrets, Coolify and local `.env` files only. Workflows must not print them.
 - Container images go to GHCR as a **private** package. Check its visibility after the first push, because package visibility is set separately from the repository.
-- Do not document internal admin URLs, IP addresses or Tailscale names in committed files.
-- The planning/ folder (HTML handbooks, ZIP kit, archive) is ignored and stays on the Mac.
+- Do not document internal admin URLs, IP addresses, hosting provider, access tools or private network names in committed files.
+- The main planning files are public by owner decision on 17 December 2026, with server details, private addresses and business strategy removed. planning/archive/ is ignored and stays on the Mac.
 
 ## Architecture and deployment
 

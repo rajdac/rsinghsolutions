@@ -1,0 +1,918 @@
+<!DOCTYPE html>
+
+<html lang="en"><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/><title>RSingh Solutions | Superpowers and shared skills</title>
+<style>
+*{box-sizing:border-box}html{scroll-padding:24px}body{margin:0;color:#193737;background:#f5f9f8;font:16px/1.65 system-ui}aside{position:fixed;inset:0 auto 0 0;width:290px;overflow:auto;background:#102e30;color:white;padding:28px 16px}b{display:block;font-size:19px;padding:0 10px}input,button{font:inherit;border:1px solid #ffffff38;background:#ffffff0d;color:white;border-radius:7px;padding:8px 12px;width:100%;margin:16px 0}input::placeholder{color:#bed3d2}button{cursor:pointer}nav a{display:block;padding:7px 9px;color:#e3f2f1;font-size:14px;text-decoration:none;border-radius:6px}small{color:#83d3c8;margin-right:7px;font-variant-numeric:tabular-nums}nav a:hover,nav a.on,button:hover{background:#20605c}main{margin-left:290px;padding:48px 5vw 90px;max-width:1280px}h1,h2,h3,h4{line-height:1.2;letter-spacing:-.025em}h1{font:normal clamp(38px,5vw,65px)/1.04 Georgia;margin:14px 0}h2{font-size:32px;margin:8px 0 24px}h3{margin:36px 0 12px;color:#006e68;font-size:22px}h4{font-size:18px}label{color:#00756d;letter-spacing:.14em;font-size:12px;font-weight:700}section{padding:clamp(16px,3vw,42px);background:white;border:1px solid #d9e7e4;border-radius:14px;margin:26px 0}a{color:#006e68}p,li,td{overflow-wrap:anywhere}li{margin:5px 0}.scroll,pre{overflow:auto;margin:18px 0 24px}table{width:100%;font-size:14px;border-collapse:collapse;line-height:1.5;min-width:510px}th,td{text-align:left;vertical-align:top;padding:11px;border-bottom:1px solid #dce8e6}th{color:#fff;background:#14514e}tr:nth-child(odd) td{background:#f4f8f8}td:first-child{font-weight:600}pre{background:#102e30;color:#dcf7f3;padding:20px;border-radius:9px;font:13px/1.55 Menlo,monospace}blockquote{margin:0;padding:16px;background:#e6f5f3;border-left:4px solid teal}#toplink{position:fixed;bottom:14px;right:14px;background:#006e68;color:white;padding:7px 14px;border-radius:24px;text-decoration:none}
+@media(max-width:900px){aside{position:static;width:auto;max-height:300px}main{margin:0;padding:24px 12px}}
+@media print{aside,#toplink{display:none}body{background:white;font-size:10pt}main,section{margin:0;padding:0;border:none}section{display:block!important;break-before:page}section:first-of-type{break-before:auto}table{min-width:0;font-size:9pt}pre{white-space:pre-wrap;overflow-wrap:anywhere;color:black;background:white;font-size:8pt}.scroll,pre{overflow:visible}tr,h3,h4{break-inside:avoid}h2,h3,h4{break-after:avoid}th{color:black;background:#eee}}
+
+main{overflow-wrap:anywhere;min-width:0}pre{overflow-wrap:normal}main a{color:#00665e}aside{z-index:1}
+.tiles,.swatches{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:22px 0}.tiles div,.quick,.tracker{background:#e6f5f3;border-radius:12px;padding:16px}.tiles strong{display:block;font-size:26px;color:#005f5a}.tiles div,.swatches{font-size:14px}.quick p{margin:6px 0}.swatches i{display:block;height:58px;border:1px solid #153d3a24;border-radius:9px}
+main input[type=checkbox]{accent-color:#007f79;width:18px;height:18px;margin:0 8px 0 0;vertical-align:middle;flex:none;cursor:pointer}
+#s4 td:first-child{white-space:nowrap}.check{list-style:none;margin:10px 0 10px -22px}.check label{display:flex;align-items:baseline;cursor:pointer;font:inherit;letter-spacing:normal;text-transform:none;color:inherit}
+#s4 tr:has(:checked) td,.check:has(:checked){background:#d6f3e8}.tracker small{display:block;color:#255653}.tracker progress{display:block;width:100%;accent-color:#007f79}
+@media(max-width:900px){.tiles,.swatches{grid-template-columns:repeat(2,minmax(0,1fr))}aside{max-height:40vh}.scroll{max-width:100%}section{min-width:0}}
+@media print{.tiles,.quick,.tracker{break-inside:avoid}.swatches i{print-color-adjust:exact;-webkit-print-color-adjust:exact}main a{color:inherit}}
+#s8 td a,.jump a{color:#006961;font-weight:600;text-underline-offset:3px}#s8 td:first-child{min-width:136px}#s8 table{table-layout:auto}#s8 td{overflow-wrap:anywhere}.jump{padding:12px 16px;background:#e6f5f3;border-radius:8px}#s8 h3{scroll-margin-top:24px}#original-skills{border-top:4px solid #007f79;margin-top:52px;padding-top:28px}#original-skills h4{margin-top:38px;color:#006e68;font-size:21px}#original-skills h5{font-size:17px;margin-bottom:8px}.answer-toc{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(280px,100%),1fr));gap:8px;padding:15px;background:#e6f5f3;border-radius:10px}.answer-toc a{font-size:14px}@media print{#original-skills{break-before:page}}</style>
+<aside id="contents"><b>RSingh Solutions</b><nav><a href="#install">Install Superpowers in each assistant</a><a href="#superpowers">Superpowers skill catalog</a><a href="#ui-skills">Frontend and UI/UX design</a><a href="#qa-skills">Testing and quality assurance</a><a href="#db-skills">Backend and database</a><a href="#books-skills">Digital product creation</a><a href="#auto-skills">Automation development</a><a href="#cli-skills">Optional shared installer</a><a href="#rsroles">RSingh project skills</a><a href="#custom-examples">Phase 0.7 — Create custom RSingh Solutions skills</a></nav><button onclick="window.print()">Print full document</button></aside>
+<main><header><h1>RSingh Solutions</h1><div class="owner-update" style="border:2px solid #007F79;background:#E6F5F3;color:#102A2A;padding:12px 16px;margin:16px 0;border-radius:8px"><strong>Owner update · 17 December 2026.</strong> These decisions replace anything older in this guide. (1) Razorpay is deferred until after the development MVP, to a separate stage P1. M5 builds orders and protected delivery with a test payment step that cannot run in production, and M6 is a services-only release. (2) The GitHub repository rajdac/rsinghsolutions is <strong>public</strong> (free plan). Never commit secrets, customer data, paid ebooks, paid n8n templates or workflow exports; keep them in the ignored products/private/ and automations/private/ folders. GHCR images stay private. (3) The local n8n on the Mac is used for development and the VPS n8n for staging and live, in a separate test project. (4) Keep the beginer folder. Claude Code and Codex both work in it. Docker 29.10.2 is installed. The VPS is reachable. rsinghsolutions.com is active but serves no site yet. The live Markdown files (PROJECT_CONTEXT.md and docs/) are the current source of truth.</div><p><a href="#original-skills"><strong>Read the original answer on shared skills →</strong></a></p><p>Skills handbook for Codex and Claude Code</p></header><section id="s8"><label>RSINGH SOLUTIONS   /   08</label><h2>Superpowers and shared skills</h2><p><a href="#original-skills">Original prompt and full response</a> · <a href="#answer-10">13-skill starter pack</a></p><div class="quick"><strong>What to use first</strong><p>Start with Superpowers for planning and verification. Add frontend design and browser testing for the first website week. Pull in book and n8n skills when you reach the second week. These are recommendations. No skill has been installed by this guide.</p>
+<p><a href="#install">Install and verify</a> · <a href="#superpowers">14 Superpowers skills</a> · <a href="#ui-skills">Design</a> · <a href="#qa-skills">Testing</a> · <a href="#db-skills">Database</a> · <a href="#books-skills">Ebooks</a> · <a href="#auto-skills">n8n</a> · <a href="#rsroles">RSingh skills</a></p></div><p>Candidate skills from planning. Check compatibility and review each source before installation. Database examples involving Supabase belong to the earlier design only.</p><h3 id="install">Install Superpowers in each assistant</h3>
+<p>The complete plugin and a handpicked set of individual skills are two alternative setups. The plugin supplies its own workflow behavior. Individual folders are useful when you want explicit, limited project instructions. Avoid installing duplicate copies of the same skills.</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Assistant</th>
+<th>Full plugin setup</th>
+<th>Verify</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Codex desktop on your Mac</td>
+<td>Open Plugins in the sidebar. Find Superpowers under Coding and follow the install prompts.</td>
+<td>Open a fresh session in beginer. Inspect the available skills and ask for a planning-only exercise.</td>
+</tr>
+<tr>
+<td>Codex CLI</td>
+<td>Enter <code>/plugins</code>, search for Superpowers and select the official marketplace entry.</td>
+<td>Check the plugin list and available skill names in a fresh session.</td>
+</tr>
+<tr>
+<td>Claude Code</td>
+<td>Run the command below inside Claude Code. Check the selected installation scope before accepting.</td>
+<td>Open a new session in the same folder. Inspect the plugin list and invoke the planning workflow by its displayed name.</td>
+</tr>
+</tbody>
+</table></div>
+<pre><code>/plugin install superpowers@claude-plugins-official
+</code></pre>
+<p><a href="https://github.com/obra/superpowers#installation">Superpowers setup instructions</a> · <a href="https://developers.openai.com/codex/skills/">Codex skills</a> · <a href="https://code.claude.com/docs/en/skills">Claude Code skills</a></p>
+<h3>Project-only alternative</h3>
+<p>If you want to keep the installation limited to beginer, inspect the repositories and choose only the required skill folders. Review the installer and dependencies first. Run terminal examples only after Node and npx work. Choose project scope when prompted.</p>
+<pre><code class="language-bash">cd ~/projects/rsinghsolutions/beginer
+npx skills add obra/superpowers --list
+npx skills add obra/superpowers --skill writing-plans --agent claude-code codex
+npx skills add obra/superpowers --skill verification-before-completion --agent claude-code codex
+</code></pre>
+<p>A portable SKILL.md does not automatically transfer plugin hooks, credentials, MCP servers or helper programs. Check both discovery paths, keep a single maintained source where possible and document any client-specific setup. Do not grant a planning skill deployment privileges.</p>
+<h3>Ten skills for the first release</h3>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>When</th>
+<th>Select these skills</th>
+<th>Expected result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Day 1</td>
+<td>brainstorming, writing-plans, executing-plans</td>
+<td>One approved feature, a small implementation plan and clear acceptance tests.</td>
+</tr>
+<tr>
+<td>Days 2–7</td>
+<td>frontend-design, web-design-guidelines, vercel-react-best-practices</td>
+<td>A responsive homepage aligned with Deep Ocean Teal and reviewed for usability.</td>
+</tr>
+<tr>
+<td>Throughout development</td>
+<td>test-driven-development, systematic-debugging, verification-before-completion, playwright-cli</td>
+<td>Reproducible tests, browser evidence and an honest handoff.</td>
+</tr>
+</tbody>
+</table></div>
+<h3>First exercise for both assistants</h3>
+<p><strong>Codex prompt.</strong> Use the planning workflow to outline W04. Read only its feature criteria and the design rules. Include the 35-hour and ₹17,500 test case. Do not change code.</p>
+<p><strong>Claude Code prompt.</strong> Review that plan for invalid input, rounding, keyboard accessibility and mobile overflow. Report gaps without editing files.</p>
+<p>Record the skill source, release or commit, installation scope, discovered name, prerequisites, test result and date. If a tool cannot discover a skill, mark it unverified until the mismatch is resolved.</p><h3 id="superpowers">Superpowers skill catalog</h3><p><a href="https://github.com/obra/superpowers">Superpowers by obra</a> · <a href="https://github.com/obra/superpowers/tree/main/skills">Browse skill files</a>. Select any skill below to inspect its source. The first row explains how the collection works.</p><p>Superpowers explicitly supports both Claude Code and Codex.</p><div class="scroll"><table><tr><th>Skill</th><th>Purpose</th><th>Priority</th><th>RSingh example</th></tr><tr><td><a href="https://github.com/obra/superpowers/tree/main/skills/using-superpowers">using-superpowers</a></td><td>Discover applicable skills and understand the plugin workflow.</td><td>Orientation</td><td>Find the right workflow before starting a new W04 session.</td></tr><tr><td><a href="https://github.com/obra/superpowers/tree/main/skills/brainstorming">brainstorming</a></td><td>Convert ideas into clear requirements</td><td>Essential</td><td>Agree on the calculator inputs and exclusions.</td></tr><tr><td><a href="https://github.com/obra/superpowers/tree/main/skills/writing-plans">writing-plans</a></td><td>Break requirements into implementation tasks</td><td>Essential</td><td>List the files, edge cases and checks for W04.</td></tr><tr><td><a href="https://github.com/obra/superpowers/tree/main/skills/executing-plans">executing-plans</a></td><td>Execute approved development plans</td><td>Essential</td><td>Carry out the W04 plan with a review after each stage.</td></tr><tr><td><a href="https://github.com/obra/superpowers/tree/main/skills/test-driven-development">test-driven-development</a></td><td>Write tests before implementation</td><td>High</td><td>Test the ₹17,500 example and invalid percentages before implementing.</td></tr><tr><td><a href="https://github.com/obra/superpowers/tree/main/skills/systematic-debugging">systematic-debugging</a></td><td>Identify root causes of bugs</td><td>Essential</td><td>Trace a repeated notification back to its trigger and stored event ID.</td></tr><tr><td><a href="https://github.com/obra/superpowers/tree/main/skills/verification-before-completion">verification-before-completion</a></td><td>Verify work before marking complete</td><td>Essential</td><td>Report which checks ran and which remain blocked.</td></tr><tr><td><a href="https://github.com/obra/superpowers/tree/main/skills/requesting-code-review">requesting-code-review</a></td><td>Review implementation quality</td><td>High</td><td>Review the payment change before merging.</td></tr><tr><td><a href="https://github.com/obra/superpowers/tree/main/skills/receiving-code-review">receiving-code-review</a></td><td>Evaluate and address review feedback</td><td>High</td><td>Reproduce a reported defect before accepting a fix.</td></tr><tr><td><a href="https://github.com/obra/superpowers/tree/main/skills/using-git-worktrees">using-git-worktrees</a></td><td>Isolate parallel development work</td><td>Later</td><td>Separate an independent branch when a shared checkout would conflict.</td></tr><tr><td><a href="https://github.com/obra/superpowers/tree/main/skills/finishing-a-development-branch">finishing-a-development-branch</a></td><td>Complete and integrate development branches</td><td>Later</td><td>Review the diff, tests and merge options with the owner.</td></tr><tr><td><a href="https://github.com/obra/superpowers/tree/main/skills/writing-skills">writing-skills</a></td><td>Create new reusable skills</td><td>High</td><td>Turn the repeatable handoff checklist into a skill.</td></tr><tr><td><a href="https://github.com/obra/superpowers/tree/main/skills/subagent-driven-development">subagent-driven-development</a></td><td>Delegate independent development tasks</td><td>Later</td><td>Optional for larger tasks with isolated files and explicit delegation.</td></tr><tr><td><a href="https://github.com/obra/superpowers/tree/main/skills/dispatching-parallel-agents">dispatching-parallel-agents</a></td><td>Coordinate independent tasks</td><td>Later</td><td>Optional for independent investigations with no shared edits.</td></tr></table></div><p>Recommendation: Start with the planning, debugging and verification skills.</p><h3 id="ui-skills">Frontend and UI/UX design</h3><div class="scroll"><table><tr><th>Skill</th><th>Purpose</th><th>Download</th></tr><tr><td><a href="https://github.com/anthropics/skills/tree/main/skills/frontend-design">frontend-design</a></td><td>Premium and distinctive website design</td><td>Anthropic</td></tr><tr><td><a href="https://github.com/vercel-labs/agent-skills/tree/main/skills/web-design-guidelines">web-design-guidelines</a></td><td>UI quality and accessibility review</td><td>Vercel</td></tr><tr><td><a href="https://github.com/vercel-labs/agent-skills/tree/main/skills/react-best-practices">vercel-react-best-practices</a></td><td>React and Next.js performance</td><td>Vercel</td></tr><tr><td><a href="https://github.com/vercel-labs/agent-skills/tree/main/skills/composition-patterns">vercel-composition-patterns</a></td><td>Reusable React component architecture</td><td>Vercel</td></tr></table></div><p>These are particularly useful for our website's design consistency, responsiveness and performance.</p><h3 id="qa-skills">Testing and quality assurance</h3><div class="scroll"><table><tr><th>Skill</th><th>Purpose</th><th>Download</th></tr><tr><td><a href="https://github.com/microsoft/playwright-cli">playwright-cli</a></td><td>Browser automation and UI testing</td><td>Microsoft</td></tr><tr><td><a href="https://github.com/anthropics/skills/tree/main/skills/webapp-testing">webapp-testing</a></td><td>Functional web application testing</td><td>Anthropic</td></tr><tr><td><a href="https://github.com/obra/superpowers/tree/main/skills/systematic-debugging">systematic-debugging</a></td><td>Root cause analysis</td><td>Superpowers</td></tr><tr><td><a href="https://github.com/obra/superpowers/tree/main/skills/verification-before-completion">verification-before-completion</a></td><td>Evidence-based completion checks</td><td>Superpowers</td></tr><tr><td><a href="https://github.com/obra/superpowers/tree/main/skills/test-driven-development">test-driven-development</a></td><td>Automated test development</td><td>Superpowers</td></tr></table></div><p>Playwright CLI is especially useful because it provides installation options for both .claude/skills and .agents/skills. Microsoft documentation</p><h3 id="db-skills">Backend and database</h3><div class="scroll"><table><tr><th>Skill</th><th>Purpose</th><th>Download</th></tr><tr><td><a href="https://github.com/supabase/agent-skills/tree/main/skills/supabase-postgres-best-practices">supabase-postgres-best-practices</a></td><td>Database schema, queries and performance</td><td>Supabase</td></tr><tr><td><a href="https://github.com/openai/skills/tree/main/skills/.curated/security-best-practices">security-best-practices</a></td><td>Secure development practices</td><td>OpenAI</td></tr><tr><td><a href="https://github.com/openai/skills/tree/main/skills/.curated/security-threat-model">security-threat-model</a></td><td>Identify application security risks</td><td>OpenAI</td></tr></table></div><p>The OpenAI security skills are candidates for reuse through the common skill format. Their tool-specific instructions should be reviewed before using them in Claude Code.</p><p>I would add these during backend development.</p><h3 id="books-skills">Digital product creation</h3><p>These will also be useful for the products we plan to sell.</p><p>Source: Anthropic Skills Repository</p><div class="scroll"><table><tr><th>Skill</th><th>What we can create</th></tr><tr><td><a href="https://github.com/anthropics/skills/tree/main/skills/xlsx">xlsx</a></td><td>Expense trackers, CRM templates, calculators and spreadsheets</td></tr><tr><td><a href="https://github.com/anthropics/skills/tree/main/skills/docx">docx</a></td><td>Business templates, manuals and documentation</td></tr><tr><td><a href="https://github.com/anthropics/skills/tree/main/skills/pdf">pdf</a></td><td>Downloadable guides, reports and ebooks</td></tr><tr><td><a href="https://github.com/anthropics/skills/tree/main/skills/pptx">pptx</a></td><td>Presentation templates and business decks</td></tr><tr><td><a href="https://github.com/anthropics/skills/tree/main/skills/canvas-design">canvas-design</a></td><td>Product covers and downloadable visual assets</td></tr><tr><td><a href="https://github.com/anthropics/skills/tree/main/skills/brand-guidelines">brand-guidelines</a></td><td>Reference for building our own brand skill</td></tr><tr><td><a href="https://github.com/anthropics/skills/tree/main/skills/skill-creator">skill-creator</a></td><td>Create and improve custom skills</td></tr></table></div><p>These use the common skill structure, although some require additional software and dependencies. Review their individual licenses before incorporating skill code into commercial products.</p><h3 id="auto-skills">Automation development</h3><div class="scroll"><table><tr><th>Skill collection</th><th>Purpose</th><th>Compatibility</th></tr><tr><td><a href="https://github.com/czlonkowski/n8n-skills">n8n Skills</a></td><td>n8n workflow development</td><td>Requires adaptation and MCP setup for Codex</td></tr><tr><td><a href="https://github.com/anthropics/skills/tree/main/skills/mcp-builder">MCP Builder</a></td><td>Build custom MCP integrations</td><td>Portable instructions with dependencies</td></tr><tr><td>Custom Python automation skill</td><td>Python scripts and utilities</td><td>Can be designed for both</td></tr><tr><td>Custom Apps Script skill</td><td>Google Workspace automation</td><td>Can be designed for both</td></tr><tr><td>Custom WhatsApp skill</td><td>Business messaging workflows</td><td>Can be designed for both</td></tr><tr><td>Custom voice automation skill</td><td>AI calling workflows</td><td>Can be designed for both</td></tr></table></div><h3>n8n specialists for the MVP</h3>
+<p><a href="https://github.com/czlonkowski/n8n-skills">Community n8n collection</a> · <a href="https://github.com/czlonkowski/n8n-mcp">n8n MCP project</a></p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Specialist</th>
+<th>Practice task</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Expression Syntax</td>
+<td>Map form fields to the test Sheet.</td>
+</tr>
+<tr>
+<td>Workflow Patterns</td>
+<td>Split lead intake, follow-up and reporting into reusable workflows.</td>
+</tr>
+<tr>
+<td>Node Configuration</td>
+<td>Review trigger settings, required fields and failure paths.</td>
+</tr>
+<tr>
+<td>Validation Expert</td>
+<td>Identify missing mappings before a clean import.</td>
+</tr>
+<tr>
+<td>MCP Tools Expert</td>
+<td>Inspect supported tools in an isolated test environment.</td>
+</tr>
+<tr>
+<td>Code JavaScript</td>
+<td>Normalize a lead and validate required inputs.</td>
+</tr>
+<tr>
+<td>Code Python</td>
+<td>Evaluate whether a data transformation warrants Python and check local runner availability.</td>
+</tr>
+</tbody>
+</table></div>
+<p>Start with synthetic data. Review tool permissions before connecting any server. Treat Claude-specific hooks and MCP integrations as separate setup for each client. Use sanitized JSON exports for client templates.</p>
+<h3>Additional specialists to evaluate later</h3>
+<ul>
+<li><strong>Deployment.</strong> <a href="https://github.com/openai/skills/tree/main/skills/.curated/playwright">OpenAI Playwright</a> is an alternative to the Microsoft CLI workflow. <a href="https://github.com/openai/skills/tree/main/skills/.curated/vercel-deploy">Vercel Deploy</a> is optional for experiments. Coolify remains the deployment target.</li>
+<li><strong>Operations.</strong> Evaluate Docker, Coolify, Cloudflare, GitHub, PostgreSQL and Drizzle skills at the relevant milestone. These are capability requests, not verified installed packages.</li>
+<li><strong>Products.</strong> Use PDF or DOCX tooling for B01 and B02, a spreadsheet skill for later trackers and an n8n reviewer for T01 and T02. Use RSingh branding when consulting brand examples.</li>
+</ul><p>I would avoid assuming that Claude-specific plugins, hooks or MCP configurations automatically transfer to Codex. The underlying skill instructions are often reusable, but the integration setup can differ.</p><h3 id="cli-skills">Optional shared installer</h3><p>I recommend using Vercel Skills CLI.</p><h4>GitHub — vercel-labs/skills</h4><p>It supports both Claude Code and Codex and allows project-level skill installation.</p><p>You can also discover skills at skills.sh.</p><h4>List available skills before installing</h4><pre>npx skills add obra/superpowers --list</pre><pre>npx skills add anthropics/skills --list</pre><pre>npx skills add vercel-labs/agent-skills --list</pre><h4>Install a skill for both coding assistants</h4><pre>npx skills add anthropics/skills \
+  --skill frontend-design \
+  --agent claude-code codex</pre><h4>Install Vercel design guidelines</h4><pre>npx skills add vercel-labs/agent-skills \
+  --skill web-design-guidelines \
+  --agent claude-code codex</pre><h4>Install React best practices</h4><pre>npx skills add vercel-labs/agent-skills \
+  --skill vercel-react-best-practices \
+  --agent claude-code codex</pre><h4>Install Supabase database skills</h4><pre>npx skills add supabase/agent-skills \
+  --skill supabase-postgres-best-practices \
+  --agent claude-code codex</pre><p>These examples use the shared installer. For Superpowers' full plugin behavior, use its official platform-specific installation instructions.</p><h3>Recommended shared skill architecture</h3><p>Ideally, we maintain one canonical copy of each portable skill.</p><pre>rsinghsolutions/
+│
+├── AGENTS.md
+├── CLAUDE.md
+│
+├── docs/
+│   ├── FEATURES.md
+│   ├── DESIGN.md
+│   ├── ARCHITECTURE.md
+│   └── MVP.md
+│
+├── .agents/
+│   └── skills/
+│       ├── brainstorming/
+│       ├── writing-plans/
+│       ├── executing-plans/
+│       ├── frontend-design/
+│       ├── web-design-guidelines/
+│       ├── vercel-react-best-practices/
+│       ├── systematic-debugging/
+│       ├── verification-before-completion/
+│       └── playwright-cli/
+│
+└── .claude/
+    └── skills/
+        └── Shared skill links</pre><p>The installer can manage supported skill links, avoiding unnecessary duplication.</p><p>Each skill can have its own internal structure.</p><pre>frontend-design/
+│
+├── SKILL.md
+├── references/
+├── scripts/
+└── assets/</pre><p>This supports progressive disclosure, where the assistant discovers the skill through its name and description and loads detailed instructions when relevant.</p><p>Codex Skills Documentation · Claude Code Skills Documentation</p><h3 id="rsroles">RSingh project skills</h3>
+<p>These names describe proposed custom instructions. They will become commands only when implemented, installed and verified. In Codex use the displayed dollar-prefixed name and in Claude Code use the displayed slash command. A plugin may add a namespace.</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Proposed skill</th>
+<th>Input and result</th>
+<th>Timing</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>rs-feature</td>
+<td>Feature ID → scoped implementation, tests and updated status</td>
+<td>First three</td>
+</tr>
+<tr>
+<td>rs-product</td>
+<td>Product ID → specification, clean package, guide and buyer test</td>
+<td>First three</td>
+</tr>
+<tr>
+<td>rs-handoff</td>
+<td>Verified results → concise current state and next action</td>
+<td>First three</td>
+</tr>
+<tr>
+<td>rs-start</td>
+<td>Latest handoff → identify files and next task</td>
+<td>Later</td>
+</tr>
+<tr>
+<td>rs-spec</td>
+<td>Idea → acceptance criteria and exclusions</td>
+<td>Later</td>
+</tr>
+<tr>
+<td>rs-plan</td>
+<td>Approved specification → tasks, ownership and test plan</td>
+<td>Later</td>
+</tr>
+<tr>
+<td>rs-design</td>
+<td>Page → visual review against DESIGN.md</td>
+<td>Later</td>
+</tr>
+<tr>
+<td>rs-product-review</td>
+<td>Release archive → compatibility, license and credential checks</td>
+<td>Later</td>
+</tr>
+<tr>
+<td>rs-review</td>
+<td>Diff → defects, evidence and missing tests</td>
+<td>Later</td>
+</tr>
+<tr>
+<td>rs-docs</td>
+<td>Confirmed decision → minimal updates to relevant files</td>
+<td>Later</td>
+</tr>
+<tr>
+<td>rs-release</td>
+<td>Release candidate → launch checklist and blockers</td>
+<td>Later</td>
+</tr>
+<tr>
+<td>rs-deploy</td>
+<td>Approved release → staged procedure and rollback record</td>
+<td>Later</td>
+</tr>
+</tbody>
+</table></div>
+<h3>Example SKILL.md for rs-feature</h3>
+<pre><code class="language-markdown">---
+name: rs-feature
+description: Implement an approved RSingh feature by ID and verify its acceptance criteria.
+---
+
+1. Find the feature ID in docs/FEATURES.md and check docs/MVP.md.
+2. Load only relevant design or architecture sections.
+3. Inspect current changes and confirm file ownership.
+4. Implement the agreed scope and test acceptance criteria.
+5. Record evidence, unverified checks and the next action.
+6. Leave production promotion to the owner.
+</code></pre>
+<p>Use this example only after the corresponding project documents exist. Keep long examples and release checklists in the skill’s references directory.</p><h3 id="custom-examples">Phase 0.7 — Create custom RSingh Solutions skills</h3><p>We will initially develop three custom skills.</p><h4>Skill 1 — rs-feature</h4><p>Responsible for systematic feature development.</p><pre>Receive feature ID
+        ↓
+Read relevant specification
+        ↓
+Check MVP scope
+        ↓
+Read relevant design and architecture
+        ↓
+Inspect existing implementation
+        ↓
+Plan changes
+        ↓
+Implement
+        ↓
+Test acceptance criteria
+        ↓
+Update progress</pre><p>Usage:</p><pre>$rs-feature W01</pre><h4>Skill 2 — rs-product</h4><p>Responsible for developing digital products.</p><pre>Receive product idea
+        ↓
+Define target customer
+        ↓
+Create PRODUCT.md
+        ↓
+Define acceptance criteria
+        ↓
+Build product
+        ↓
+Test with sample data
+        ↓
+Create customer instructions
+        ↓
+Prepare downloadable package
+        ↓
+Verify release</pre><p>Usage:</p><pre>$rs-product B01</pre><h4>Skill 3 — rs-handoff</h4><p>Responsible for maintaining continuity between sessions.</p><p>It will:</p><ul><li>Identify completed and incomplete work.</li><li>Record verification results.</li><li>Update the current MVP status.</li><li>Record unresolved blockers.</li><li>Update documentation when decisions change.</li><li>Identify the next task.</li><li>Summarize outstanding Git changes.</li><li>Prepare the next session's starting point.</li></ul><p>Usage:</p><pre>$rs-handoff</pre><h4>Custom skill structure</h4><pre>.agents/skills/
+│
+├── rs-feature/
+│   └── SKILL.md
+│
+├── rs-product/
+│   ├── SKILL.md
+│   └── references/
+│       └── product-template.md
+│
+└── rs-handoff/
+    └── SKILL.md</pre><p>Deliverable: Three project-specific skills usable by both assistants after their installation and discovery are verified.</p><p>Review portable SKILL.md instructions before enabling them in .agents/skills and .claude/skills. Evaluate brainstorming, writing-plans, executing-plans, systematic-debugging, test-driven-development, verification-before-completion, frontend-design, web-design-guidelines, vercel-react-best-practices and playwright-cli as needed. Check discovery in both assistants. No installation is implied.</p><h3>Shared skill sources and invocation</h3>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Resource</th>
+<th>Intended use</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://github.com/obra/superpowers">Superpowers</a></td>
+<td>Brainstorming, implementation plans, tests, review and debugging</td>
+</tr>
+<tr>
+<td><a href="https://github.com/anthropics/skills">Anthropic skills</a></td>
+<td>Frontend design, documents, spreadsheets, PDFs and presentations</td>
+</tr>
+<tr>
+<td><a href="https://github.com/vercel-labs/agent-skills">Vercel agent skills</a></td>
+<td>React performance, composition and UI review</td>
+</tr>
+<tr>
+<td><a href="https://github.com/microsoft/playwright-cli">Microsoft Playwright CLI</a></td>
+<td>Browser testing in a clean session</td>
+</tr>
+<tr>
+<td><a href="https://github.com/openai/skills/tree/main/skills/.curated">OpenAI curated skills</a></td>
+<td>Codex-specific security, review and browser tools</td>
+</tr>
+<tr>
+<td><a href="https://github.com/czlonkowski/n8n-skills">n8n skills</a></td>
+<td>Evaluate MCP dependencies and tool-specific hooks before use</td>
+</tr>
+<tr>
+<td><a href="https://github.com/vercel-labs/skills">Skills CLI</a></td>
+<td>Inspect available skills and select compatible project-level installs</td>
+</tr>
+</tbody>
+</table></div>
+<p>The PostgreSQL guidance from Supabase is optional reading. The architecture uses self-hosted PostgreSQL without a Supabase service dependency. Treat the installation examples above as proposals. Verify the installed skill names and permissions before use.</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Proposed action</th>
+<th>Codex</th>
+<th>Claude Code</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Resume</td>
+<td><code>$rs-start</code></td>
+<td><code>/rs-start</code></td>
+</tr>
+<tr>
+<td>Implement</td>
+<td><code>$rs-feature W04</code></td>
+<td><code>/rs-feature W04</code></td>
+</tr>
+<tr>
+<td>Package</td>
+<td><code>$rs-product B01</code></td>
+<td><code>/rs-product B01</code></td>
+</tr>
+<tr>
+<td>Review</td>
+<td><code>$rs-review W04</code></td>
+<td><code>/rs-review W04</code></td>
+</tr>
+<tr>
+<td>Handoff</td>
+<td><code>$rs-handoff</code></td>
+<td><code>/rs-handoff</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>Start with feature, product and handoff. Add rs-spec, rs-plan, rs-design, rs-product-review, rs-docs, rs-release and rs-deploy only for repeated tasks. Keep production approval outside automatic skill execution.</p><article id="original-skills"><label>ARCHIVED RESPONSE</label><h3>Original answer on skills for Claude Code and Codex</h3><blockquote>list down the skills wich will work in both clause and codex</blockquote><p>This reproduces the earlier answer. Its P01 example, setup notes and skill counts reflect that point in the discussion. See the <a href="#s8">updated skills chapter</a> for the later recommendations.</p><div class="answer-toc"><a href="#answer-1">1. Planning and development methodology</a><a href="#answer-2">2. Frontend and UI/UX design</a><a href="#answer-3">3. Testing and quality assurance</a><a href="#answer-4">4. Backend and database</a><a href="#answer-5">5. Digital product creation</a><a href="#answer-6">6. Automation development</a><a href="#answer-7">7. The best common skill installer</a><a href="#answer-8">8. Recommended shared skill architecture</a><a href="#answer-9">9. Custom skills we should develop ourselves</a><a href="#answer-10">10. My recommended minimum starter pack</a></div><p>Both <strong>Claude Code and OpenAI Codex support the Agent Skills format (<code>SKILL.md</code>)</strong>, which means we can use a common collection of skills across both development environments.</p>
+<p>For RSingh Solutions, I would organize the skills by development responsibility.</p>
+<h4 id="answer-1">1. Planning and development methodology</h4>
+<p><strong>Source:</strong> <a href="https://github.com/obra/superpowers">Superpowers — GitHub</a></p>
+<p>Superpowers explicitly supports both Claude Code and Codex.</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Skill</th>
+<th>Purpose</th>
+<th>Priority</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>brainstorming</code></td>
+<td>Convert ideas into clear requirements</td>
+<td>Essential</td>
+</tr>
+<tr>
+<td><code>writing-plans</code></td>
+<td>Break requirements into implementation tasks</td>
+<td>Essential</td>
+</tr>
+<tr>
+<td><code>executing-plans</code></td>
+<td>Execute approved development plans</td>
+<td>Essential</td>
+</tr>
+<tr>
+<td><code>test-driven-development</code></td>
+<td>Write tests before implementation</td>
+<td>High</td>
+</tr>
+<tr>
+<td><code>systematic-debugging</code></td>
+<td>Identify root causes of bugs</td>
+<td>Essential</td>
+</tr>
+<tr>
+<td><code>verification-before-completion</code></td>
+<td>Verify work before marking complete</td>
+<td>Essential</td>
+</tr>
+<tr>
+<td><code>requesting-code-review</code></td>
+<td>Review implementation quality</td>
+<td>High</td>
+</tr>
+<tr>
+<td><code>receiving-code-review</code></td>
+<td>Evaluate and address review feedback</td>
+<td>High</td>
+</tr>
+<tr>
+<td><code>using-git-worktrees</code></td>
+<td>Isolate parallel development work</td>
+<td>Later</td>
+</tr>
+<tr>
+<td><code>finishing-a-development-branch</code></td>
+<td>Complete and integrate development branches</td>
+<td>Later</td>
+</tr>
+<tr>
+<td><code>writing-skills</code></td>
+<td>Create new reusable skills</td>
+<td>High</td>
+</tr>
+<tr>
+<td><code>subagent-driven-development</code></td>
+<td>Delegate independent development tasks</td>
+<td>Later</td>
+</tr>
+<tr>
+<td><code>dispatching-parallel-agents</code></td>
+<td>Coordinate independent tasks</td>
+<td>Later</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Recommendation:</strong> Start with the planning, debugging and verification skills.</p>
+<h4 id="answer-2">2. Frontend and UI/UX design</h4>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Skill</th>
+<th>Purpose</th>
+<th>Download</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>frontend-design</code></td>
+<td>Premium and distinctive website design</td>
+<td><a href="https://github.com/anthropics/skills/tree/main/skills/frontend-design">Anthropic</a></td>
+</tr>
+<tr>
+<td><code>web-design-guidelines</code></td>
+<td>UI quality and accessibility review</td>
+<td><a href="https://github.com/vercel-labs/agent-skills/tree/main/skills/web-design-guidelines">Vercel</a></td>
+</tr>
+<tr>
+<td><code>vercel-react-best-practices</code></td>
+<td>React and Next.js performance</td>
+<td><a href="https://github.com/vercel-labs/agent-skills/tree/main/skills/react-best-practices">Vercel</a></td>
+</tr>
+<tr>
+<td><code>vercel-composition-patterns</code></td>
+<td>Reusable React component architecture</td>
+<td><a href="https://github.com/vercel-labs/agent-skills/tree/main/skills/composition-patterns">Vercel</a></td>
+</tr>
+</tbody>
+</table></div>
+<p>These are particularly useful for our website's design consistency, responsiveness and performance.</p>
+<h4 id="answer-3">3. Testing and quality assurance</h4>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Skill</th>
+<th>Purpose</th>
+<th>Download</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>playwright-cli</code></td>
+<td>Browser automation and UI testing</td>
+<td><a href="https://github.com/microsoft/playwright-cli">Microsoft</a></td>
+</tr>
+<tr>
+<td><code>webapp-testing</code></td>
+<td>Functional web application testing</td>
+<td><a href="https://github.com/anthropics/skills/tree/main/skills/webapp-testing">Anthropic</a></td>
+</tr>
+<tr>
+<td><code>systematic-debugging</code></td>
+<td>Root cause analysis</td>
+<td><a href="https://github.com/obra/superpowers">Superpowers</a></td>
+</tr>
+<tr>
+<td><code>verification-before-completion</code></td>
+<td>Evidence-based completion checks</td>
+<td><a href="https://github.com/obra/superpowers">Superpowers</a></td>
+</tr>
+<tr>
+<td><code>test-driven-development</code></td>
+<td>Automated test development</td>
+<td><a href="https://github.com/obra/superpowers">Superpowers</a></td>
+</tr>
+</tbody>
+</table></div>
+<p>Playwright CLI is especially useful because it provides installation options for both <code>.claude/skills</code> and <code>.agents/skills</code>. <a href="https://github.com/microsoft/playwright-cli">Microsoft documentation</a></p>
+<h4 id="answer-4">4. Backend and database</h4>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Skill</th>
+<th>Purpose</th>
+<th>Download</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>supabase-postgres-best-practices</code></td>
+<td>Database schema, queries and performance</td>
+<td><a href="https://github.com/supabase/agent-skills">Supabase</a></td>
+</tr>
+<tr>
+<td><code>security-best-practices</code></td>
+<td>Secure development practices</td>
+<td><a href="https://github.com/openai/skills/tree/main/skills/.curated/security-best-practices">OpenAI</a></td>
+</tr>
+<tr>
+<td><code>security-threat-model</code></td>
+<td>Identify application security risks</td>
+<td><a href="https://github.com/openai/skills/tree/main/skills/.curated/security-threat-model">OpenAI</a></td>
+</tr>
+</tbody>
+</table></div>
+<p>The OpenAI security skills are candidates for reuse through the common skill format. Their tool-specific instructions should be reviewed before using them in Claude Code.</p>
+<p>I would add these during backend development.</p>
+<hr/>
+<h4 id="answer-5">5. Digital product creation</h4>
+<p>These will also be useful for the products we plan to sell.</p>
+<p><strong>Source:</strong> <a href="https://github.com/anthropics/skills">Anthropic Skills Repository</a></p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Skill</th>
+<th>What we can create</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://github.com/anthropics/skills/tree/main/skills/xlsx">xlsx</a></td>
+<td>Expense trackers, CRM templates, calculators and spreadsheets</td>
+</tr>
+<tr>
+<td><a href="https://github.com/anthropics/skills/tree/main/skills/docx">docx</a></td>
+<td>Business templates, manuals and documentation</td>
+</tr>
+<tr>
+<td><a href="https://github.com/anthropics/skills/tree/main/skills/pdf">pdf</a></td>
+<td>Downloadable guides, reports and ebooks</td>
+</tr>
+<tr>
+<td><a href="https://github.com/anthropics/skills/tree/main/skills/pptx">pptx</a></td>
+<td>Presentation templates and business decks</td>
+</tr>
+<tr>
+<td><a href="https://github.com/anthropics/skills/tree/main/skills/canvas-design">canvas-design</a></td>
+<td>Product covers and downloadable visual assets</td>
+</tr>
+<tr>
+<td><a href="https://github.com/anthropics/skills/tree/main/skills/brand-guidelines">brand-guidelines</a></td>
+<td>Reference for building our own brand skill</td>
+</tr>
+<tr>
+<td><a href="https://github.com/anthropics/skills/tree/main/skills/skill-creator">skill-creator</a></td>
+<td>Create and improve custom skills</td>
+</tr>
+</tbody>
+</table></div>
+<p>These use the common skill structure, although some require additional software and dependencies. Review their individual licenses before incorporating skill code into commercial products.</p>
+<h4 id="answer-6">6. Automation development</h4>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Skill collection</th>
+<th>Purpose</th>
+<th>Compatibility</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://github.com/czlonkowski/n8n-skills">n8n Skills</a></td>
+<td>n8n workflow development</td>
+<td>Requires adaptation and MCP setup for Codex</td>
+</tr>
+<tr>
+<td><a href="https://github.com/anthropics/skills/tree/main/skills/mcp-builder">MCP Builder</a></td>
+<td>Build custom MCP integrations</td>
+<td>Portable instructions with dependencies</td>
+</tr>
+<tr>
+<td>Custom Python automation skill</td>
+<td>Python scripts and utilities</td>
+<td>Can be designed for both</td>
+</tr>
+<tr>
+<td>Custom Apps Script skill</td>
+<td>Google Workspace automation</td>
+<td>Can be designed for both</td>
+</tr>
+<tr>
+<td>Custom WhatsApp skill</td>
+<td>Business messaging workflows</td>
+<td>Can be designed for both</td>
+</tr>
+<tr>
+<td>Custom voice automation skill</td>
+<td>Call automation</td>
+<td>Can be designed for both</td>
+</tr>
+</tbody>
+</table></div>
+<p>I would avoid assuming that Claude-specific plugins, hooks or MCP configurations automatically transfer to Codex. The underlying skill instructions are often reusable, but the integration setup can differ.</p>
+<hr/>
+<h4 id="answer-7">7. The best common skill installer</h4>
+<p>I recommend using <strong>Vercel Skills CLI</strong>.</p>
+<h5><a href="https://github.com/vercel-labs/skills">GitHub — vercel-labs/skills</a></h5>
+<p>It supports both Claude Code and Codex and allows project-level skill installation.</p>
+<p>You can also discover skills at <a href="https://skills.sh/">skills.sh</a>.</p>
+<h5>List available skills before installing</h5>
+<pre><code class="language-bash">npx skills add obra/superpowers --list
+</code></pre>
+<pre><code class="language-bash">npx skills add anthropics/skills --list
+</code></pre>
+<pre><code class="language-bash">npx skills add vercel-labs/agent-skills --list
+</code></pre>
+<h5>Install a skill for both coding assistants</h5>
+<pre><code class="language-bash">npx skills add anthropics/skills \
+  --skill frontend-design \
+  --agent claude-code codex
+</code></pre>
+<h5>Install Vercel design guidelines</h5>
+<pre><code class="language-bash">npx skills add vercel-labs/agent-skills \
+  --skill web-design-guidelines \
+  --agent claude-code codex
+</code></pre>
+<h5>Install React best practices</h5>
+<pre><code class="language-bash">npx skills add vercel-labs/agent-skills \
+  --skill vercel-react-best-practices \
+  --agent claude-code codex
+</code></pre>
+<h5>Install Supabase database skills</h5>
+<pre><code class="language-bash">npx skills add supabase/agent-skills \
+  --skill supabase-postgres-best-practices \
+  --agent claude-code codex
+</code></pre>
+<p>These examples use the shared installer. For Superpowers' full plugin behavior, use its official platform-specific installation instructions.</p>
+<p>One local prerequisite is that your system Node.js installation currently has a missing <code>simdjson</code> dependency, which I encountered earlier. That will need to be resolved before running the system <code>npx</code> commands.</p>
+<hr/>
+<h4 id="answer-8">8. Recommended shared skill architecture</h4>
+<p>Ideally, we maintain one canonical copy of each portable skill.</p>
+<pre><code class="language-text">rsinghsolutions/
+│
+├── AGENTS.md
+├── CLAUDE.md
+├── docs/
+│   ├── FEATURES.md
+│   ├── DESIGN.md
+│   ├── ARCHITECTURE.md
+│   └── MVP.md
+│
+├── .agents/
+│   └── skills/
+│       ├── brainstorming/
+│       ├── writing-plans/
+│       ├── executing-plans/
+│       ├── frontend-design/
+│       ├── web-design-guidelines/
+│       ├── vercel-react-best-practices/
+│       ├── systematic-debugging/
+│       ├── verification-before-completion/
+│       └── playwright-cli/
+│
+└── .claude/
+    └── skills/
+        └── Shared skill links
+</code></pre>
+<p>The installer can manage supported skill links, avoiding unnecessary duplication.</p>
+<p>Each skill can have its own internal structure.</p>
+<pre><code class="language-text">frontend-design/
+│
+├── SKILL.md
+├── references/
+├── scripts/
+└── assets/
+</code></pre>
+<p>This supports progressive disclosure, where the assistant discovers the skill through its name and description and loads detailed instructions when relevant.</p>
+<p><a href="https://developers.openai.com/codex/skills/">Codex Skills Documentation</a> · <a href="https://code.claude.com/docs/en/skills">Claude Code Skills Documentation</a></p>
+<hr/>
+<h4 id="answer-9">9. Custom skills we should develop ourselves</h4>
+<p>These would be specifically designed around RSingh Solutions and work with both tools.</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Skill</th>
+<th>Responsibility</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>rs-start</code></td>
+<td>Resume development from the current project state</td>
+</tr>
+<tr>
+<td><code>rs-spec</code></td>
+<td>Convert an idea into a feature specification</td>
+</tr>
+<tr>
+<td><code>rs-plan</code></td>
+<td>Create an implementation plan</td>
+</tr>
+<tr>
+<td><code>rs-feature</code></td>
+<td>Implement a feature by ID</td>
+</tr>
+<tr>
+<td><code>rs-design</code></td>
+<td>Apply RSingh Solutions branding</td>
+</tr>
+<tr>
+<td><code>rs-product</code></td>
+<td>Develop a digital product</td>
+</tr>
+<tr>
+<td><code>rs-product-review</code></td>
+<td>Validate a product before selling</td>
+</tr>
+<tr>
+<td><code>rs-review</code></td>
+<td>Review completed development</td>
+</tr>
+<tr>
+<td><code>rs-docs</code></td>
+<td>Maintain project documentation</td>
+</tr>
+<tr>
+<td><code>rs-handoff</code></td>
+<td>Save progress for the next coding session</td>
+</tr>
+<tr>
+<td><code>rs-release</code></td>
+<td>Verify launch readiness</td>
+</tr>
+</tbody>
+</table></div>
+<p>For example, you could use the following commands.</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Task</th>
+<th>Codex</th>
+<th>Claude Code</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Resume project</td>
+<td><code>$rs-start</code></td>
+<td><code>/rs-start</code></td>
+</tr>
+<tr>
+<td>Build homepage</td>
+<td><code>$rs-feature W01</code></td>
+<td><code>/rs-feature W01</code></td>
+</tr>
+<tr>
+<td>Build expense tracker</td>
+<td><code>$rs-product P01</code></td>
+<td><code>/rs-product P01</code></td>
+</tr>
+<tr>
+<td>Review implementation</td>
+<td><code>$rs-review</code></td>
+<td><code>/rs-review</code></td>
+</tr>
+<tr>
+<td>End session</td>
+<td><code>$rs-handoff</code></td>
+<td><code>/rs-handoff</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>These are proposed custom commands that would become available after creating and installing the corresponding skills.</p>
+<hr/>
+<h4 id="answer-10">10. My recommended minimum starter pack</h4>
+<p>I would begin with <strong>10 downloadable skills and three custom skills</strong>.</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>#</th>
+<th>Skill</th>
+<th>Source</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td><code>brainstorming</code></td>
+<td>Superpowers</td>
+</tr>
+<tr>
+<td>2</td>
+<td><code>writing-plans</code></td>
+<td>Superpowers</td>
+</tr>
+<tr>
+<td>3</td>
+<td><code>executing-plans</code></td>
+<td>Superpowers</td>
+</tr>
+<tr>
+<td>4</td>
+<td><code>frontend-design</code></td>
+<td>Anthropic</td>
+</tr>
+<tr>
+<td>5</td>
+<td><code>web-design-guidelines</code></td>
+<td>Vercel</td>
+</tr>
+<tr>
+<td>6</td>
+<td><code>vercel-react-best-practices</code></td>
+<td>Vercel</td>
+</tr>
+<tr>
+<td>7</td>
+<td><code>playwright-cli</code></td>
+<td>Microsoft</td>
+</tr>
+<tr>
+<td>8</td>
+<td><code>systematic-debugging</code></td>
+<td>Superpowers</td>
+</tr>
+<tr>
+<td>9</td>
+<td><code>verification-before-completion</code></td>
+<td>Superpowers</td>
+</tr>
+<tr>
+<td>10</td>
+<td><code>test-driven-development</code></td>
+<td>Superpowers</td>
+</tr>
+<tr>
+<td>11</td>
+<td><code>rs-feature</code></td>
+<td>Custom</td>
+</tr>
+<tr>
+<td>12</td>
+<td><code>rs-product</code></td>
+<td>Custom</td>
+</tr>
+<tr>
+<td>13</td>
+<td><code>rs-handoff</code></td>
+<td>Custom</td>
+</tr>
+</tbody>
+</table></div>
+<p>Add database, security, deployment, document and automation specialists as those development phases begin.</p>
+<p><strong>My recommendation is to keep the initial installation small.</strong> Even though skills load their detailed instructions on demand, their discovery metadata can still contribute to context usage.</p>
+<p>Our ideal starting setup would therefore be:</p>
+<ul>
+<li><strong>2</strong> lightweight AI instruction files.</li>
+<li><strong>4</strong> shared project documentation files.</li>
+<li><strong>10</strong> downloadable development skills.</li>
+<li><strong>3</strong> custom business-specific skills.</li>
+<li><strong>1</strong> shared Git repository.</li>
+</ul>
+<p>No skills have been installed yet.</p></article><h3 id="owner-tools">Owner-requested tools · 17 December 2026</h3><p>Added at the owner's request. Nothing is installed yet. Review each source and install one at a time, then record the version in docs/MVP.md. Commands were checked against the official pages on 17 December 2026.</p><div class="scroll"><table><thead><tr><th>Tool</th><th>What it does</th><th>Install or run</th><th>Notes for this project</th></tr></thead><tbody>
+<tr><td><a href="https://github.com/headroomlabs-ai/headroom">Headroom</a></td><td>Local context-compression proxy. Shrinks tool output, logs and files before they reach the model, so a $20 plan lasts longer.</td><td><code>uv tool install --python 3.13 "headroom-ai[all]"</code> then <code>headroom wrap claude</code> or <code>headroom wrap codex</code>. Undo with <code>headroom unwrap claude</code>.</td><td>Needs Python 3.11+ (uv is already on the Mac). It routes traffic through a local proxy on port 8787. Telemetry is on by default: set <code>HEADROOM_TELEMETRY=off</code>. Intel Macs have no prebuilt ONNX Runtime, so check its Intel guide. Confirm it works with subscription sign-in before relying on it. Try it last, after the basic setup works.</td></tr>
+<tr><td><a href="https://playwright.dev/agent-cli/skills">Playwright CLI and skill</a></td><td>Lets the assistant drive a real browser to check pages, forms and layouts. Already planned for M1 testing.</td><td><code>npm install -g @playwright/cli@latest</code>, then in beginer <code>playwright-cli install --skills</code> (Claude Code, .claude/skills) and <code>playwright-cli install --skills=agents</code> (.agents/skills for Codex).</td><td>Needs Node 20+. For automated tests, add <code>@playwright/test</code> to apps/web in M1. If Playwright 1.59+ is a project dependency, <code>npx playwright cli</code> works without the global install.</td></tr>
+<tr><td><a href="https://github.com/ryoppippi/ccusage">ccusage</a></td><td>Reads the local session logs and reports token use and estimated cost by day, month and session.</td><td>Claude Code: <code>npx ccusage@latest</code>. Codex: <code>npx @ccusage/codex@latest</code>.</td><td>Runs on demand, no install needed. Use it at the end of a session to see how much of each plan the work used. It only reads local files.</td></tr>
+<tr><td>“antai” skill</td><td>Not yet identified.</td><td>Pending owner confirmation.</td><td>Possible meanings: Anthropic's official skills (github.com/anthropics/skills), Antigravity Awesome Skills, or the Ant Design skill. Add it here once the owner confirms.</td></tr>
+</tbody></table></div>
+<h3 id="team-plugins">AI development team plugins · 17 December 2026</h3><p>The owner's chosen plugins for the Claude Code and Codex team. All five are listed in Anthropic's official Claude Code marketplace, <code>claude-plugins-official</code>, which Claude Code adds automatically. Nothing is installed yet. Each plugin adds some tokens to every turn, which matters on a $20 plan. After installing, check with <code>claude plugin details &lt;name&gt;</code> and turn off anything you don't use. Install at project scope (<code>--scope project</code>) so the setting lives in this folder's <code>.claude/settings.json</code>. That file holds no secrets, so it is safe in the public repo.</p><div class="scroll"><table><thead><tr><th>Plugin</th><th>Role in the team</th><th>Claude Code</th><th>Codex</th><th>When</th></tr></thead><tbody>
+<tr><td><a href="https://github.com/obra/superpowers">Superpowers</a></td><td>Working method: brainstorm, write a plan, test first, debug systematically, verify before calling work done.</td><td><code>/plugin install superpowers@claude-plugins-official</code> (or the author's marketplace: <code>/plugin marketplace add obra/superpowers-marketplace</code>, then <code>/plugin install superpowers@superpowers-marketplace</code>)</td><td><code>git clone https://github.com/obra/superpowers.git ~/.codex/superpowers</code>, then <code>mkdir -p ~/.agents/skills &amp;&amp; ln -s ~/.codex/superpowers/skills ~/.agents/skills/superpowers</code>. Restart Codex.</td><td>M0</td></tr>
+<tr><td>feature-dev</td><td>Guided feature workflow with agents that explore the code, design the architecture and review quality.</td><td><code>/plugin install feature-dev@claude-plugins-official</code></td><td>Claude Code only. In Codex, use the Superpowers planning skills instead.</td><td>M1</td></tr>
+<tr><td>frontend-design</td><td>Builds polished, non-generic interfaces. Pair it with docs/DESIGN.md so it keeps the RS brand.</td><td><code>/plugin install frontend-design@claude-plugins-official</code></td><td>Claude Code only as a plugin. The same skill is published in github.com/anthropics/skills and can be copied into .agents/skills after review.</td><td>M1</td></tr>
+<tr><td>Playwright</td><td>Microsoft's browser MCP server: open pages, click, fill forms, take screenshots, run end-to-end checks.</td><td><code>/plugin install playwright@claude-plugins-official</code></td><td>Use the Playwright CLI skill (<code>playwright-cli install --skills=agents</code>, see above), or add the Playwright MCP server in Codex's MCP settings.</td><td>M1</td></tr>
+<tr><td>code-review</td><td>Reviews a pull request with several specialised agents and filters out low-confidence findings.</td><td><code>/plugin install code-review@claude-plugins-official</code></td><td>Claude Code only. Codex has its own built-in <code>/review</code>. Use one assistant to build and the other to review.</td><td>M1, every PR</td></tr>
+</tbody></table></div><p>From a normal shell the same installs are <code>claude plugin install &lt;name&gt;@claude-plugins-official --scope project</code>. Read each plugin's details pane before installing, because plugins can run hooks and MCP servers. Sources: <a href="https://code.claude.com/docs/en/discover-plugins">Claude Code plugin docs</a>, <a href="https://github.com/anthropics/claude-plugins-official">claude-plugins-official</a>, <a href="https://github.com/obra/superpowers">obra/superpowers</a>.</p>
+<h3 id="extra-skills">Extra skills from the owner's list · 17 December 2026</h3><p>Added where they fill a gap. Anthropic <code>document-skills</code> (pdf, docx, xlsx, pptx) for the M3 ebook PDFs, and <code>example-skills</code> for skill-creator: <code>/plugin marketplace add anthropics/skills</code>, then <code>/plugin install document-skills@anthropic-agent-skills</code>. Vercel <code>vercel-react-best-practices</code> and <code>web-design-guidelines</code> for M1. Claude Code's built-in <code>/security-review</code> before merging server code. Not added because already covered: PRD skills, TDD, workflow packs, UI/UX Pro Max, AccessLint and codebase mapping. Details in docs/SKILLS-GUIDE.md.</p></section></main><a href="#contents" id="toplink">↑ Contents</a>
+<style>nav a[hidden]{display:none}</style></html>

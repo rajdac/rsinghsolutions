@@ -37,4 +37,4 @@ Never move or delete an accepted tag. If something was missed, fix it in a new c
 3. Before `git restore --source=<tag> <file>`, check that the file has no uncommitted edits, tell the owner it will be replaced, and get a yes.
 4. Show `git diff`, then save it as above.
 
-Git has no copy of ignored files: planning/, products/private/, automations/private/, automations/personal/ and .env files. Say so and point to the owner's backup. Never run `git clean`, `git reset --hard` or `git push --force`.
+Git has no copy of ignored files: planning/archive/, products/private/, automations/private/, automations/personal/ and .env files. Say so and point to the owner's backup. Never run `git clean`, `git reset --hard` or `git push --force`.

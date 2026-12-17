@@ -1,0 +1,2613 @@
+<!DOCTYPE html>
+
+<html lang="en"><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/><title>RSingh Solutions · Development handbook</title>
+<style>
+*{box-sizing:border-box}html{scroll-padding:24px}body{margin:0;color:#193737;background:#f5f9f8;font:16px/1.65 system-ui}aside{position:fixed;inset:0 auto 0 0;width:290px;overflow:auto;background:#102e30;color:white;padding:28px 16px}b{display:block;font-size:19px;padding:0 10px}input,button{font:inherit;border:1px solid #ffffff38;background:#ffffff0d;color:white;border-radius:7px;padding:8px 12px;width:100%;margin:16px 0}input::placeholder{color:#bed3d2}button{cursor:pointer}nav a{display:block;padding:7px 9px;color:#e3f2f1;font-size:14px;text-decoration:none;border-radius:6px}small{color:#83d3c8;margin-right:7px;font-variant-numeric:tabular-nums}nav a:hover,nav a.on,button:hover{background:#20605c}main{margin-left:290px;padding:48px 5vw 90px;max-width:1280px}h1,h2,h3,h4{line-height:1.2;letter-spacing:-.025em}h1{font:normal clamp(38px,5vw,65px)/1.04 Georgia;margin:14px 0}h2{font-size:32px;margin:8px 0 24px}h3{margin:36px 0 12px;color:#006e68;font-size:22px}h4{font-size:18px}label{color:#00756d;letter-spacing:.14em;font-size:12px;font-weight:700}section{padding:clamp(16px,3vw,42px);background:white;border:1px solid #d9e7e4;border-radius:14px;margin:26px 0}a{color:#006e68}p,li,td{overflow-wrap:anywhere}li{margin:5px 0}.scroll,pre{overflow:auto;margin:18px 0 24px}table{width:100%;font-size:14px;border-collapse:collapse;line-height:1.5;min-width:510px}th,td{text-align:left;vertical-align:top;padding:11px;border-bottom:1px solid #dce8e6}th{color:#fff;background:#14514e}tr:nth-child(odd) td{background:#f4f8f8}td:first-child{font-weight:600}pre{background:#102e30;color:#dcf7f3;padding:20px;border-radius:9px;font:13px/1.55 Menlo,monospace}blockquote{margin:0;padding:16px;background:#e6f5f3;border-left:4px solid teal}#toplink{position:fixed;bottom:14px;right:14px;background:#006e68;color:white;padding:7px 14px;border-radius:24px;text-decoration:none}
+@media(max-width:900px){aside{position:static;width:auto;max-height:300px}main{margin:0;padding:24px 12px}}
+@media print{aside,#toplink{display:none}body{background:white;font-size:10pt}main,section{margin:0;padding:0;border:none}section{display:block!important;break-before:page}section:first-of-type{break-before:auto}table{min-width:0;font-size:9pt}pre{white-space:pre-wrap;overflow-wrap:anywhere;color:black;background:white;font-size:8pt}.scroll,pre{overflow:visible}tr,h3,h4{break-inside:avoid}h2,h3,h4{break-after:avoid}th{color:black;background:#eee}}
+
+main{overflow-wrap:anywhere;min-width:0}pre{overflow-wrap:normal}main a{color:#00665e}aside{z-index:1}
+.tiles,.swatches{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:22px 0}.tiles div,.quick,.tracker{background:#e6f5f3;border-radius:12px;padding:16px}.tiles strong{display:block;font-size:26px;color:#005f5a}.tiles div,.swatches{font-size:14px}.quick p{margin:6px 0}.swatches i{display:block;height:58px;border:1px solid #153d3a24;border-radius:9px}
+main input[type=checkbox]{accent-color:#007f79;width:18px;height:18px;margin:0 8px 0 0;vertical-align:middle;flex:none;cursor:pointer}
+#s4 td:first-child{white-space:nowrap}.check{list-style:none;margin:10px 0 10px -22px}.check label{display:flex;align-items:baseline;cursor:pointer;font:inherit;letter-spacing:normal;text-transform:none;color:inherit}
+#s4 tr:has(:checked) td,.check:has(:checked){background:#d6f3e8}.tracker small{display:block;color:#255653}.tracker progress{display:block;width:100%;accent-color:#007f79}
+@media(max-width:900px){.tiles,.swatches{grid-template-columns:repeat(2,minmax(0,1fr))}aside{max-height:40vh}.scroll{max-width:100%}section{min-width:0}}
+@media print{.tiles,.quick,.tracker{break-inside:avoid}.swatches i{print-color-adjust:exact;-webkit-print-color-adjust:exact}main a{color:inherit}}
+#s8 td a,.jump a{color:#006961;font-weight:600;text-underline-offset:3px}#s8 td:first-child{min-width:136px}#s8 table{table-layout:auto}#s8 td{overflow-wrap:anywhere}.jump{padding:12px 16px;background:#e6f5f3;border-radius:8px}#s8 h3{scroll-margin-top:24px}#original-skills{border-top:4px solid #007f79;margin-top:52px;padding-top:28px}#original-skills h4{margin-top:38px;color:#006e68;font-size:21px}#original-skills h5{font-size:17px;margin-bottom:8px}.answer-toc{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(280px,100%),1fr));gap:8px;padding:15px;background:#e6f5f3;border-radius:10px}.answer-toc a{font-size:14px}@media print{#original-skills{break-before:page}}
+nav .group{padding:18px 8px 4px;color:#87dcd0;text-transform:uppercase;font-size:12px;letter-spacing:.14em;font-weight:700}nav a{display:flex;gap:5px;line-height:1.35}nav small{min-width:26px}main{overflow-wrap:anywhere}section{scroll-margin-top:10px}.setup{padding:0;list-style:none}.setup li{display:flex;align-items:baseline;padding:12px;border-bottom:1px solid #d3e9e6;gap:3px}.setup a{font-weight:700}.setup label{display:block;cursor:pointer;color:#24403e;text-transform:none;font:inherit;letter-spacing:normal}.setup li:has(:checked){background:#e3f5ee}summary{cursor:pointer;font-weight:700;color:#006760}#development h2{font-size:clamp(28px,4vw,43px)}#development{border-top:6px solid teal}.part>section pre{overflow-wrap:normal}.part>section td code{overflow-wrap:anywhere}#s8 details[open] summary{margin-bottom:22px}
+@media print{section{break-before:page!important}#development .tracker{break-inside:avoid}.part>section pre{white-space:pre-wrap;overflow-wrap:anywhere}th,td{padding:4px}a{color:inherit}.setup li{break-inside:avoid}details{break-before:page}}
+</style>
+<aside id="contents"><b>RSingh Solutions</b><input aria-label="Filter chapters" placeholder="Filter chapters by keyword" type="search"/><nav><div class="group">Development</div><a href="#development"><small>D01</small>Development environment and delivery</a><a href="#local"><small>D02</small>Mac software and VS Code</a><a href="#scaffold"><small>D03</small>First local website and libraries</a><a href="#s6"><small>D04</small>Local configuration reference</a><a href="#s5"><small>D05</small>Mac storage &amp; commands</a><a href="#budget"><small>D06</small>Two subscriptions and one project memory</a><a href="#s7"><small>D07</small>Shared tasks and handoffs</a><a href="#s8"><small>D08</small>Superpowers and shared skills</a><a href="#git-first"><small>D09</small>Local Git and public GitHub</a><a href="#s11"><small>D10</small>Branch ownership and release types</a><a href="#s9"><small>D11</small>VPS architecture and capacity</a><a href="#s10"><small>D12</small>Jobs &amp; automation</a><a href="#build-first"><small>D13</small>GitHub to staging to production</a><a href="#s12"><small>D14</small>Deployment checks and recovery</a><a href="#s13"><small>D15</small>Release checks</a><a href="#migration"><small>D16</small>VPS migration and restore</a></nav><button onclick="window.print()">Print full document</button></aside>
+<main><header><label>17 DEC 2026 · DEVELOPMENT HANDBOOK</label><h1>From Mac to production</h1><div class="owner-update" style="border:2px solid #007F79;background:#E6F5F3;color:#102A2A;padding:12px 16px;margin:16px 0;border-radius:8px"><strong>Owner update · 17 December 2026.</strong> These decisions replace anything older in this guide. (1) Razorpay is deferred until after the development MVP, to a separate stage P1. M5 builds orders and protected delivery with a test payment step that cannot run in production, and M6 is a services-only release. (2) The GitHub repository rajdac/rsinghsolutions is <strong>public</strong> (free plan). Never commit secrets, customer data, paid ebooks, paid n8n templates or workflow exports; keep them in the ignored products/private/ and automations/private/ folders. GHCR images stay private. (3) The local n8n on the Mac is used for development and the VPS n8n for staging and live, in a separate test project. (4) Keep the beginer folder. Claude Code and Codex both work in it. Docker 29.10.2 is installed. The VPS is reachable. rsinghsolutions.com is active but serves no site yet. The live Markdown files (PROJECT_CONTEXT.md and docs/) are the current source of truth.</div><p>RSingh Solutions · Local setup, shared assistant context, GitHub and Coolify. <a href="#development">Start the checklist</a>.</p></header><div hidden="" id="empty">No matching chapters. Clear the search to show all.</div><div class="part" id="part-development"><section id="development"><label>DEVELOPMENT   /   D01</label><h2>Development environment and delivery</h2><p><strong>Start here on your Mac.</strong> Keep one project folder and let both assistants read the same files. Get a local page running first. Push a reviewed commit to GitHub, test a private staging deployment, then promote the identical image to the public domain.</p>
+<pre><code>Mac · beginer/  →  local Git commit  →  GitHub public repository 
+                                              ↓
+                              GitHub Actions tests and builds
+                                              ↓
+                               GHCR private Docker image
+                                              ↓
+                       Coolify · staging.rsinghsolutions.com
+                                              ↓
+                         owner approval · same image digest
+                                              ↓
+                            Coolify · rsinghsolutions.com
+</code></pre>
+<p><strong>What is ready.</strong> The downloadable kit contains templates, two matching sets of three project skills, VS Code recommendations, a local Compose file and inactive preview build examples. Nothing was installed, published or connected by preparing these files.</p>
+<p><strong>What still needs work.</strong> Docker Desktop must be started and checked. Confirm a normal terminal can find pnpm, initialize Git, set up the GitHub repository and verify access to Coolify and Cloudflare. All commands below are instructions for you to review. A checked box records your assessment only.</p>
+<h3>Initial checklist</h3><div class="tracker"><strong class="count"></strong><progress value="0"></progress><small>Local checklist · keep shared evidence in docs/MVP.md</small></div><ol class="setup"><li><input id="env1" type="checkbox"/><div><a href="#local">01 · Mac and editor</a><label for="env1">Verify the development folder, Node, npm, pnpm, Git and the Docker engine in a normal terminal.</label></div></li><li><input id="env2" type="checkbox"/><div><a href="#s7">02 · Shared context</a><label for="env2">Open the same folder in both assistants. Confirm both independently report DEV-001 and W01.</label></div></li><li><input id="env3" type="checkbox"/><div><a href="#s8">03 · Skills</a><label for="env3">Verify the project skills in fresh sessions and run one read-only review.</label></div></li><li><input id="env4" type="checkbox"/><div><a href="#scaffold">04 · Local preview</a><label for="env4">Run Next.js and inspect the homepage on desktop and mobile.</label></div></li><li><input id="env5" type="checkbox"/><div><a href="#compose">05 · Local services</a><label for="env5">Test PostgreSQL, Redis and Mailpit with fictional data.</label></div></li><li><input id="env6" type="checkbox"/><div><a href="#git-first">06 · Git baseline</a><label for="env6">Inspect staged files for secrets and confirm the initial commit.</label></div></li><li><input id="env7" type="checkbox"/><div><a href="#github-first">07 · GitHub</a><label for="env7">Check the private origin, permissions and the first pushed commit.</label></div></li><li><input id="env8" type="checkbox"/><div><a href="#build-first">08 · Private build</a><label for="env8">Review the successful CI run and record the GHCR digest.</label></div></li><li><input id="env9" type="checkbox"/><div><a href="#s9">09 · VPS readiness</a><label for="env9">Record server capacity, private access, backups and recovery owner.</label></div></li><li><input id="env10" type="checkbox"/><div><a href="#stage-first">10 · Staging</a><label for="env10">Confirm protected HTTPS staging, synthetic journeys and the exact digest.</label></div></li><li><input id="env11" type="checkbox"/><div><a href="#s12">11 · Rollback</a><label for="env11">Rehearse restoring a previous build and verify its data compatibility.</label></div></li><li><input id="env12" type="checkbox"/><div><a href="#s13">12 · Launch decision</a><label for="env12">Complete the applicable release checks and record owner approval.</label></div></li><li><input id="env13" type="checkbox"/><div><a href="#live-first">13 · Production</a><label for="env13">Verify the live hostname, release version, health, callbacks and worker queues.</label></div></li></ol></section><section id="local"><label>DEVELOPMENT   /   D02</label><h2>Mac software and VS Code</h2><h3>Updated audit · 17 December 2026</h3>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Item</th>
+<th>Observed state</th>
+<th>What to do</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Mac</td>
+<td>macOS 15.7.2, Intel, 16 GB RAM, 16 logical CPUs, Zsh. Latest free space 42 GiB.</td>
+<td>Start with the current space. See <a href="#s5">storage snapshot</a> for the earlier partial scan.</td>
+</tr>
+<tr>
+<td>Node and npm</td>
+<td>/usr/local/bin/node now reports 26.15.0. npm reports 11.21.3.</td>
+<td>The previous simdjson error no longer reproduces. Keep the working Node 26 line for the preview. No repair or downgrade is planned.</td>
+</tr>
+<tr>
+<td>pnpm</td>
+<td>The visible binary comes from the Codex runtime.</td>
+<td>Check an independent Terminal. Use the same pinned pnpm version for both assistants, CI and Docker.</td>
+</tr>
+<tr>
+<td>Git</td>
+<td>2.56.1. No local repository detected. GitHub CLI missing.</td>
+<td>Review identity, initialize once and use the GitHub CLI or a verified existing remote.</td>
+</tr>
+<tr>
+<td>Docker Desktop</td>
+<td>Docker 29.10.2 and Compose 5.5.0 installed (owner, 17 Dec). The desktop-linux socket was unavailable at the earlier audit.</td>
+<td>Start the app, wait for readiness, then verify client and server.</td>
+</tr>
+<tr>
+<td>Python</td>
+<td>Python 3.10.18 and uv 0.11.24 available.</td>
+<td>Keep the existing interpreter for suitable tasks. Use uv-managed virtual environments for future Python work.</td>
+</tr>
+<tr>
+<td>Editors and network</td>
+<td>VS Code, Chrome, Codex, Claude Code, Cursor, Homebrew and private network found.</td>
+<td>Use VS Code as the shared viewer. Verify private connectivity separately. Cursor is optional.</td>
+</tr>
+</tbody>
+</table></div>
+<h3>Step 1 · Verify in macOS Terminal</h3>
+<pre><code class="language-bash">cd ~/projects/rsinghsolutions/beginer
+pwd
+command -v node npm pnpm git docker code claude codex
+node -v
+npm -v
+git --version
+python3 --version
+uv --version
+docker compose version
+open -a Docker
+</code></pre>
+<p>Once Docker Desktop reports it is ready, run <code>docker version</code> and <code>docker info</code>. Both client and server must respond. If a binary is missing only in VS Code, restart the terminal and compare <code>command -v</code> in each shell. Install <a href="https://docs.docker.com/desktop/setup/install/mac-install/">Docker Desktop</a> only if absent.</p>
+<h3>Step 2 · Fill only the gaps</h3>
+<p>If pnpm is missing from a regular shell, use a user-owned npm prefix for the example below. Skip it if pnpm 10 already works. Keep the PATH line once in your Zsh startup configuration if you use this prefix. Use <a href="https://github.com/nvm-sh/nvm">nvm</a> only if you need to isolate Node versions. The example assumes Node 26. See <a href="https://pnpm.io/installation">pnpm installation</a>.</p>
+<pre><code class="language-bash">npm install --global --prefix "$HOME/.local" pnpm@10
+export PATH="$HOME/.local/bin:$PATH"
+pnpm --version
+# Optional helper used by the GitHub steps
+brew install gh
+gh --version
+</code></pre>
+<h3>Step 3 · Configure the editor</h3>
+<p>Open the project root with <code>code .</code>. Use the Extensions view, search by the exact ID and confirm the publisher. The kit contains a recommendations file. It does not install extensions.</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Extension or tool</th>
+<th>Exact identifier</th>
+<th>Use</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://marketplace.visualstudio.com/items?itemName=anthropic.claude-code">Claude Code by Anthropic</a></td>
+<td>anthropic.claude-code</td>
+<td>Official extension files found. Verify that it is enabled and signed into your Claude account. Two other Claude-branded extensions were also present. Review or disable unused ones to avoid confusion.</td>
+</tr>
+<tr>
+<td><a href="https://marketplace.visualstudio.com/items?itemName=openai.chatgpt">Codex by OpenAI</a></td>
+<td>openai.chatgpt</td>
+<td>Optional if you prefer Codex desktop. No matching extension folder was found in the default VS Code profile.</td>
+</tr>
+<tr>
+<td>ESLint and Prettier</td>
+<td>dbaeumer.vscode-eslint · esbenp.prettier-vscode</td>
+<td>Lint and format. Choose one default formatter.</td>
+</tr>
+<tr>
+<td>Tailwind CSS IntelliSense</td>
+<td>bradlc.vscode-tailwindcss</td>
+<td>Class completion and theme hints.</td>
+</tr>
+<tr>
+<td>Playwright Test</td>
+<td>ms-playwright.playwright</td>
+<td>Inspect failed browser tests and traces.</td>
+</tr>
+<tr>
+<td>Python and Pylance</td>
+<td>ms-python.python · ms-python.vscode-pylance</td>
+<td>Files found. Select the project virtual environment when using Python.</td>
+</tr>
+<tr>
+<td>YAML and GitHub Actions</td>
+<td>redhat.vscode-yaml · github.vscode-github-actions</td>
+<td>Check Compose and workflow syntax.</td>
+</tr>
+</tbody>
+</table></div>
+<p>The VS Code terminal and Codex desktop may have different PATH settings. Compare <code>node -v</code>, <code>pnpm -v</code> and <code>git status</code> in both after setup. Never paste production keys into an assistant.</p></section><section id="scaffold"><label>DEVELOPMENT   /   D03</label><h2>First local website and libraries</h2><h3>Step 4 · Prepare a clean workspace</h3>
+<p>Unzip the starter kit outside beginer. Inspect hidden files. Copy the <strong>contents</strong> of the starter folder to beginer, including .agents, .claude, .vscode and the ignore files. Keep just one set of active docs. Compare existing files before replacing them. Keep the HTML guides and ZIP downloads outside the Git project. Never copy the entire planning archive into an assistant prompt.</p>
+<p>The following is a one-time example for an empty application workspace. Stop if package.json, pnpm-workspace.yaml, .nvmrc or apps/web already exists. It generates a workspace with examples for the current machine. Review package sources and versions before running.</p>
+<pre><code class="language-bash">cd ~/projects/rsinghsolutions/beginer
+printf '26\n' &gt; .nvmrc
+printf 'packages:\n  - "apps/*"\n  - "packages/*"\n' &gt; pnpm-workspace.yaml
+node -e 'const p={name:"rsingh",private:true,packageManager:"pnpm@"+process.argv[1],scripts:{dev:"pnpm -C apps/web dev",build:"pnpm -C apps/web build"}}; require("fs").writeFileSync("package.json",JSON.stringify(p,null,2)+"\n",{flag:"wx"})' "$(pnpm -v)"
+mkdir -p apps
+pnpm dlx create-next-app@latest apps/web --ts --eslint --tailwind --app --src-dir --use-pnpm --disable-git --skip-install --yes
+pnpm install
+pnpm dev
+</code></pre>
+<p>Open <a href="http://localhost:3000">localhost:3000</a>. Edit a heading in apps/web/src/app/page.tsx and verify hot reload. Stop the server with Control-C. Run <code>pnpm -C apps/web exec eslint .</code>, <code>pnpm -C apps/web exec tsc --noEmit</code> and <code>pnpm build</code>. Verify a single root lockfile. The other root scripts in the reference chapter must be implemented before use. <a href="https://nextjs.org/docs/app/getting-started/installation">Next.js installation guide</a></p>
+<h3>Library inventory by milestone</h3>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Stage</th>
+<th>Software or packages</th>
+<th>Responsibility</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Preview</td>
+<td>next, react, react-dom, typescript, @types/node, @types/react, @types/react-dom, tailwindcss, @tailwindcss/postcss, eslint, eslint-config-next</td>
+<td>Scaffolded framework, types, styling and source checks. Confirm versions in package.json.</td>
+</tr>
+<tr>
+<td>UI</td>
+<td>shadcn CLI and chosen components, lucide-react, motion, clsx, tailwind-merge, class-variance-authority</td>
+<td>Add only components used. Let the component installer identify its dependencies.</td>
+</tr>
+<tr>
+<td>Input and testing</td>
+<td>zod, optional react-hook-form and @hookform/resolvers, prettier, vitest, jsdom, @testing-library/react, @testing-library/jest-dom, @playwright/test, @axe-core/playwright</td>
+<td>Validate server inputs and test UI, browser journeys and accessibility.</td>
+</tr>
+<tr>
+<td>Data and background jobs</td>
+<td>PostgreSQL, pg, @types/pg, drizzle-orm, drizzle-kit, redis, pg-boss</td>
+<td>Separate data, cache and retryable work. The redis npm client still needs a running Redis server.</td>
+</tr>
+<tr>
+<td>Commerce and email</td>
+<td>razorpay (stage P1 only), nodemailer with Mailpit, resend if selected, @aws-sdk/client-s3 and @aws-sdk/s3-request-presigner for R2</td>
+<td>Server-only payment, email and private storage adapters. Use test settings first.</td>
+</tr>
+<tr>
+<td>Automation</td>
+<td>n8n, Google Sheets credentials, HTTP webhooks, optional Cal.com link</td>
+<td>Use isolated workflows with test destinations. No AI service required for the launch path.</td>
+</tr>
+<tr>
+<td>Later</td>
+<td>better-auth, optional Payload CMS, pgvector, Ollama, Jev API, Python with uv and optional FastAPI, FFmpeg, speech and OCR tools</td>
+<td>Reassess before installing each module. No Supabase dependency.</td>
+</tr>
+</tbody>
+</table></div>
+<p>For the first automated check, install only after scaffolding. Keep UI dependencies inside apps/web. Run the browser install once and commit the lockfile.</p>
+<pre><code class="language-bash">pnpm -C apps/web add zod lucide-react
+pnpm -C apps/web add -D vitest @playwright/test @axe-core/playwright
+pnpm -C apps/web exec playwright install chromium
+</code></pre>
+<h3 id="compose">Step 5 · Local services</h3>
+<p>Use the supplied compose.local.yaml. Start from the root with Docker running and no existing .env. The password below is generated locally. If .env exists, inspect variable names privately and set POSTGRES_PASSWORD without overwriting other settings.</p>
+<pre><code class="language-bash">test -e .env || (umask 077; printf 'POSTGRES_PASSWORD=%s\n' "$(openssl rand -hex 24)" &gt; .env)
+docker compose -f compose.local.yaml config -q
+docker compose -f compose.local.yaml up -d
+docker compose -f compose.local.yaml ps
+docker compose -f compose.local.yaml exec postgres pg_isready -U rsdev -d rsingh_dev
+docker compose -f compose.local.yaml exec redis redis-cli ping
+</code></pre>
+<p>Expect PostgreSQL to accept connections, Redis to return PONG and <a href="http://localhost:8025">Mailpit</a> to show only test mail. In apps/web/.env.local set DATABASE_URL to the loopback PostgreSQL URI for rsdev and rsingh_dev with the same generated password. Use redis://127.0.0.1:6379 and SMTP 127.0.0.1 port 1025. Never expose credentials as NEXT_PUBLIC variables. Confirm both files are ignored before staging anything.</p>
+<p>Stop with <code>docker compose -f compose.local.yaml stop</code>. The supplied file omits n8n and Ollama. Add an optional isolated n8n profile when needed, or use a separately credentialed test workflow. Never connect the local store to live payments or the production database.</p>
+<h3>Optional Python exercise</h3>
+<pre><code class="language-bash">mkdir -p automations/python/invoice-processor
+cd automations/python/invoice-processor
+uv init --bare
+uv venv
+uv run python --version
+</code></pre>
+<p>Use this only in a new project. Add packages with uv add as needed, commit pyproject.toml and uv.lock, and exclude .venv. Python is optional for the first Next.js page.</p></section><section id="s6"><label>DEVELOPMENT   /   D04</label><h2>Local configuration reference</h2>
+
+<h3 id="dev-model">Local architecture</h3>
+<pre><code>Mac · Codex and Claude Code edit the same working tree in VS Code
+  ├─ Next.js in a local Node process → Chrome preview
+  ├─ Docker Compose → PostgreSQL, Redis, Mailpit and optional n8n
+  └─ Local checks → GitHub pull request → Actions → GHCR
+                                             ↓
+                             Coolify staging → approved release
+</code></pre>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Approach</th>
+<th>Runs on the Mac</th>
+<th>Runs in Docker</th>
+<th>Tradeoff</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Native</td>
+<td>App, database, cache, tools and workflow service</td>
+<td>Nothing required</td>
+<td>Direct debugging, more local service configuration to maintain.</td>
+</tr>
+<tr>
+<td>Fully containerized</td>
+<td>Editor and browser</td>
+<td>Application, worker and infrastructure</td>
+<td>Consistent isolation, more container overhead and file synchronization.</td>
+</tr>
+<tr>
+<td>Hybrid • proposed</td>
+<td>Next.js, test runner and Python virtual environments</td>
+<td>Databases, cache, mail testing and optional n8n</td>
+<td>Fast frontend edits with isolated supporting services.</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="dev-tools">Toolchain and daily workspace</h3>
+
+<p>Start with pnpm workspaces. Pin the package manager in the root package.json and keep the Node major consistent across local terminals, CI and Docker. Add Turborepo only if multiple applications make build coordination worthwhile.</p>
+<p>Keep each Python automation independent. For example, an invoice processor can use the following layout for scripts, transformation logic and tests. The store does not need a separate Python API at launch.</p>
+<pre><code>automations/python/invoice-processor/
+├── pyproject.toml
+├── uv.lock
+├── .venv/              local only, excluded from Git
+├── src/
+└── tests/
+</code></pre>
+
+
+<h3 id="dev-ports">Local services and testing boundaries</h3><div class="scroll"><table>
+<thead>
+<tr>
+<th>Tool or service</th>
+<th>Proposed local endpoint</th>
+<th>When used</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Next.js</td>
+<td>localhost:3000</td>
+<td>Frontend development</td>
+</tr>
+<tr>
+<td>PostgreSQL and Redis</td>
+<td>localhost:5432 and localhost:6379</td>
+<td>Data, jobs and cache</td>
+</tr>
+<tr>
+<td>Mailpit</td>
+<td>localhost:8025 for inbox</td>
+<td>Email tests</td>
+</tr>
+<tr>
+<td>n8n</td>
+<td>localhost:5678</td>
+<td>Optional workflow tests, separate profile to be added later.</td>
+</tr>
+<tr>
+<td>CRM, LMS and Python</td>
+<td>localhost:3001, 3002 and 8000</td>
+<td>Later modules only</td>
+</tr>
+</tbody>
+</table></div><p>Inspect migrations and seed data with Drizzle Studio. Use Mailpit to open order confirmations, invoices, download messages and future password resets without delivering to customers.</p>
+<p>Use an isolated local n8n instance for offline experiments or changes to triggers. When an integration depends on the existing VPS, use a separate test workflow and test credentials. Keep real recipients and triggers disabled. If local model testing is needed, use an approved private route to the existing VPS Ollama instance.</p>
+<p><a href="https://nodejs.org/en/about/previous-releases">Node.js releases</a> · <a href="https://nextjs.org/docs/app/getting-started/installation">Next.js installation</a> · <a href="https://docs.docker.com/compose/how-tos/profiles/">Docker Compose profiles</a></p>
+<p>Bind local development ports to loopback and check for conflicts. Use separate test and live credentials. Only variable names and placeholders belong in .env.example. Verify local ports and version choices before treating them as configured.</p>
+
+<h3 id="dev-memory">Proposed local resource allocation</h3><p>These are planning estimates.</p><div class="scroll"><table><tr><th>Application</th><th>Estimated RAM</th></tr><tr><td>macOS and background applications</td><td>4–5 GB</td></tr><tr><td>VS Code</td><td>0.5–1 GB</td></tr><tr><td>Chrome</td><td>1–2 GB</td></tr><tr><td>Codex</td><td>0.5–1.5 GB</td></tr><tr><td>Claude Code</td><td>0.3–0.8 GB</td></tr><tr><td>Next.js</td><td>0.5–1.5 GB</td></tr><tr><td>Docker and local services</td><td>2–4 GB</td></tr></table></div><p>We should start with a Docker Desktop memory budget of approximately 4 GB, measure utilization and adjust accordingly.</p><p>I would avoid installing additional large language models locally at this stage.</p><h3 id="dev-files">Complete development project structure</h3><p>This is the project structure I recommend establishing gradually.</p><pre>beginer/
+│
+├── AGENTS.md
+├── CLAUDE.md
+├── README.md
+│
+├── .gitignore
+├── .dockerignore
+├── .editorconfig
+├── .nvmrc
+├── .env.example
+├── compose.local.yaml
+├── sync-skills.sh
+│
+├── package.json
+├── pnpm-workspace.yaml
+├── pnpm-lock.yaml
+│
+├── apps/
+│   ├── web/
+│   │   ├── src/
+│   │   │   ├── app/
+│   │   │   ├── components/
+│   │   │   ├── features/
+│   │   │   ├── content/
+│   │   │   ├── lib/
+│   │   │   └── types/
+│   │   ├── public/
+│   │   ├── tests/
+│   │   ├── Dockerfile
+│   │   └── package.json
+│   │
+│   └── worker/
+│
+├── packages/
+│   ├── ui/
+│   ├── config/
+│   ├── database/
+│   └── contracts/
+│
+├── products/
+│   ├── ebooks/
+│   └── templates/
+│
+├── automations/
+│   ├── n8n/
+│   ├── personal/
+│   └── python/
+│
+├── assets/
+│   ├── branding/
+│   └── mockups/
+│
+├── infra/
+│   ├── docker/
+│   ├── compose/
+│   ├── scripts/
+│   └── backups/
+│
+├── docs/
+│   ├── MVP.md
+│   ├── FEATURES.md
+│   ├── DESIGN.md
+│   ├── ARCHITECTURE.md
+│   ├── INFRASTRUCTURE.md
+│   └── DEPLOYMENT.md
+│
+├── .agents/
+│   └── skills/
+│
+├── .claude/
+│   └── skills/
+│
+└── .github/
+    └── workflows/</pre><p>Future CRM and LMS applications will be added when needed.</p><h3 id="dev-cli">Standard development commands</h3><p>The preview setup defines dev and build. The rest of this table is a proposed script contract for later work.</p><p>These are proposed commands that we will define during setup.</p><div class="scroll"><table><tr><th>Command</th><th>Purpose</th></tr><tr><td>pnpm setup:local</td><td>Prepare local project dependencies</td></tr><tr><td>pnpm dev</td><td>Start website</td></tr><tr><td>pnpm dev:infra</td><td>Start PostgreSQL, Redis and Mailpit</td></tr><tr><td>pnpm dev:automation</td><td>Start optional n8n</td></tr><tr><td>pnpm dev:worker</td><td>Start background worker</td></tr><tr><td>pnpm dev:all</td><td>Start core development services</td></tr><tr><td>pnpm dev:stop</td><td>Stop local containers</td></tr><tr><td>pnpm db:migrate</td><td>Apply development migrations</td></tr><tr><td>pnpm db:seed</td><td>Load sample data</td></tr><tr><td>pnpm db:studio</td><td>Open database viewer</td></tr><tr><td>pnpm lint</td><td>Check code quality</td></tr><tr><td>pnpm typecheck</td><td>Verify TypeScript</td></tr><tr><td>pnpm test</td><td>Run unit tests</td></tr><tr><td>pnpm test:e2e</td><td>Run browser tests</td></tr><tr><td>pnpm build</td><td>Create production build</td></tr><tr><td>pnpm check</td><td>Run combined quality checks</td></tr></table></div><p>Once configured, your typical development session could start with:</p><pre>pnpm dev:infra
+pnpm dev</pre><p>Then open:</p><pre>http://localhost:3000</pre><h3 id="dev-env">Environment and secrets management</h3><p>We will keep separate credentials for each environment.</p><div class="scroll"><table><tr><th>Configuration</th><th>Development</th><th>Staging</th><th>Production</th></tr><tr><td>Database</td><td>Local</td><td>Test DB</td><td>Live DB</td></tr><tr><td>Redis</td><td>Local</td><td>Test instance</td><td>Production instance</td></tr><tr><td>Payments</td><td>Test payment step</td><td>Test step; Razorpay test keys in P1</td><td>Disabled until P1, then Razorpay live</td></tr><tr><td>Email</td><td>Mailpit</td><td>Test destination</td><td>Customer delivery</td></tr><tr><td>Storage</td><td>Local sample files</td><td>Test storage</td><td>Private storage</td></tr><tr><td>n8n</td><td>Installed local n8n</td><td>Test workflows</td><td>Live workflows</td></tr><tr><td>AI</td><td>Mock or local model</td><td>Test integration</td><td>Approved providers</td></tr></table></div><h4>Environment file example</h4><pre>APP_ENV=development
+APP_URL=http://localhost:3000
+
+DATABASE_URL=
+REDIS_URL=
+
+# Stage P1 only. Leave unset during the MVP.
+RAZORPAY_KEY_ID=
+RAZORPAY_KEY_SECRET=
+
+&lt;SECRET&gt;
+N8N_WEBHOOK_SECRET=
+
+&lt;SECRET&gt;
+
+SMTP_HOST=
+SMTP_PORT=
+
+STORAGE_ENDPOINT=
+STORAGE_BUCKET=</pre><p>Only placeholder files will be committed to Git. Live credentials will remain outside the repository.</p><h3 id="dev-tests">Automated testing environment</h3><p>Since we're using AI-assisted development, testing should be part of the development foundation.</p><div class="scroll"><table><tr><th>Testing category</th><th>Tool</th></tr><tr><td>Code quality</td><td>ESLint</td></tr><tr><td>Formatting</td><td>Prettier</td></tr><tr><td>Type safety</td><td>TypeScript</td></tr><tr><td>Unit testing</td><td>Vitest</td></tr><tr><td>Component testing</td><td>React Testing Library</td></tr><tr><td>Browser testing</td><td>Playwright</td></tr><tr><td>Email testing</td><td>Mailpit</td></tr><tr><td>Database testing</td><td>Isolated PostgreSQL</td></tr><tr><td>Payment testing</td><td>Test payment step (M5), Razorpay test mode (P1)</td></tr><tr><td>Workflow testing</td><td>n8n test workflows</td></tr><tr><td>Accessibility</td><td>axe-core</td></tr></table></div><h4>Example feature development cycle</h4><pre>Read feature requirements
+          ↓
+Define acceptance criteria
+          ↓
+Implement feature
+          ↓
+Run automated checks
+          ↓
+Test in browser
+          ↓
+Review with second AI assistant
+          ↓
+Fix issues
+          ↓
+Update documentation
+          ↓
+Commit changes</pre><h3 id="phase0">Phase 0 checklist</h3>
+<p>The original estimate was roughly 6–10 focused hours. The individual ranges below total 6 h to 10 h 45 min. These hours are included in the 105-hour launch plan. Start with a working shell, workspace and local preview. Spread optional setup across later milestones.</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Step</th><th>Minutes</th>
+<th>Work</th>
+<th>Evidence</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0.1</td><td>15–30</td>
+<td>Audit local development tools</td>
+<td>Intel Mac, 16 GB RAM, 16 logical CPUs. Earlier checks found Git 2.54.0 and Python 3.10.18. Recheck the current versions.</td>
+</tr>
+<tr>
+<td>0.2</td><td>30–60</td>
+<td>Pin Node and pnpm</td>
+<td>A fresh Mac terminal and both assistants report matching versions. Avoid relying on a private Codex runtime.</td>
+</tr>
+<tr>
+<td>0.3</td><td>30–45</td>
+<td>Restore the active project structure</td>
+<td>Both assistants see the same beginer root, docs and apps/web. Keep brainstorming archives in the sibling directory.</td>
+</tr>
+<tr>
+<td>0.4</td><td>30–45</td>
+<td>Establish version control</td>
+<td>Review ignores, author identity and the proposed private remote. Confirm no secrets or paid releases are staged.</td>
+</tr>
+<tr>
+<td>0.5</td><td>30–45</td>
+<td>Verify shared context</td>
+<td>A fresh session identifies W01, its design constraints and current owner.</td>
+</tr>
+<tr>
+<td>0.6</td><td>45–90</td>
+<td>Review selected skills</td>
+<td>Check source, version, license and dependencies. Verify discovery in each tool.</td>
+</tr>
+<tr>
+<td>0.7</td><td>30–45</td>
+<td>Pilot custom skills</td>
+<td>Exercise rs-feature, rs-product and rs-handoff using fixture data when created.</td>
+</tr>
+<tr>
+<td>0.8</td><td>45–90</td>
+<td>Confirm local infrastructure</td>
+<td>Verify Docker Desktop, Compose and isolated test data. Add PostgreSQL, Redis and Mailpit when needed.</td>
+</tr>
+<tr>
+<td>0.9</td><td>45–90</td>
+<td>Verify quality scripts</td>
+<td>Run lint, type checking, unit tests, production build and browser checks on implemented paths.</td>
+</tr>
+<tr>
+<td>0.10</td><td>15–30</td>
+<td>Inspect VPS and staging</td>
+<td>Record resource use and demonstrate a rollback while preserving existing n8n and Ollama.</td>
+</tr>
+<tr>
+<td>0.11</td><td>30–45</td>
+<td>Verify handoff</td>
+<td>One assistant records a completed check and another resumes using the same files.</td>
+</tr>
+<tr>
+<td>0.12</td><td>15–30</td>
+<td>Mark the baseline</td>
+<td>Keep a reviewed local commit, setup commands, open issues and next task.</td>
+</tr>
+</tbody>
+</table></div>
+
+
+<h3 id="dev-decisions">Decisions before configuration</h3>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Decision</th>
+<th>Working recommendation</th>
+<th>Confirm before changing</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Project name</td>
+<td>Decided 17 Dec 2026: keep beginer as the shared folder.</td>
+<td>Settled. Use the same path in both assistants.</td>
+</tr>
+<tr>
+<td>Repository</td>
+<td>Check whether rajdac/rsinghsolutions exists.</td>
+<td>Decided 17 Dec 2026: public repository (free plan). Keep paid files and secrets out of Git.</td>
+</tr>
+<tr>
+<td>Learning style</td>
+<td>The assistant explains each command, executes approved setup and verifies results.</td>
+<td>Use hands-on mode instead if the owner wants to run commands personally.</td>
+</tr>
+<tr>
+<td>Workspace</td>
+<td>Hybrid setup, existing Node 26, pnpm, VS Code, the installed local n8n for development and the VPS n8n for staging.</td>
+<td>Record accepted choices in docs/ARCHITECTURE.md and actual commands in README.md.</td>
+</tr>
+</tbody>
+</table></div>
+<h3>Example assignment board</h3>
+<p>Keep this in the Current section of docs/MVP.md. These are examples, not active assignments.</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Task</th>
+<th>Owner</th>
+<th>Status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>DEV-001 · Environment setup</td>
+<td>Codex</td>
+<td>Proposed</td>
+</tr>
+<tr>
+<td>WEB-001 · Design system</td>
+<td>Codex</td>
+<td>Pending setup</td>
+</tr>
+<tr>
+<td>CONTENT-001 · Ebook planning</td>
+<td>Claude Code</td>
+<td>Pending topic approval</td>
+</tr>
+<tr>
+<td>AUTO-001 · Lead automation</td>
+<td>Unassigned</td>
+<td>Pending</td>
+</tr>
+<tr>
+<td>QA-001 · Homepage review</td>
+<td>Claude Code</td>
+<td>Pending preview</td>
+</tr>
+</tbody>
+</table></div></section><section id="s5"><label>DEVELOPMENT   /   D05</label><h2>Mac storage &amp; commands</h2><p><strong>Earlier scan.</strong> This snapshot predates the 42 GiB reading in the Mac setup chapter. Check df -h . before large downloads.</p><p><strong>45 GiB available on 17 December 2026.</strong> The Mac reports 466 GiB capacity and 397 GiB used on the Data volume at 90% utilization. APFS volumes share free space. Count the 45 GiB once. The VPS has its own disk.</p>
+<h3>Largest folders in the home directory</h3>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Folder</th>
+<th style="text-align: right;">Measured GiB</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>~/Desktop</code></td>
+<td style="text-align: right;">130.84</td>
+</tr>
+<tr>
+<td><code>~/Downloads</code></td>
+<td style="text-align: right;">85.15</td>
+</tr>
+<tr>
+<td><code>~/Library</code></td>
+<td style="text-align: right;">48.14</td>
+</tr>
+<tr>
+<td><code>~/projects</code></td>
+<td style="text-align: right;">33.34</td>
+</tr>
+<tr>
+<td><code>~/.ollama</code></td>
+<td style="text-align: right;">18.54</td>
+</tr>
+<tr>
+<td><code>~/anaconda3</code></td>
+<td style="text-align: right;">12.28</td>
+</tr>
+<tr>
+<td><code>~/.cache</code></td>
+<td style="text-align: right;">3.50</td>
+</tr>
+<tr>
+<td><code>~/Movies</code></td>
+<td style="text-align: right;">3.27</td>
+</tr>
+<tr>
+<td><code>~/.npm</code></td>
+<td style="text-align: right;">3.08</td>
+</tr>
+<tr>
+<td><code>~/.vscode</code></td>
+<td style="text-align: right;">0.95</td>
+</tr>
+<tr>
+<td><code>~/Music</code></td>
+<td style="text-align: right;">0.95</td>
+</tr>
+<tr>
+<td><code>~/.cursor</code></td>
+<td style="text-align: right;">0.63</td>
+</tr>
+<tr>
+<td><code>~/.pyenv</code></td>
+<td style="text-align: right;">0.49</td>
+</tr>
+<tr>
+<td><code>~/.codex</code></td>
+<td style="text-align: right;">0.49</td>
+</tr>
+</tbody>
+</table></div>
+<h3>Largest folders on the Mac Data volume</h3>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Folder</th>
+<th style="text-align: right;">Measured GiB</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>/Users</code></td>
+<td style="text-align: right;">343.28</td>
+</tr>
+<tr>
+<td><code>/Applications</code></td>
+<td style="text-align: right;">28.85</td>
+</tr>
+<tr>
+<td><code>/usr</code></td>
+<td style="text-align: right;">10.32</td>
+</tr>
+<tr>
+<td><code>/private</code></td>
+<td style="text-align: right;">5.05</td>
+</tr>
+<tr>
+<td><code>/System</code></td>
+<td style="text-align: right;">3.44</td>
+</tr>
+<tr>
+<td><code>/Library</code></td>
+<td style="text-align: right;">3.22</td>
+</tr>
+<tr>
+<td><code>/Previous Content</code></td>
+<td style="text-align: right;">0.25</td>
+</tr>
+</tbody>
+</table></div>
+<p>The home folders are already included under /Users. Do not add the two tables together. The 17 December scan skipped inaccessible files. These are estimates of allocated space, not guaranteed savings. APFS snapshots, shared data and protected paths can affect totals.</p>
+<p><strong>Space planning.</strong> Earlier working estimate for development was roughly 9–21 GB of additional dependencies, browser binaries, local services, caches and product files. Start with the current space. Monitor Docker growth and review Desktop and Downloads first if more headroom is needed. Local .ollama and the VPS model are separate. No cleanup was performed.</p>
+<h3>Read-only Terminal reference for macOS Zsh</h3>
+<pre><code class="language-bash"># Available disk space on the volume containing the current folder
+df -h .
+
+# Files and directories like ls, including hidden entries, largest first
+du -sh ./*(DN) | sort -hr
+
+# Human-readable file sizes, no recursive directory totals
+ls -lhS
+
+# Home folders by size. The first line may be the home total.
+du -hd 1 ~ | sort -hr | head -21
+
+# Inspect the largest user folders
+du -hd 1 ~/Desktop | sort -hr | head -21
+du -hd 1 ~/Downloads | sort -hr | head -21
+du -hd 1 ~/Library | sort -hr | head -21
+du -hd 1 ~/projects | sort -hr | head -21
+
+# Inspect one filesystem, including only accessible paths
+du -xhd 1 /System/Volumes/Data | sort -hr
+
+# Docker engine must be running
+docker system df -v
+</code></pre><h3>Development storage allowance</h3>
+<p>The initial estimates were 0.5–1 GB for Node and pnpm, 1–3 GB for app dependencies, 1–2 GB for PostgreSQL and Redis images, 1–2 GB each for optional n8n and browser binaries, 3–8 GB for build caches and 1–3 GB for project files. That is about 8.5–21 GB of potential growth.</p>
+<p>Use <code>df -h .</code> for current space. For a list comparable to <code>ls -l</code> with recursive folder totals, run <code>du -sh ./*(DN) | sort -hr</code> in Zsh. For individual file sizes use <code>ls -lhS</code>. APFS availability is shared across volumes. There is no 50 GB minimum for starting development.</p></section><section id="budget"><label>DEVELOPMENT   /   D06</label><h2>Two subscriptions and one project memory</h2><p><strong>Budget assumption.</strong> You reported US$20 for each plan, so the base planning figure is US$40 per billing month before any taxes or extras. Account tiers, allowances and balances have not been inspected. Do not budget a fixed prompt count. Check usage in each account before long jobs.</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Decision</th>
+<th>Practical rule</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Sign in</td>
+<td>Select your ChatGPT account for Codex and your Claude subscription for Claude Code. Check the displayed account and billing mode. API billing is separate. Do not add an API key just to run a coding extension.</td>
+</tr>
+<tr>
+<td>Usage</td>
+<td>Review the <a href="https://help.openai.com/en/articles/11369540-using-codex-with-your-chatgpt-plan">Codex plan and usage information</a> and Claude Code’s <a href="https://code.claude.com/docs/en/costs">usage guide</a>. In Claude Code use /usage. Treat token-cost estimates separately from actual subscription charges.</td>
+</tr>
+<tr>
+<td>One lead per task</td>
+<td>Pick whichever assistant has the relevant context and available allowance. Use the other for independent content or a short review of risky changes. Avoid asking both to implement the same plan.</td>
+</tr>
+<tr>
+<td>Save room for release work</td>
+<td>Run checks locally first. Send one failing test and the relevant error lines. Use the second assistant for payment verification, migrations and rollback review. Skip second reviews for trivial copy changes.</td>
+</tr>
+<tr>
+<td>Avoid surprise costs</td>
+<td>Review extra usage settings before enabling them. GitHub Actions minutes, registry storage, hosting, external AI APIs and payment services have separate budgets. The coding subscriptions do not fund API calls from n8n or a public chatbot.</td>
+</tr>
+</tbody>
+</table></div>
+<h3>Shared context contract</h3>
+<p>Use the provided AGENTS.md as the common entry point and CLAUDE.md as its one-line import. Both assistants read the same checked-out files. Chat histories, usage limits, permissions and unsaved changes are separate. Keep the current handoff in docs/MVP.md. Use Git to share committed context across machines. In a single working folder, a saved file is visible immediately.</p>
+<p><strong>Start a fresh session in each tool with this test</strong></p>
+<pre><code>Read the shared instructions and only the Current block of docs/MVP.md.
+Report the active task, owner, next action and the W01 acceptance check.
+Do not edit or install anything.
+</code></pre>
+<p>Both should identify DEV-001 and the same paths. Compare their answers with the files. If they differ, check the working directory, saved changes, local overrides and the active branch. See <a href="https://developers.openai.com/codex/guides/agents-md/">Codex instructions</a>, <a href="https://code.claude.com/docs/en/memory">Claude memory</a> and <a href="https://code.claude.com/docs/en/vs-code">Claude VS Code</a>.</p>
+<h3>Skills in the order you will need them</h3>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Step</th>
+<th>Shared skill or method</th>
+<th>What to verify</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Setup</td>
+<td>Three supplied SKILL.md templates, rs-feature, rs-product and rs-handoff</td>
+<td>Identical sources are in .agents/skills and .claude/skills. Run sh sync-skills.sh to compare them. It stops on different files. Verify discovery in each client.</td>
+</tr>
+<tr>
+<td>Planning</td>
+<td>Superpowers brainstorming and writing-plans</td>
+<td>Use the supported plugin for each client or selected compatible instructions. Use a short plan for W01.</td>
+</tr>
+<tr>
+<td>UI</td>
+<td>frontend-design and web-design-guidelines</td>
+<td>Check actual output against the brand palette. React best practices are useful during implementation.</td>
+</tr>
+<tr>
+<td>QA</td>
+<td>Playwright CLI, systematic-debugging and verification-before-completion</td>
+<td>Reuse the same browser tests and report the results once.</td>
+</tr>
+<tr>
+<td>Products</td>
+<td>rs-product plus PDF and n8n specialists</td>
+<td>Check dependencies per client. Never grant a workflow reviewer production credentials.</td>
+</tr>
+<tr>
+<td>Deployment</td>
+<td>rs-handoff, human review and the release checklist</td>
+<td>Share the digest and verification status. Do not give a skill permanent publishing credentials.</td>
+</tr>
+</tbody>
+</table></div>
+<p>The three local skills use portable Markdown only. Fresh-session discovery and invocation are pending. Optional third-party libraries, hooks and MCP integrations need separate verification in each assistant. The <a href="#s8">full catalog</a> includes historical examples and tool-specific alternatives. Install only what the current task requires.</p>
+<p><strong>Example handoff.</strong> Codex implements W04 and records test results. Claude checks only the diff for invalid input and keyboard issues. The assigned writer updates Current. Swap roles freely if one subscription is nearing its limit.</p></section><section id="s7"><label>DEVELOPMENT   /   D07</label><h2>Shared tasks and handoffs</h2><h3>How to keep AI context small</h3><p>This is the most important part of the setup.</p><pre>               New coding session
+                       │
+           ┌───────────┴───────────┐
+           ▼                       ▼
+         Codex                 Claude Code
+           │                       │
+           │                   CLAUDE.md
+           │                       │
+           └───────────┬───────────┘
+                       ▼
+                   AGENTS.md
+                       │
+                Current task
+                       │
+                 MVP.md → Current
+                       │
+          ┌────────────┼────────────┐
+          ▼            ▼            ▼
+      FEATURES.md   DESIGN.md   ARCHITECTURE.md
+          │            │            │
+          └────────────┼────────────┘
+                       ▼
+               Relevant skills
+                       │
+                       ▼
+              Implement and test
+                       │
+                       ▼
+                Update progress</pre><h4>AGENTS.md</h4><p>Codex automatically discovers AGENTS.md instructions. Claude Code supports importing shared instructions using @AGENTS.md. This allows you to maintain one shared set of rules. Codex documentation · Claude Code documentation</p><p>My recommended AGENTS.md would look like this.</p><pre># RSingh Solutions
+
+Digital products store and small business
+automation platform.
+
+## Development approach
+
+- Frontend first using sample data.
+- Backend integrations after frontend review.
+- Build one agreed feature at a time.
+- Preserve existing working functionality.
+
+## Project documentation
+
+Read only the sections relevant to the task.
+
+- docs/MVP.md — Current phase and next task
+- docs/FEATURES.md — Feature requirements
+- docs/DESIGN.md — UI and branding
+- docs/ARCHITECTURE.md — Technical decisions
+
+## Session workflow
+
+1. Check the current task in MVP.md.
+2. Read relevant documentation sections.
+3. Inspect existing implementation.
+4. Implement the requested feature.
+5. Run relevant tests.
+6. Update progress if it changed.
+
+## Rules
+
+- Avoid unrelated refactoring.
+- Never commit credentials.
+- Keep sample and production data separate.
+- Do not silently change approved design decisions.
+- Do not load historical planning documents
+  unless needed.
+- Report unfinished or unverified work.</pre><h4>CLAUDE.md</h4><p>This could literally contain one line.</p><pre>@AGENTS.md</pre><p>That's it.</p><p>Claude-specific instructions can be added later if required.</p><p>Important: Avoid automatically importing all four documentation files into CLAUDE.md. Keep them as ordinary file references in AGENTS.md so they can be read on demand.</p><h3>How to document the digital products</h3><p>I would treat each digital product as a small independent project within the same repository initially.</p><pre>products/
+│
+├── expense-tracker/
+│   ├── PRODUCT.md
+│   ├── src/
+│   ├── tests/
+│   ├── samples/
+│   └── release/
+│
+├── google-sheets-crm/
+│   ├── PRODUCT.md
+│   ├── src/
+│   ├── tests/
+│   ├── samples/
+│   └── release/
+│
+└── n8n-lead-automation/
+    ├── PRODUCT.md
+    ├── workflows/
+    ├── tests/
+    ├── samples/
+    └── release/</pre><p>Each product needs only one additional Markdown file when development begins.</p><h4>PRODUCT.md template</h4><pre># Product Name
+
+## Product ID
+
+## Target customer
+
+## Problem solved
+
+## Features
+
+## Requirements and dependencies
+
+## Customer workflow
+
+## Technical implementation
+
+## Acceptance criteria
+
+## Test cases
+
+## Installation instructions
+
+## Pricing and licensing
+
+## Deliverables
+
+## Release checklist
+
+## Version history</pre><p>This will allow you to switch between website development and product development without loading unrelated information.</p><p>Paid product source files and release packages should remain private and outside publicly served website directories.</p><h3>Recommended daily vibe coding workflow</h3><h4>Starting a new session</h4><pre>Read the current MVP status and continue
+with the next incomplete task.
+Load only the relevant documentation.</pre><h4>Building a feature</h4><pre>Implement W02 using our approved design system.
+Use sample data and verify mobile behavior.
+Do not connect live payments yet.</pre><h4>Creating a digital product</h4><pre>Start B01.
+
+Create its PRODUCT.md specification,
+define customer outcomes and acceptance
+criteria, then prepare an implementation plan.</pre><h4>Switching from Claude to Codex</h4><pre>Continue from MVP.md.
+
+Inspect the existing changes, verify the last
+completed task and proceed with the next item.</pre><h4>Reviewing code</h4><pre>Review W02 against its acceptance criteria.
+
+Check functionality, mobile behavior,
+accessibility and regression risks.</pre><h4>Ending a session</h4><pre>Update MVP.md with verified progress,
+remaining tasks, blockers and next action.
+
+Update other documentation only if a
+design or architecture decision changed.</pre><p>If Codex and Claude are working simultaneously, assign separate tasks and use separate Git branches or worktrees to avoid conflicting edits.</p><h3>Verify Codex and Claude interoperability</h3><p>We should test the setup before building the website.</p><div class="scroll"><table><tr><th>Test</th><th>Expected result</th></tr><tr><td>Start a new Codex session</td><td>Discovers AGENTS.md</td></tr><tr><td>Start Claude Code</td><td>Loads shared instructions</td></tr><tr><td>Ask for current project status</td><td>Identifies the correct MVP phase</td></tr><tr><td>Request W01 requirements</td><td>Finds the homepage specification</td></tr><tr><td>Request brand colors</td><td>Identifies Deep Ocean Teal</td></tr><tr><td>Discover shared skills</td><td>Recognizes installed skills</td></tr><tr><td>Execute a handoff</td><td>Updates project status appropriately</td></tr><tr><td>Switch coding assistants</td><td>Continues from the same documented state</td></tr><tr><td>Check Git</td><td>Identifies existing changes correctly</td></tr></table></div><p>We can perform these checks using documentation and temporary test fixtures without developing the actual website.</p><p>Deliverable: Verified cross-assistant workflow, with any unverified capabilities explicitly documented.</p><h3>Shared session rules</h3>
+<p>Open the same folder in both assistants. The chat histories are independent. Project instructions, source files, shared progress and Git history carry the handoff.</p>
+<pre><code class="language-bash">cd ~/projects/rsinghsolutions/beginer
+code .
+claude
+</code></pre>
+<p>Use one editor per file. Never change branches in a shared working tree while the other assistant has pending work. Use a separate worktree for independent branches. Keep the current handoff short and replace stale entries.</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>File</th>
+<th>What to keep</th>
+<th>When to read</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>AGENTS.md and CLAUDE.md</td>
+<td>Shared rules and a one-line @AGENTS.md import for Claude</td>
+<td>Startup</td>
+</tr>
+<tr>
+<td>README.md</td>
+<td>Human setup and verified commands</td>
+<td>Onboarding</td>
+</tr>
+<tr>
+<td>docs/MVP.md</td>
+<td>Phase, task ID, owner, progress, blockers and next action</td>
+<td>Resuming work</td>
+</tr>
+<tr>
+<td>docs/FEATURES.md</td>
+<td>Stable IDs and acceptance criteria</td>
+<td>Feature work</td>
+</tr>
+<tr>
+<td>docs/DESIGN.md</td>
+<td>Approved tokens, components and responsive checks</td>
+<td>UI changes</td>
+</tr>
+<tr>
+<td>docs/ARCHITECTURE.md</td>
+<td>Service boundaries and dated decisions</td>
+<td>Technical changes</td>
+</tr>
+<tr>
+<td>docs/INFRASTRUCTURE.md</td>
+<td>Resource names, networks and backup inventory</td>
+<td>Operations</td>
+</tr>
+<tr>
+<td>docs/DEPLOYMENT.md</td>
+<td>Deploy, verify and roll back</td>
+<td>Release work</td>
+</tr>
+<tr>
+<td>products/.../PRODUCT.md</td>
+<td>Buyer outcome, release package and acceptance tests</td>
+<td>One active product</td>
+</tr>
+</tbody>
+</table></div>
+<h3>Example handoff format</h3>
+<pre><code>Task and owner: W04 / assigned assistant
+Files touched:
+Last passing check and evidence:
+Failed or untested checks:
+Blocker or owner decision:
+Next action:
+Git branch and uncommitted changes:
+</code></pre>
+<p>Use a single owner for MVP.md updates. Track history in Git. Split off detailed module specifications only when CMS, CRM or LMS work starts.</p></section><section id="s8"><label>DEVELOPMENT   /   D08</label><h2>Superpowers and shared skills</h2><div class="quick">The kit includes three written project skills for review. All other custom skills are proposals. The archived response keeps earlier commands and the historical Node warning. Use the <a href="#local">latest audit</a> for current setup.</div><p><a href="#original-skills">Original prompt and full response</a> · <a href="#answer-10">13-skill starter pack</a></p><div class="quick"><strong>What to use first</strong><p>Start with Superpowers for planning and verification. Add frontend design and browser testing for the first website week. Pull in book and n8n skills when you reach the second week. These are recommendations. No skill has been installed by this guide.</p>
+<p><a href="#install">Install and verify</a> · <a href="#superpowers">14 Superpowers skills</a> · <a href="#ui-skills">Design</a> · <a href="#qa-skills">Testing</a> · <a href="#db-skills">Database</a> · <a href="#books-skills">Ebooks</a> · <a href="#auto-skills">n8n</a> · <a href="#rsroles">RSingh skills</a></p></div><p>Candidate skills from planning. Check compatibility and review each source before installation. Database examples involving Supabase belong to the earlier design only.</p><h3 id="install">Install Superpowers in each assistant</h3>
+<p>The complete plugin and a handpicked set of individual skills are two alternative setups. The plugin supplies its own workflow behavior. Individual folders are useful when you want explicit, limited project instructions. Avoid installing duplicate copies of the same skills.</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Assistant</th>
+<th>Full plugin setup</th>
+<th>Verify</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Codex desktop on your Mac</td>
+<td>Open Plugins in the sidebar. Find Superpowers under Coding and follow the install prompts.</td>
+<td>Open a fresh session in beginer. Inspect the available skills and ask for a planning-only exercise.</td>
+</tr>
+<tr>
+<td>Codex CLI</td>
+<td>Enter <code>/plugins</code>, search for Superpowers and select the official marketplace entry.</td>
+<td>Check the plugin list and available skill names in a fresh session.</td>
+</tr>
+<tr>
+<td>Claude Code</td>
+<td>Run the command below inside Claude Code. Check the selected installation scope before accepting.</td>
+<td>Open a new session in the same folder. Inspect the plugin list and invoke the planning workflow by its displayed name.</td>
+</tr>
+</tbody>
+</table></div>
+<pre><code>/plugin install superpowers@claude-plugins-official
+</code></pre>
+<p><a href="https://github.com/obra/superpowers#installation">Superpowers setup instructions</a> · <a href="https://developers.openai.com/codex/skills/">Codex skills</a> · <a href="https://code.claude.com/docs/en/skills">Claude Code skills</a></p>
+<h3>Project-only alternative</h3>
+<p>If you want to keep the installation limited to beginer, inspect the repositories and choose only the required skill folders. Review the installer and dependencies first. Run terminal examples only after Node and npx work. Choose project scope when prompted.</p>
+<pre><code class="language-bash">cd ~/projects/rsinghsolutions/beginer
+npx skills add obra/superpowers --list
+npx skills add obra/superpowers --skill writing-plans --agent claude-code codex
+npx skills add obra/superpowers --skill verification-before-completion --agent claude-code codex
+</code></pre>
+<p>A portable SKILL.md does not automatically transfer plugin hooks, credentials, MCP servers or helper programs. Check both discovery paths, keep a single maintained source where possible and document any client-specific setup. Do not grant a planning skill deployment privileges.</p>
+<h3>Ten skills for the first release</h3>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>When</th>
+<th>Select these skills</th>
+<th>Expected result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Day 1</td>
+<td>brainstorming, writing-plans, executing-plans</td>
+<td>One approved feature, a small implementation plan and clear acceptance tests.</td>
+</tr>
+<tr>
+<td>Days 2–7</td>
+<td>frontend-design, web-design-guidelines, vercel-react-best-practices</td>
+<td>A responsive homepage aligned with Deep Ocean Teal and reviewed for usability.</td>
+</tr>
+<tr>
+<td>Throughout development</td>
+<td>test-driven-development, systematic-debugging, verification-before-completion, playwright-cli</td>
+<td>Reproducible tests, browser evidence and an honest handoff.</td>
+</tr>
+</tbody>
+</table></div>
+<h3>First exercise for both assistants</h3>
+<p><strong>Codex prompt.</strong> Use the planning workflow to outline W04. Read only its feature criteria and the design rules. Include the 35-hour and ₹17,500 test case. Do not change code.</p>
+<p><strong>Claude Code prompt.</strong> Review that plan for invalid input, rounding, keyboard accessibility and mobile overflow. Report gaps without editing files.</p>
+<p>Record the skill source, release or commit, installation scope, discovered name, prerequisites, test result and date. If a tool cannot discover a skill, mark it unverified until the mismatch is resolved.</p><h3 id="superpowers">Superpowers skill catalog</h3><p><a href="https://github.com/obra/superpowers">Superpowers by obra</a> · <a href="https://github.com/obra/superpowers/tree/main/skills">Browse skill files</a>. Select any skill below to inspect its source. The first row explains how the collection works.</p><p>Superpowers explicitly supports both Claude Code and Codex.</p><div class="scroll"><table><tr><th>Skill</th><th>Purpose</th><th>Priority</th><th>RSingh example</th></tr><tr><td><a href="https://github.com/obra/superpowers/tree/main/skills/using-superpowers">using-superpowers</a></td><td>Discover applicable skills and understand the plugin workflow.</td><td>Orientation</td><td>Find the right workflow before starting a new W04 session.</td></tr><tr><td><a href="https://github.com/obra/superpowers/tree/main/skills/brainstorming">brainstorming</a></td><td>Convert ideas into clear requirements</td><td>Essential</td><td>Agree on the calculator inputs and exclusions.</td></tr><tr><td><a href="https://github.com/obra/superpowers/tree/main/skills/writing-plans">writing-plans</a></td><td>Break requirements into implementation tasks</td><td>Essential</td><td>List the files, edge cases and checks for W04.</td></tr><tr><td><a href="https://github.com/obra/superpowers/tree/main/skills/executing-plans">executing-plans</a></td><td>Execute approved development plans</td><td>Essential</td><td>Carry out the W04 plan with a review after each stage.</td></tr><tr><td><a href="https://github.com/obra/superpowers/tree/main/skills/test-driven-development">test-driven-development</a></td><td>Write tests before implementation</td><td>High</td><td>Test the ₹17,500 example and invalid percentages before implementing.</td></tr><tr><td><a href="https://github.com/obra/superpowers/tree/main/skills/systematic-debugging">systematic-debugging</a></td><td>Identify root causes of bugs</td><td>Essential</td><td>Trace a repeated notification back to its trigger and stored event ID.</td></tr><tr><td><a href="https://github.com/obra/superpowers/tree/main/skills/verification-before-completion">verification-before-completion</a></td><td>Verify work before marking complete</td><td>Essential</td><td>Report which checks ran and which remain blocked.</td></tr><tr><td><a href="https://github.com/obra/superpowers/tree/main/skills/requesting-code-review">requesting-code-review</a></td><td>Review implementation quality</td><td>High</td><td>Review the payment change before merging.</td></tr><tr><td><a href="https://github.com/obra/superpowers/tree/main/skills/receiving-code-review">receiving-code-review</a></td><td>Evaluate and address review feedback</td><td>High</td><td>Reproduce a reported defect before accepting a fix.</td></tr><tr><td><a href="https://github.com/obra/superpowers/tree/main/skills/using-git-worktrees">using-git-worktrees</a></td><td>Isolate parallel development work</td><td>Later</td><td>Separate an independent branch when a shared checkout would conflict.</td></tr><tr><td><a href="https://github.com/obra/superpowers/tree/main/skills/finishing-a-development-branch">finishing-a-development-branch</a></td><td>Complete and integrate development branches</td><td>Later</td><td>Review the diff, tests and merge options with the owner.</td></tr><tr><td><a href="https://github.com/obra/superpowers/tree/main/skills/writing-skills">writing-skills</a></td><td>Create new reusable skills</td><td>High</td><td>Turn the repeatable handoff checklist into a skill.</td></tr><tr><td><a href="https://github.com/obra/superpowers/tree/main/skills/subagent-driven-development">subagent-driven-development</a></td><td>Delegate independent development tasks</td><td>Later</td><td>Optional for larger tasks with isolated files and explicit delegation.</td></tr><tr><td><a href="https://github.com/obra/superpowers/tree/main/skills/dispatching-parallel-agents">dispatching-parallel-agents</a></td><td>Coordinate independent tasks</td><td>Later</td><td>Optional for independent investigations with no shared edits.</td></tr></table></div><p>Recommendation: Start with the planning, debugging and verification skills.</p><h3 id="ui-skills">Frontend and UI/UX design</h3><div class="scroll"><table><tr><th>Skill</th><th>Purpose</th><th>Download</th></tr><tr><td><a href="https://github.com/anthropics/skills/tree/main/skills/frontend-design">frontend-design</a></td><td>Premium and distinctive website design</td><td>Anthropic</td></tr><tr><td><a href="https://github.com/vercel-labs/agent-skills/tree/main/skills/web-design-guidelines">web-design-guidelines</a></td><td>UI quality and accessibility review</td><td>Vercel</td></tr><tr><td><a href="https://github.com/vercel-labs/agent-skills/tree/main/skills/react-best-practices">vercel-react-best-practices</a></td><td>React and Next.js performance</td><td>Vercel</td></tr><tr><td><a href="https://github.com/vercel-labs/agent-skills/tree/main/skills/composition-patterns">vercel-composition-patterns</a></td><td>Reusable React component architecture</td><td>Vercel</td></tr></table></div><p>These are particularly useful for our website's design consistency, responsiveness and performance.</p><h3 id="qa-skills">Testing and quality assurance</h3><div class="scroll"><table><tr><th>Skill</th><th>Purpose</th><th>Download</th></tr><tr><td><a href="https://github.com/microsoft/playwright-cli">playwright-cli</a></td><td>Browser automation and UI testing</td><td>Microsoft</td></tr><tr><td><a href="https://github.com/anthropics/skills/tree/main/skills/webapp-testing">webapp-testing</a></td><td>Functional web application testing</td><td>Anthropic</td></tr><tr><td><a href="https://github.com/obra/superpowers/tree/main/skills/systematic-debugging">systematic-debugging</a></td><td>Root cause analysis</td><td>Superpowers</td></tr><tr><td><a href="https://github.com/obra/superpowers/tree/main/skills/verification-before-completion">verification-before-completion</a></td><td>Evidence-based completion checks</td><td>Superpowers</td></tr><tr><td><a href="https://github.com/obra/superpowers/tree/main/skills/test-driven-development">test-driven-development</a></td><td>Automated test development</td><td>Superpowers</td></tr></table></div><p>Playwright CLI is especially useful because it provides installation options for both .claude/skills and .agents/skills. Microsoft documentation</p><h3 id="db-skills">Backend and database</h3><div class="scroll"><table><tr><th>Skill</th><th>Purpose</th><th>Download</th></tr><tr><td><a href="https://github.com/supabase/agent-skills/tree/main/skills/supabase-postgres-best-practices">supabase-postgres-best-practices</a></td><td>Database schema, queries and performance</td><td>Supabase</td></tr><tr><td><a href="https://github.com/openai/skills/tree/main/skills/.curated/security-best-practices">security-best-practices</a></td><td>Secure development practices</td><td>OpenAI</td></tr><tr><td><a href="https://github.com/openai/skills/tree/main/skills/.curated/security-threat-model">security-threat-model</a></td><td>Identify application security risks</td><td>OpenAI</td></tr></table></div><p>The OpenAI security skills are candidates for reuse through the common skill format. Their tool-specific instructions should be reviewed before using them in Claude Code.</p><p>I would add these during backend development.</p><h3 id="books-skills">Digital product creation</h3><p>These will also be useful for the products we plan to sell.</p><p>Source: Anthropic Skills Repository</p><div class="scroll"><table><tr><th>Skill</th><th>What we can create</th></tr><tr><td><a href="https://github.com/anthropics/skills/tree/main/skills/xlsx">xlsx</a></td><td>Expense trackers, CRM templates, calculators and spreadsheets</td></tr><tr><td><a href="https://github.com/anthropics/skills/tree/main/skills/docx">docx</a></td><td>Business templates, manuals and documentation</td></tr><tr><td><a href="https://github.com/anthropics/skills/tree/main/skills/pdf">pdf</a></td><td>Downloadable guides, reports and ebooks</td></tr><tr><td><a href="https://github.com/anthropics/skills/tree/main/skills/pptx">pptx</a></td><td>Presentation templates and business decks</td></tr><tr><td><a href="https://github.com/anthropics/skills/tree/main/skills/canvas-design">canvas-design</a></td><td>Product covers and downloadable visual assets</td></tr><tr><td><a href="https://github.com/anthropics/skills/tree/main/skills/brand-guidelines">brand-guidelines</a></td><td>Reference for building our own brand skill</td></tr><tr><td><a href="https://github.com/anthropics/skills/tree/main/skills/skill-creator">skill-creator</a></td><td>Create and improve custom skills</td></tr></table></div><p>These use the common skill structure, although some require additional software and dependencies. Review their individual licenses before incorporating skill code into commercial products.</p><h3 id="auto-skills">Automation development</h3><div class="scroll"><table><tr><th>Skill collection</th><th>Purpose</th><th>Compatibility</th></tr><tr><td><a href="https://github.com/czlonkowski/n8n-skills">n8n Skills</a></td><td>n8n workflow development</td><td>Requires adaptation and MCP setup for Codex</td></tr><tr><td><a href="https://github.com/anthropics/skills/tree/main/skills/mcp-builder">MCP Builder</a></td><td>Build custom MCP integrations</td><td>Portable instructions with dependencies</td></tr><tr><td>Custom Python automation skill</td><td>Python scripts and utilities</td><td>Can be designed for both</td></tr><tr><td>Custom Apps Script skill</td><td>Google Workspace automation</td><td>Can be designed for both</td></tr><tr><td>Custom WhatsApp skill</td><td>Business messaging workflows</td><td>Can be designed for both</td></tr><tr><td>Custom voice automation skill</td><td>AI calling workflows</td><td>Can be designed for both</td></tr></table></div><h3>n8n specialists for the MVP</h3>
+<p><a href="https://github.com/czlonkowski/n8n-skills">Community n8n collection</a> · <a href="https://github.com/czlonkowski/n8n-mcp">n8n MCP project</a></p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Specialist</th>
+<th>Practice task</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Expression Syntax</td>
+<td>Map form fields to the test Sheet.</td>
+</tr>
+<tr>
+<td>Workflow Patterns</td>
+<td>Split lead intake, follow-up and reporting into reusable workflows.</td>
+</tr>
+<tr>
+<td>Node Configuration</td>
+<td>Review trigger settings, required fields and failure paths.</td>
+</tr>
+<tr>
+<td>Validation Expert</td>
+<td>Identify missing mappings before a clean import.</td>
+</tr>
+<tr>
+<td>MCP Tools Expert</td>
+<td>Inspect supported tools in an isolated test environment.</td>
+</tr>
+<tr>
+<td>Code JavaScript</td>
+<td>Normalize a lead and validate required inputs.</td>
+</tr>
+<tr>
+<td>Code Python</td>
+<td>Evaluate whether a data transformation warrants Python and check local runner availability.</td>
+</tr>
+</tbody>
+</table></div>
+<p>Start with synthetic data. Review tool permissions before connecting any server. Treat Claude-specific hooks and MCP integrations as separate setup for each client. Use sanitized JSON exports for client templates.</p>
+<h3>Additional specialists to evaluate later</h3>
+<ul>
+<li><strong>Deployment.</strong> <a href="https://github.com/openai/skills/tree/main/skills/.curated/playwright">OpenAI Playwright</a> is an alternative to the Microsoft CLI workflow. <a href="https://github.com/openai/skills/tree/main/skills/.curated/vercel-deploy">Vercel Deploy</a> is optional for experiments. Coolify remains the deployment target.</li>
+<li><strong>Operations.</strong> Evaluate Docker, Coolify, Cloudflare, GitHub, PostgreSQL and Drizzle skills at the relevant milestone. These are capability requests, not verified installed packages.</li>
+<li><strong>Products.</strong> Use PDF or DOCX tooling for B01 and B02, a spreadsheet skill for later trackers and an n8n reviewer for T01 and T02. Use RSingh branding when consulting brand examples.</li>
+</ul><p>I would avoid assuming that Claude-specific plugins, hooks or MCP configurations automatically transfer to Codex. The underlying skill instructions are often reusable, but the integration setup can differ.</p><h3 id="cli-skills">Optional shared installer</h3><p>I recommend using Vercel Skills CLI.</p><h4>GitHub — vercel-labs/skills</h4><p>It supports both Claude Code and Codex and allows project-level skill installation.</p><p>You can also discover skills at skills.sh.</p><h4>List available skills before installing</h4><pre>npx skills add obra/superpowers --list</pre><pre>npx skills add anthropics/skills --list</pre><pre>npx skills add vercel-labs/agent-skills --list</pre><h4>Install a skill for both coding assistants</h4><pre>npx skills add anthropics/skills \
+  --skill frontend-design \
+  --agent claude-code codex</pre><h4>Install Vercel design guidelines</h4><pre>npx skills add vercel-labs/agent-skills \
+  --skill web-design-guidelines \
+  --agent claude-code codex</pre><h4>Install React best practices</h4><pre>npx skills add vercel-labs/agent-skills \
+  --skill vercel-react-best-practices \
+  --agent claude-code codex</pre><h4>Install Supabase database skills</h4><pre>npx skills add supabase/agent-skills \
+  --skill supabase-postgres-best-practices \
+  --agent claude-code codex</pre><p>These examples use the shared installer. For Superpowers' full plugin behavior, use its official platform-specific installation instructions.</p><h3>Recommended shared skill architecture</h3><p>Ideally, we maintain one canonical copy of each portable skill.</p><pre>rsinghsolutions/
+│
+├── AGENTS.md
+├── CLAUDE.md
+│
+├── docs/
+│   ├── FEATURES.md
+│   ├── DESIGN.md
+│   ├── ARCHITECTURE.md
+│   └── MVP.md
+│
+├── .agents/
+│   └── skills/
+│       ├── brainstorming/
+│       ├── writing-plans/
+│       ├── executing-plans/
+│       ├── frontend-design/
+│       ├── web-design-guidelines/
+│       ├── vercel-react-best-practices/
+│       ├── systematic-debugging/
+│       ├── verification-before-completion/
+│       └── playwright-cli/
+│
+└── .claude/
+    └── skills/
+        └── Shared skill links</pre><p>The installer can manage supported skill links, avoiding unnecessary duplication.</p><p>Each skill can have its own internal structure.</p><pre>frontend-design/
+│
+├── SKILL.md
+├── references/
+├── scripts/
+└── assets/</pre><p>This supports progressive disclosure, where the assistant discovers the skill through its name and description and loads detailed instructions when relevant.</p><p>Codex Skills Documentation · Claude Code Skills Documentation</p><h3 id="rsroles">RSingh project skills</h3>
+<p>The starter kit contains rs-feature, rs-product and rs-handoff. Confirm discovery before using them. The other commands are examples for later implementation.</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Proposed skill</th>
+<th>Input and result</th>
+<th>Timing</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>rs-feature</td>
+<td>Feature ID → scoped implementation, tests and updated status</td>
+<td>First three</td>
+</tr>
+<tr>
+<td>rs-product</td>
+<td>Product ID → specification, clean package, guide and buyer test</td>
+<td>First three</td>
+</tr>
+<tr>
+<td>rs-handoff</td>
+<td>Verified results → concise current state and next action</td>
+<td>First three</td>
+</tr>
+<tr>
+<td>rs-start</td>
+<td>Latest handoff → identify files and next task</td>
+<td>Later</td>
+</tr>
+<tr>
+<td>rs-spec</td>
+<td>Idea → acceptance criteria and exclusions</td>
+<td>Later</td>
+</tr>
+<tr>
+<td>rs-plan</td>
+<td>Approved specification → tasks, ownership and test plan</td>
+<td>Later</td>
+</tr>
+<tr>
+<td>rs-design</td>
+<td>Page → visual review against DESIGN.md</td>
+<td>Later</td>
+</tr>
+<tr>
+<td>rs-product-review</td>
+<td>Release archive → compatibility, license and credential checks</td>
+<td>Later</td>
+</tr>
+<tr>
+<td>rs-review</td>
+<td>Diff → defects, evidence and missing tests</td>
+<td>Later</td>
+</tr>
+<tr>
+<td>rs-docs</td>
+<td>Confirmed decision → minimal updates to relevant files</td>
+<td>Later</td>
+</tr>
+<tr>
+<td>rs-release</td>
+<td>Release candidate → launch checklist and blockers</td>
+<td>Later</td>
+</tr>
+<tr>
+<td>rs-deploy</td>
+<td>Approved release → staged procedure and rollback record</td>
+<td>Later</td>
+</tr>
+</tbody>
+</table></div>
+<h3>Example SKILL.md for rs-feature</h3>
+<pre><code class="language-markdown">---
+name: rs-feature
+description: Implement an approved RSingh feature by ID and verify its acceptance criteria.
+---
+
+1. Find the feature ID in docs/FEATURES.md and check docs/MVP.md.
+2. Load only relevant design or architecture sections.
+3. Inspect current changes and confirm file ownership.
+4. Implement the agreed scope and test acceptance criteria.
+5. Record evidence, unverified checks and the next action.
+6. Leave production promotion to the owner.
+</code></pre>
+<p>Use this example only after the corresponding project documents exist. Keep long examples and release checklists in the skill’s references directory.</p><h3 id="custom-examples">Phase 0.7 — Create custom RSingh Solutions skills</h3><p>We will initially develop three custom skills.</p><h4>Skill 1 — rs-feature</h4><p>Responsible for systematic feature development.</p><pre>Receive feature ID
+        ↓
+Read relevant specification
+        ↓
+Check MVP scope
+        ↓
+Read relevant design and architecture
+        ↓
+Inspect existing implementation
+        ↓
+Plan changes
+        ↓
+Implement
+        ↓
+Test acceptance criteria
+        ↓
+Update progress</pre><p>Usage:</p><pre>$rs-feature W01</pre><h4>Skill 2 — rs-product</h4><p>Responsible for developing digital products.</p><pre>Receive product idea
+        ↓
+Define target customer
+        ↓
+Create PRODUCT.md
+        ↓
+Define acceptance criteria
+        ↓
+Build product
+        ↓
+Test with sample data
+        ↓
+Create customer instructions
+        ↓
+Prepare downloadable package
+        ↓
+Verify release</pre><p>Usage:</p><pre>$rs-product B01</pre><h4>Skill 3 — rs-handoff</h4><p>Responsible for maintaining continuity between sessions.</p><p>It will:</p><ul><li>Identify completed and incomplete work.</li><li>Record verification results.</li><li>Update the current MVP status.</li><li>Record unresolved blockers.</li><li>Update documentation when decisions change.</li><li>Identify the next task.</li><li>Summarize outstanding Git changes.</li><li>Prepare the next session's starting point.</li></ul><p>Usage:</p><pre>$rs-handoff</pre><h4>Custom skill structure</h4><pre>.agents/skills/
+│
+├── rs-feature/
+│   └── SKILL.md
+│
+├── rs-product/
+│   ├── SKILL.md
+│   └── references/
+│       └── product-template.md
+│
+└── rs-handoff/
+    └── SKILL.md</pre><p>Deliverable: Three project-specific skills usable by both assistants after their installation and discovery are verified.</p><p>Review portable SKILL.md instructions before enabling them in .agents/skills and .claude/skills. Evaluate brainstorming, writing-plans, executing-plans, systematic-debugging, test-driven-development, verification-before-completion, frontend-design, web-design-guidelines, vercel-react-best-practices and playwright-cli as needed. Check discovery in both assistants. No installation is implied.</p><h3>Shared skill sources and invocation</h3>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Resource</th>
+<th>Intended use</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://github.com/obra/superpowers">Superpowers</a></td>
+<td>Brainstorming, implementation plans, tests, review and debugging</td>
+</tr>
+<tr>
+<td><a href="https://github.com/anthropics/skills">Anthropic skills</a></td>
+<td>Frontend design, documents, spreadsheets, PDFs and presentations</td>
+</tr>
+<tr>
+<td><a href="https://github.com/vercel-labs/agent-skills">Vercel agent skills</a></td>
+<td>React performance, composition and UI review</td>
+</tr>
+<tr>
+<td><a href="https://github.com/microsoft/playwright-cli">Microsoft Playwright CLI</a></td>
+<td>Browser testing in a clean session</td>
+</tr>
+<tr>
+<td><a href="https://github.com/openai/skills/tree/main/skills/.curated">OpenAI curated skills</a></td>
+<td>Codex-specific security, review and browser tools</td>
+</tr>
+<tr>
+<td><a href="https://github.com/czlonkowski/n8n-skills">n8n skills</a></td>
+<td>Evaluate MCP dependencies and tool-specific hooks before use</td>
+</tr>
+<tr>
+<td><a href="https://github.com/vercel-labs/skills">Skills CLI</a></td>
+<td>Inspect available skills and select compatible project-level installs</td>
+</tr>
+</tbody>
+</table></div>
+<p>The PostgreSQL guidance from Supabase is optional reading. The architecture uses self-hosted PostgreSQL without a Supabase service dependency. Treat the installation examples above as proposals. Verify the installed skill names and permissions before use.</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Proposed action</th>
+<th>Codex</th>
+<th>Claude Code</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Resume</td>
+<td><code>$rs-start</code></td>
+<td><code>/rs-start</code></td>
+</tr>
+<tr>
+<td>Implement</td>
+<td><code>$rs-feature W04</code></td>
+<td><code>/rs-feature W04</code></td>
+</tr>
+<tr>
+<td>Package</td>
+<td><code>$rs-product B01</code></td>
+<td><code>/rs-product B01</code></td>
+</tr>
+<tr>
+<td>Review</td>
+<td><code>$rs-review W04</code></td>
+<td><code>/rs-review W04</code></td>
+</tr>
+<tr>
+<td>Handoff</td>
+<td><code>$rs-handoff</code></td>
+<td><code>/rs-handoff</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>Start with feature, product and handoff. Add rs-spec, rs-plan, rs-design, rs-product-review, rs-docs, rs-release and rs-deploy only for repeated tasks. Keep production approval outside automatic skill execution.</p><details id="original-skills"><summary>Archive · Original answer on shared skills</summary><label>ARCHIVED RESPONSE</label><h3>Original answer on skills for Claude Code and Codex</h3><blockquote>list down the skills wich will work in both clause and codex</blockquote><p>This reproduces the earlier answer. Its P01 example, setup notes and skill counts reflect that point in the discussion. See the <a href="#s8">updated skills chapter</a> for the later recommendations.</p><div class="answer-toc"><a href="#answer-1">1. Planning and development methodology</a><a href="#answer-2">2. Frontend and UI/UX design</a><a href="#answer-3">3. Testing and quality assurance</a><a href="#answer-4">4. Backend and database</a><a href="#answer-5">5. Digital product creation</a><a href="#answer-6">6. Automation development</a><a href="#answer-7">7. The best common skill installer</a><a href="#answer-8">8. Recommended shared skill architecture</a><a href="#answer-9">9. Custom skills we should develop ourselves</a><a href="#answer-10">10. My recommended minimum starter pack</a></div><p>Both <strong>Claude Code and OpenAI Codex support the Agent Skills format (<code>SKILL.md</code>)</strong>, which means we can use a common collection of skills across both development environments.</p>
+<p>For RSingh Solutions, I would organize the skills by development responsibility.</p>
+<h4 id="answer-1">1. Planning and development methodology</h4>
+<p><strong>Source:</strong> <a href="https://github.com/obra/superpowers">Superpowers — GitHub</a></p>
+<p>Superpowers explicitly supports both Claude Code and Codex.</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Skill</th>
+<th>Purpose</th>
+<th>Priority</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>brainstorming</code></td>
+<td>Convert ideas into clear requirements</td>
+<td>Essential</td>
+</tr>
+<tr>
+<td><code>writing-plans</code></td>
+<td>Break requirements into implementation tasks</td>
+<td>Essential</td>
+</tr>
+<tr>
+<td><code>executing-plans</code></td>
+<td>Execute approved development plans</td>
+<td>Essential</td>
+</tr>
+<tr>
+<td><code>test-driven-development</code></td>
+<td>Write tests before implementation</td>
+<td>High</td>
+</tr>
+<tr>
+<td><code>systematic-debugging</code></td>
+<td>Identify root causes of bugs</td>
+<td>Essential</td>
+</tr>
+<tr>
+<td><code>verification-before-completion</code></td>
+<td>Verify work before marking complete</td>
+<td>Essential</td>
+</tr>
+<tr>
+<td><code>requesting-code-review</code></td>
+<td>Review implementation quality</td>
+<td>High</td>
+</tr>
+<tr>
+<td><code>receiving-code-review</code></td>
+<td>Evaluate and address review feedback</td>
+<td>High</td>
+</tr>
+<tr>
+<td><code>using-git-worktrees</code></td>
+<td>Isolate parallel development work</td>
+<td>Later</td>
+</tr>
+<tr>
+<td><code>finishing-a-development-branch</code></td>
+<td>Complete and integrate development branches</td>
+<td>Later</td>
+</tr>
+<tr>
+<td><code>writing-skills</code></td>
+<td>Create new reusable skills</td>
+<td>High</td>
+</tr>
+<tr>
+<td><code>subagent-driven-development</code></td>
+<td>Delegate independent development tasks</td>
+<td>Later</td>
+</tr>
+<tr>
+<td><code>dispatching-parallel-agents</code></td>
+<td>Coordinate independent tasks</td>
+<td>Later</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Recommendation:</strong> Start with the planning, debugging and verification skills.</p>
+<h4 id="answer-2">2. Frontend and UI/UX design</h4>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Skill</th>
+<th>Purpose</th>
+<th>Download</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>frontend-design</code></td>
+<td>Premium and distinctive website design</td>
+<td><a href="https://github.com/anthropics/skills/tree/main/skills/frontend-design">Anthropic</a></td>
+</tr>
+<tr>
+<td><code>web-design-guidelines</code></td>
+<td>UI quality and accessibility review</td>
+<td><a href="https://github.com/vercel-labs/agent-skills/tree/main/skills/web-design-guidelines">Vercel</a></td>
+</tr>
+<tr>
+<td><code>vercel-react-best-practices</code></td>
+<td>React and Next.js performance</td>
+<td><a href="https://github.com/vercel-labs/agent-skills/tree/main/skills/react-best-practices">Vercel</a></td>
+</tr>
+<tr>
+<td><code>vercel-composition-patterns</code></td>
+<td>Reusable React component architecture</td>
+<td><a href="https://github.com/vercel-labs/agent-skills/tree/main/skills/composition-patterns">Vercel</a></td>
+</tr>
+</tbody>
+</table></div>
+<p>These are particularly useful for our website's design consistency, responsiveness and performance.</p>
+<h4 id="answer-3">3. Testing and quality assurance</h4>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Skill</th>
+<th>Purpose</th>
+<th>Download</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>playwright-cli</code></td>
+<td>Browser automation and UI testing</td>
+<td><a href="https://github.com/microsoft/playwright-cli">Microsoft</a></td>
+</tr>
+<tr>
+<td><code>webapp-testing</code></td>
+<td>Functional web application testing</td>
+<td><a href="https://github.com/anthropics/skills/tree/main/skills/webapp-testing">Anthropic</a></td>
+</tr>
+<tr>
+<td><code>systematic-debugging</code></td>
+<td>Root cause analysis</td>
+<td><a href="https://github.com/obra/superpowers">Superpowers</a></td>
+</tr>
+<tr>
+<td><code>verification-before-completion</code></td>
+<td>Evidence-based completion checks</td>
+<td><a href="https://github.com/obra/superpowers">Superpowers</a></td>
+</tr>
+<tr>
+<td><code>test-driven-development</code></td>
+<td>Automated test development</td>
+<td><a href="https://github.com/obra/superpowers">Superpowers</a></td>
+</tr>
+</tbody>
+</table></div>
+<p>Playwright CLI is especially useful because it provides installation options for both <code>.claude/skills</code> and <code>.agents/skills</code>. <a href="https://github.com/microsoft/playwright-cli">Microsoft documentation</a></p>
+<h4 id="answer-4">4. Backend and database</h4>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Skill</th>
+<th>Purpose</th>
+<th>Download</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>supabase-postgres-best-practices</code></td>
+<td>Database schema, queries and performance</td>
+<td><a href="https://github.com/supabase/agent-skills">Supabase</a></td>
+</tr>
+<tr>
+<td><code>security-best-practices</code></td>
+<td>Secure development practices</td>
+<td><a href="https://github.com/openai/skills/tree/main/skills/.curated/security-best-practices">OpenAI</a></td>
+</tr>
+<tr>
+<td><code>security-threat-model</code></td>
+<td>Identify application security risks</td>
+<td><a href="https://github.com/openai/skills/tree/main/skills/.curated/security-threat-model">OpenAI</a></td>
+</tr>
+</tbody>
+</table></div>
+<p>The OpenAI security skills are candidates for reuse through the common skill format. Their tool-specific instructions should be reviewed before using them in Claude Code.</p>
+<p>I would add these during backend development.</p>
+<hr/>
+<h4 id="answer-5">5. Digital product creation</h4>
+<p>These will also be useful for the products we plan to sell.</p>
+<p><strong>Source:</strong> <a href="https://github.com/anthropics/skills">Anthropic Skills Repository</a></p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Skill</th>
+<th>What we can create</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://github.com/anthropics/skills/tree/main/skills/xlsx">xlsx</a></td>
+<td>Expense trackers, CRM templates, calculators and spreadsheets</td>
+</tr>
+<tr>
+<td><a href="https://github.com/anthropics/skills/tree/main/skills/docx">docx</a></td>
+<td>Business templates, manuals and documentation</td>
+</tr>
+<tr>
+<td><a href="https://github.com/anthropics/skills/tree/main/skills/pdf">pdf</a></td>
+<td>Downloadable guides, reports and ebooks</td>
+</tr>
+<tr>
+<td><a href="https://github.com/anthropics/skills/tree/main/skills/pptx">pptx</a></td>
+<td>Presentation templates and business decks</td>
+</tr>
+<tr>
+<td><a href="https://github.com/anthropics/skills/tree/main/skills/canvas-design">canvas-design</a></td>
+<td>Product covers and downloadable visual assets</td>
+</tr>
+<tr>
+<td><a href="https://github.com/anthropics/skills/tree/main/skills/brand-guidelines">brand-guidelines</a></td>
+<td>Reference for building our own brand skill</td>
+</tr>
+<tr>
+<td><a href="https://github.com/anthropics/skills/tree/main/skills/skill-creator">skill-creator</a></td>
+<td>Create and improve custom skills</td>
+</tr>
+</tbody>
+</table></div>
+<p>These use the common skill structure, although some require additional software and dependencies. Review their individual licenses before incorporating skill code into commercial products.</p>
+<h4 id="answer-6">6. Automation development</h4>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Skill collection</th>
+<th>Purpose</th>
+<th>Compatibility</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://github.com/czlonkowski/n8n-skills">n8n Skills</a></td>
+<td>n8n workflow development</td>
+<td>Requires adaptation and MCP setup for Codex</td>
+</tr>
+<tr>
+<td><a href="https://github.com/anthropics/skills/tree/main/skills/mcp-builder">MCP Builder</a></td>
+<td>Build custom MCP integrations</td>
+<td>Portable instructions with dependencies</td>
+</tr>
+<tr>
+<td>Custom Python automation skill</td>
+<td>Python scripts and utilities</td>
+<td>Can be designed for both</td>
+</tr>
+<tr>
+<td>Custom Apps Script skill</td>
+<td>Google Workspace automation</td>
+<td>Can be designed for both</td>
+</tr>
+<tr>
+<td>Custom WhatsApp skill</td>
+<td>Business messaging workflows</td>
+<td>Can be designed for both</td>
+</tr>
+<tr>
+<td>Custom voice automation skill</td>
+<td>Call automation</td>
+<td>Can be designed for both</td>
+</tr>
+</tbody>
+</table></div>
+<p>I would avoid assuming that Claude-specific plugins, hooks or MCP configurations automatically transfer to Codex. The underlying skill instructions are often reusable, but the integration setup can differ.</p>
+<hr/>
+<h4 id="answer-7">7. The best common skill installer</h4>
+<p>I recommend using <strong>Vercel Skills CLI</strong>.</p>
+<h5><a href="https://github.com/vercel-labs/skills">GitHub — vercel-labs/skills</a></h5>
+<p>It supports both Claude Code and Codex and allows project-level skill installation.</p>
+<p>You can also discover skills at <a href="https://skills.sh/">skills.sh</a>.</p>
+<h5>List available skills before installing</h5>
+<pre><code class="language-bash">npx skills add obra/superpowers --list
+</code></pre>
+<pre><code class="language-bash">npx skills add anthropics/skills --list
+</code></pre>
+<pre><code class="language-bash">npx skills add vercel-labs/agent-skills --list
+</code></pre>
+<h5>Install a skill for both coding assistants</h5>
+<pre><code class="language-bash">npx skills add anthropics/skills \
+  --skill frontend-design \
+  --agent claude-code codex
+</code></pre>
+<h5>Install Vercel design guidelines</h5>
+<pre><code class="language-bash">npx skills add vercel-labs/agent-skills \
+  --skill web-design-guidelines \
+  --agent claude-code codex
+</code></pre>
+<h5>Install React best practices</h5>
+<pre><code class="language-bash">npx skills add vercel-labs/agent-skills \
+  --skill vercel-react-best-practices \
+  --agent claude-code codex
+</code></pre>
+<h5>Install Supabase database skills</h5>
+<pre><code class="language-bash">npx skills add supabase/agent-skills \
+  --skill supabase-postgres-best-practices \
+  --agent claude-code codex
+</code></pre>
+<p>These examples use the shared installer. For Superpowers' full plugin behavior, use its official platform-specific installation instructions.</p>
+<p>One local prerequisite is that your system Node.js installation currently has a missing <code>simdjson</code> dependency, which I encountered earlier. That will need to be resolved before running the system <code>npx</code> commands.</p>
+<hr/>
+<h4 id="answer-8">8. Recommended shared skill architecture</h4>
+<p>Ideally, we maintain one canonical copy of each portable skill.</p>
+<pre><code class="language-text">rsinghsolutions/
+│
+├── AGENTS.md
+├── CLAUDE.md
+├── docs/
+│   ├── FEATURES.md
+│   ├── DESIGN.md
+│   ├── ARCHITECTURE.md
+│   └── MVP.md
+│
+├── .agents/
+│   └── skills/
+│       ├── brainstorming/
+│       ├── writing-plans/
+│       ├── executing-plans/
+│       ├── frontend-design/
+│       ├── web-design-guidelines/
+│       ├── vercel-react-best-practices/
+│       ├── systematic-debugging/
+│       ├── verification-before-completion/
+│       └── playwright-cli/
+│
+└── .claude/
+    └── skills/
+        └── Shared skill links
+</code></pre>
+<p>The installer can manage supported skill links, avoiding unnecessary duplication.</p>
+<p>Each skill can have its own internal structure.</p>
+<pre><code class="language-text">frontend-design/
+│
+├── SKILL.md
+├── references/
+├── scripts/
+└── assets/
+</code></pre>
+<p>This supports progressive disclosure, where the assistant discovers the skill through its name and description and loads detailed instructions when relevant.</p>
+<p><a href="https://developers.openai.com/codex/skills/">Codex Skills Documentation</a> · <a href="https://code.claude.com/docs/en/skills">Claude Code Skills Documentation</a></p>
+<hr/>
+<h4 id="answer-9">9. Custom skills we should develop ourselves</h4>
+<p>These would be specifically designed around RSingh Solutions and work with both tools.</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Skill</th>
+<th>Responsibility</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>rs-start</code></td>
+<td>Resume development from the current project state</td>
+</tr>
+<tr>
+<td><code>rs-spec</code></td>
+<td>Convert an idea into a feature specification</td>
+</tr>
+<tr>
+<td><code>rs-plan</code></td>
+<td>Create an implementation plan</td>
+</tr>
+<tr>
+<td><code>rs-feature</code></td>
+<td>Implement a feature by ID</td>
+</tr>
+<tr>
+<td><code>rs-design</code></td>
+<td>Apply RSingh Solutions branding</td>
+</tr>
+<tr>
+<td><code>rs-product</code></td>
+<td>Develop a digital product</td>
+</tr>
+<tr>
+<td><code>rs-product-review</code></td>
+<td>Validate a product before selling</td>
+</tr>
+<tr>
+<td><code>rs-review</code></td>
+<td>Review completed development</td>
+</tr>
+<tr>
+<td><code>rs-docs</code></td>
+<td>Maintain project documentation</td>
+</tr>
+<tr>
+<td><code>rs-handoff</code></td>
+<td>Save progress for the next coding session</td>
+</tr>
+<tr>
+<td><code>rs-release</code></td>
+<td>Verify launch readiness</td>
+</tr>
+</tbody>
+</table></div>
+<p>For example, you could use the following commands.</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Task</th>
+<th>Codex</th>
+<th>Claude Code</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Resume project</td>
+<td><code>$rs-start</code></td>
+<td><code>/rs-start</code></td>
+</tr>
+<tr>
+<td>Build homepage</td>
+<td><code>$rs-feature W01</code></td>
+<td><code>/rs-feature W01</code></td>
+</tr>
+<tr>
+<td>Build expense tracker</td>
+<td><code>$rs-product P01</code></td>
+<td><code>/rs-product P01</code></td>
+</tr>
+<tr>
+<td>Review implementation</td>
+<td><code>$rs-review</code></td>
+<td><code>/rs-review</code></td>
+</tr>
+<tr>
+<td>End session</td>
+<td><code>$rs-handoff</code></td>
+<td><code>/rs-handoff</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>These are proposed custom commands that would become available after creating and installing the corresponding skills.</p>
+<hr/>
+<h4 id="answer-10">10. My recommended minimum starter pack</h4>
+<p>I would begin with <strong>10 downloadable skills and three custom skills</strong>.</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>#</th>
+<th>Skill</th>
+<th>Source</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td><code>brainstorming</code></td>
+<td>Superpowers</td>
+</tr>
+<tr>
+<td>2</td>
+<td><code>writing-plans</code></td>
+<td>Superpowers</td>
+</tr>
+<tr>
+<td>3</td>
+<td><code>executing-plans</code></td>
+<td>Superpowers</td>
+</tr>
+<tr>
+<td>4</td>
+<td><code>frontend-design</code></td>
+<td>Anthropic</td>
+</tr>
+<tr>
+<td>5</td>
+<td><code>web-design-guidelines</code></td>
+<td>Vercel</td>
+</tr>
+<tr>
+<td>6</td>
+<td><code>vercel-react-best-practices</code></td>
+<td>Vercel</td>
+</tr>
+<tr>
+<td>7</td>
+<td><code>playwright-cli</code></td>
+<td>Microsoft</td>
+</tr>
+<tr>
+<td>8</td>
+<td><code>systematic-debugging</code></td>
+<td>Superpowers</td>
+</tr>
+<tr>
+<td>9</td>
+<td><code>verification-before-completion</code></td>
+<td>Superpowers</td>
+</tr>
+<tr>
+<td>10</td>
+<td><code>test-driven-development</code></td>
+<td>Superpowers</td>
+</tr>
+<tr>
+<td>11</td>
+<td><code>rs-feature</code></td>
+<td>Custom</td>
+</tr>
+<tr>
+<td>12</td>
+<td><code>rs-product</code></td>
+<td>Custom</td>
+</tr>
+<tr>
+<td>13</td>
+<td><code>rs-handoff</code></td>
+<td>Custom</td>
+</tr>
+</tbody>
+</table></div>
+<p>Add database, security, deployment, document and automation specialists as those development phases begin.</p>
+<p><strong>My recommendation is to keep the initial installation small.</strong> Even though skills load their detailed instructions on demand, their discovery metadata can still contribute to context usage.</p>
+<p>Our ideal starting setup would therefore be:</p>
+<ul>
+<li><strong>2</strong> lightweight AI instruction files.</li>
+<li><strong>4</strong> shared project documentation files.</li>
+<li><strong>10</strong> downloadable development skills.</li>
+<li><strong>3</strong> custom business-specific skills.</li>
+<li><strong>1</strong> shared Git repository.</li>
+</ul>
+<p>No skills have been installed yet.</p></details></section><section id="git-first"><label>DEVELOPMENT   /   D09</label><h2>Local Git and public GitHub</h2><h3>Step 6 · Review and commit locally</h3>
+<p>Git records changes on the Mac. GitHub stores the commits you push. Neither creates a running website. Use the following only after reviewing the starter ignore files and local app. Confirm you are in beginer, not its parent. If the folder already belongs to a repository, inspect it instead of initializing again.</p>
+<pre><code class="language-bash">cd ~/projects/rsinghsolutions/beginer
+git init -b main
+git config --get user.name
+git config --get user.email
+git check-ignore .env apps/web/.env.local
+git status --short
+</code></pre>
+<p>Set the repository-level author name and email if missing. Verify the two environment paths are ignored. Review hidden folders, private exports, paid products and workspace guides before adding the named paths. Adjust paths to files you have actually created.</p>
+<pre><code class="language-bash">git add -- .gitignore .dockerignore .env.example .nvmrc package.json pnpm-workspace.yaml pnpm-lock.yaml
+git add -- AGENTS.md CLAUDE.md README.md docs .agents/skills .claude/skills .vscode/extensions.json
+git add -- apps/web compose.local.yaml sync-skills.sh infra
+git diff --cached --stat
+git diff --cached
+</code></pre>
+<p>If you see a credential or any unapproved file, stop and unstage it. When satisfied, run <code>git commit -m "Initialize RSingh web preview and shared instructions"</code>. The command creates a local checkpoint only.</p>
+<h3 id="github-first">Step 7 · Connect the correct remote</h3>
+<pre><code class="language-bash">gh auth login --hostname github.com --git-protocol https --web
+gh auth setup-git
+gh auth status
+gh api user --jq .login
+git remote -v
+gh repo view rajdac/rsinghsolutions --json nameWithOwner,visibility,defaultBranchRef
+</code></pre>
+<p>Confirm the intended owner is rajdac. A lookup failure could mean insufficient permission. Verify it in GitHub before choosing <strong>one</strong> path.</p>
+<ul>
+<li><strong>New public repository (chosen).</strong> After owner approval and confirmation that the name is available, run <code>gh repo create rajdac/rsinghsolutions --public --source=. --remote=origin</code>. Anyone can read a public repository, so first run <code>git status --ignored</code> and review the staged diff for secrets, paid files and private notes. Review <code>git remote -v</code> before the first push.</li>
+<li><strong>Existing repository.</strong> Confirm its visibility, access and owner. If origin is absent, run <code>git remote add origin https://github.com/rajdac/rsinghsolutions.git</code>. Then run <code>git fetch origin</code> and <code>git branch -a</code>. For existing history, work from a clone of that history and copy in reviewed files on a branch. Do not overwrite the remote or force a push.</li>
+</ul>
+<p>For an approved empty remote, run <code>git push -u origin main</code>. Compare <code>git rev-parse HEAD</code> with <code>git ls-remote origin refs/heads/main</code>. For later work use the <a href="#daily-git">branch routine</a> and open a pull request with <code>gh pr create --base main --fill</code>. Confirm the checks before merging. <a href="https://cli.github.com/manual/gh_repo_create">GitHub CLI repository creation</a></p></section><section id="s11"><label>DEVELOPMENT   /   D10</label><h2>Branch ownership and release types</h2>
+<p><strong>One working folder.</strong> Use ~/projects/rsinghsolutions/beginer for both assistants. Keep historical plans in the sibling brainstorming folder. Restore the short instructions from the starter kit and update MVP.md with this scope before coding. Do not import this whole plan into every session.</p>
+<p><strong>Daily routine.</strong> Give one assistant the task ID, relevant acceptance check and file ownership. Let the other review or work on a separate deliverable such as a book. Inspect changes before editing. Coordinate branch changes. End with tested results, blockers and one next task in MVP.md. Use planning, frontend design, Playwright, debugging and verification skills selectively. Add rs-feature, rs-product and rs-handoff only as the workflow proves useful.</p>
+<h3>Mac to VPS</h3>
+<ol>
+<li>Resolve the earlier system Node issue, pin a supported runtime, verify both terminals and select one package manager. Use one private Git repository after approval. The proposed remote is rajdac/rsinghsolutions.</li>
+<li>Create a feature branch. Run local lint, type checks, unit tests, browser checks and production build. Review the diff and open a pull request.</li>
+<li>GitHub Actions checks the merged commit and builds Linux web and worker images. Publish privately to GHCR. Record commit and image digests. Use the repository root as Docker context for shared packages. Exclude secrets and paid content.</li>
+<li>In Coolify, deploy to restricted staging.rsinghsolutions.com with test data, credentials, private storage and isolated automations. Apply compatible migrations once. Confirm the release version.</li>
+<li>Owner approves promotion. Select the same tested image digests for production. Use production settings and check health, logs, callbacks, queue age and first transactions. Keep deployments manual during practice.</li>
+<li>If a release fails, pause affected actions and return to the previous image digests and matching configuration. Reconcile new data. An image rollback does not reverse a database migration.</li>
+</ol>
+<p><strong>Product publishing differs from code deployment.</strong> Upload each clean package privately under a versioned key. Record a checksum, test as a buyer and retain prior versions. A JSON listing change requires a website release initially. Paid bytes stay outside the public web image. For n8n, test a sanitized copy with test credentials before switching production triggers. Only one live workflow should process each event.</p><h3>Different deployment flows for different products</h3><p>Since your business involves more than website development, we need several release workflows.</p><div class="scroll"><table><tr><th>Product type</th><th>Development</th><th>Deployment or delivery</th></tr><tr><td>Next.js website</td><td>Local Mac</td><td>GitHub → Docker → Coolify</td></tr><tr><td>Backend worker</td><td>Local Mac</td><td>GitHub → Docker → Coolify</td></tr><tr><td>Python application</td><td>Local Mac</td><td>GitHub → Docker → Coolify</td></tr><tr><td>Database changes</td><td>Versioned migrations</td><td>Controlled migration execution</td></tr><tr><td>Excel templates</td><td>Local creation</td><td>Private Cloudflare R2 storage</td></tr><tr><td>Google Sheets templates</td><td>Google Sheets</td><td>Controlled template distribution</td></tr><tr><td>n8n workflows</td><td>Test workflow</td><td>Versioned JSON → n8n</td></tr><tr><td>AI automation</td><td>Test workflow and sample data</td><td>n8n + Ollama</td></tr><tr><td>Downloadable workflow</td><td>Sanitized JSON</td><td>Private product storage</td></tr></table></div><p>This means you won't need to redeploy your entire website every time you release a new downloadable product once the catalog is database-backed.</p><h3>Branch ownership and release practice</h3>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Example branch</th>
+<th>Primary work</th>
+<th>Independent check</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>feature/homepage</td>
+<td>W01 hero and navigation</td>
+<td>Responsive layout and keyboard flow</td>
+</tr>
+<tr>
+<td>product/ebook-01</td>
+<td>B01 source and customer guide</td>
+<td>Open the exported PDF on a phone</td>
+</tr>
+<tr>
+<td>automation/lead-capture</td>
+<td>A01 test workflow</td>
+<td>Duplicate and outage tests</td>
+</tr>
+<tr>
+<td>fix/checkout-error</td>
+<td>Reproduce and resolve a failed order</td>
+<td>Regression test and payment reconciliation</td>
+</tr>
+<tr>
+<td>docs/mvp-update</td>
+<td>Update current task and next action</td>
+<td>Resume in a fresh assistant session</td>
+</tr>
+</tbody>
+</table></div>
+<p>Use short-lived branches from main. One assistant implements the feature and the other reviews it. Owner approval is required for production promotion. Avoid storing personal exports and paid packages in the public application image.</p></section><section id="s9"><label>DEVELOPMENT   /   D11</label><h2>VPS architecture and capacity</h2><pre><code>Buyer → Cloudflare → Coolify → Next.js web + server routes
+                                │
+              ┌─────────────────┼──────────────────┐
+              ▼                 ▼                  ▼
+       PostgreSQL           Redis cache      Payment provider
+       Orders, leads        Public catalog   Verified events
+       and durable jobs
+              │
+       TypeScript worker → Invoice, private file link and email
+              │
+              └→ n8n → Google Sheets, alerts, summaries
+                         └→ Later: Jev, Ollama, external AI
+
+Owner → private network → private administration and monitoring
+</code></pre>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Layer</th>
+<th>First release</th>
+<th>Later boundary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Interface</td>
+<td>React and Next.js App Router, TypeScript, Tailwind and reusable components. shadcn/ui where useful.</td>
+<td>Share tokens and components with CRM and LMS.</td>
+</tr>
+<tr>
+<td>Content</td>
+<td>Public JSON files for pages, product descriptions, approved FAQs and service copy. Keep sensitive product keys and pricing validation server-side.</td>
+<td>A CMS publishes the same content structure and refreshes caches.</td>
+</tr>
+<tr>
+<td>Business rules</td>
+<td>Server-only commerce, enquiry and fulfillment modules. Verify access on every private request.</td>
+<td>Add a versioned API when other apps need it. Introduce Python or FastAPI only for specialized work.</td>
+</tr>
+<tr>
+<td>Data</td>
+<td>Dedicated application PostgreSQL with Drizzle proposed. No Supabase. Leave n8n's separate database untouched.</td>
+<td>Module-owned tables, migrations, identity and optional pgvector extension.</td>
+</tr>
+<tr>
+<td>Redis</td>
+<td>Cache public catalog summaries. Invalidate on publication. Read through to the source when unavailable.</td>
+<td>Evaluate other uses after measuring performance. No duplicate job queue for launch.</td>
+</tr>
+<tr>
+<td>Jobs</td>
+<td>pg-boss in application PostgreSQL and a TypeScript worker. Coolify schedules reconciliation and cleanup.</td>
+<td>Additional workers only if queue age or resource use requires them.</td>
+</tr>
+<tr>
+<td>Automation</td>
+<td>Existing n8n handles integrations and scheduled business communications.</td>
+<td>Add decision models and reusable media processors independently.</td>
+</tr>
+<tr>
+<td>Files and providers</td>
+<td>Private object storage such as R2, transactional email such as Resend, Razorpay in P1 and a booking link.</td>
+<td>Confirm provider eligibility, cost and access. Avoid embedding provider details in UI components.</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Operating environment reported by owner.</strong> Linux VPS, 4 vCPU, 8 GB RAM, 200 GB reported HDD, Docker, Coolify, private network, Cloudflare DNS, private n8n address, PostgreSQL for n8n and Ollama running llama3.2:3b. GitHub username rajdac. The reported 4 GB for Ollama needs measurement. No server capacity or remote repository is assumed verified.</p>
+<p><strong>Resource policy.</strong> Build images away from the VPS. Measure memory, swap, disk latency, CPU, queue lag and checkout response time before adding workloads. Stop unused staging services if necessary. Keep Ollama for now. If controlled tests show sustained pressure from local inference, reduce concurrency, compare external AI with synthetic inputs and switch only after quality, privacy and cost checks. Keep rollback available.</p><h3>Domain structure</h3><div class="scroll"><table><tr><th>Domain</th><th>Purpose</th><th>Access</th></tr><tr><td>rsinghsolutions.com</td><td>Main website</td><td>Public</td></tr><tr><td>www.rsinghsolutions.com</td><td>Redirect to main website</td><td>Public</td></tr><tr><td>rsinghsolutions.com/store</td><td>Digital products</td><td>Public</td></tr><tr><td>rsinghsolutions.com/admin</td><td>Website administration</td><td>Protected</td></tr><tr><td>private n8n address</td><td>Automation platform</td><td>Restricted editor</td></tr><tr><td>staging.rsinghsolutions.com</td><td>Testing environment</td><td>Restricted</td></tr><tr><td>downloads.rsinghsolutions.com</td><td>Authorized product downloads</td><td>Signed access</td></tr></table></div><p>I would use private network for private administration wherever practical.</p><ul><li>Server SSH access.</li><li>Coolify administration.</li><li>Database management.</li><li>Internal monitoring.</li><li>Internal development services.</li></ul><p>Public webhook endpoints would remain accessible to the relevant external services while administrative interfaces are restricted.</p><h3>Backups — Important for self-hosting</h3><p>Since several services will share one VPS, the server becomes a potential single point of failure.</p><p>I would establish the following backup strategy before accepting real payments.</p><div class="scroll"><table><tr><th>Resource</th><th>Backup strategy</th></tr><tr><td>Source code</td><td>Public GitHub repository (code and docs only, no secrets or paid files)</td></tr><tr><td>PostgreSQL</td><td>Automated off-site backups</td></tr><tr><td>n8n workflows</td><td>Version-controlled, sanitized exports</td></tr><tr><td>n8n database</td><td>Scheduled off-site backups</td></tr><tr><td>n8n encryption key</td><td>Separate secure backup</td></tr><tr><td>Paid digital products</td><td>Private object storage with independent backup</td></tr><tr><td>Coolify configuration</td><td>Regular configuration backups</td></tr><tr><td>Recovery</td><td>Periodic restore testing</td></tr></table></div><p>Coolify includes scheduled PostgreSQL backup capabilities. Coolify database backups</p><h3>What additional subscriptions do we need?</h3><div class="scroll"><table><tr><th>Service</th><th>Recommendation</th></tr><tr><td>Vercel</td><td>Unnecessary initially</td></tr><tr><td>Supabase</td><td>Unnecessary initially</td></tr><tr><td>Managed PostgreSQL</td><td>Unnecessary initially</td></tr><tr><td>Managed Redis</td><td>Unnecessary initially</td></tr><tr><td>Trigger.dev</td><td>Unnecessary initially</td></tr><tr><td>n8n Cloud</td><td>Unnecessary</td></tr><tr><td>Additional VPS</td><td>Unnecessary initially</td></tr><tr><td>Transactional email</td><td>Required for automated email delivery</td></tr><tr><td>Off-site storage</td><td>Recommended</td></tr><tr><td>Payment gateway</td><td>Required for sales</td></tr></table></div><p>Your existing VPS can potentially cover most of the application infrastructure at launch.</p><h3>Server capacity before and after expansion</h3>
+<p>These are illustrative MB budgets from planning, not measured usage or recommended container limits. They show why the CMS, CRM and LMS should be added incrementally.</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Service</th>
+<th style="text-align: right;">Expanded deployment estimate</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Ubuntu, Docker and Coolify</td>
+<td style="text-align: right;">1,500 MB</td>
+</tr>
+<tr>
+<td>Website, CMS and backend</td>
+<td style="text-align: right;">1,000 MB</td>
+</tr>
+<tr>
+<td>CRM and LMS</td>
+<td style="text-align: right;">600 MB each</td>
+</tr>
+<tr>
+<td>PostgreSQL services</td>
+<td style="text-align: right;">1,200 MB</td>
+</tr>
+<tr>
+<td>Redis</td>
+<td style="text-align: right;">250 MB</td>
+</tr>
+<tr>
+<td>Background workers</td>
+<td style="text-align: right;">400 MB</td>
+</tr>
+<tr>
+<td>n8n</td>
+<td style="text-align: right;">1,000 MB</td>
+</tr>
+<tr>
+<td>Monitoring</td>
+<td style="text-align: right;">250 MB</td>
+</tr>
+<tr>
+<td>Total before local inference</td>
+<td style="text-align: right;">6,800 MB</td>
+</tr>
+<tr>
+<td>Possible Ollama allocation</td>
+<td style="text-align: right;">4,000 MB</td>
+</tr>
+<tr>
+<td>Combined scenario</td>
+<td style="text-align: right;">10,800 MB</td>
+</tr>
+</tbody>
+</table></div>
+<p>On the 8 GB VPS, measure idle usage, a normal order, simultaneous inference and a deployment separately. Record memory pressure, swap, CPU, disk latency, request latency, job age and restarts. Check whether 4 GB is a limit or observed use. Offload image builds, stop idle staging services and test lower inference concurrency before pricing a larger host. Never expose Redis, Ollama, the database or the worker to the public internet.</p>
+<h3>When to introduce another service</h3>
+<p>Keep React, TypeScript and Next.js together for the site and backend. Redis caches replaceable data. pg-boss is the website queue. n8n handles integrations. Only add FastAPI or a Python worker for measured needs such as large spreadsheet processing, custom voice integrations or long-running document tasks. Valkey is a possible cache alternative, not a current dependency.</p></section><section id="s10"><label>DEVELOPMENT   /   D12</label><h2>Jobs &amp; automation</h2><div class="scroll"><table>
+<thead>
+<tr>
+<th>Event</th>
+<th>Process</th>
+<th>Failure or repeat behavior</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A01 · Enquiry</td>
+<td>Website validates and saves a lead with a stable ID. n8n updates a Google Sheet, acknowledges receipt and alerts the owner.</td>
+<td>Replaying the ID updates the same row. Retry pending notifications separately.</td>
+</tr>
+<tr>
+<td>A02 · Lead follow-up</td>
+<td>n8n schedules reminders for open leads and a daily owner summary, initially 9 am Asia/Kolkata.</td>
+<td>Skip closed leads and already sent reminders. Owner reviews outbound follow-up.</td>
+</tr>
+<tr>
+<td>A03 · Free download</td>
+<td>n8n sends F01 to a validated address. Record marketing choice separately.</td>
+<td>Handle invalid or repeat requests and provider failure without adding an unwanted subscription.</td>
+</tr>
+<tr>
+<td>A04 · Purchase</td>
+<td>Backend verifies provider signature, amount, currency and order. Save payment and a fulfillment request together. Worker issues invoice and item-specific access and sends email.</td>
+<td>Replayed payment creates no duplicate grant. Retry delivery without a new charge. n8n receives a separate sale event for reporting.</td>
+</tr>
+<tr>
+<td>A05 · Maintenance</td>
+<td>Coolify runs pending-order reconciliation every 30 minutes and expired-link cleanup daily.</td>
+<td>Log last success, process missed intervals after downtime and preserve purchase history.</td>
+</tr>
+<tr>
+<td>A06 · Monitoring</td>
+<td>Worker records job state, attempts, duration and errors. n8n summarizes sales and failures.</td>
+<td>Alert on stuck jobs through a path that still works if n8n is unavailable. Provide a manual recovery procedure.</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Boundary for the first 14 days.</strong> A test-only n8n form flow may write directly to a test Sheet while the UI is being rehearsed. Before public use, persist enquiries in the application and replay pending work after outages. Keep AI, Sheets and reporting out of the payment authorization path.</p><h3>Python background workers</h3><p>When we start developing more advanced automation products and services, we may require dedicated Python workers.</p><p>Examples include:</p><ul><li>Large Excel file processing</li><li>PDF generation at scale</li><li>AI document analysis</li><li>Bulk image processing</li><li>Voice automation</li><li>Data extraction and transformation</li><li>Custom AI agents</li><li>Large report generation</li></ul><p>At that stage, we could introduce:</p><pre>Python
+  ├── FastAPI
+  ├── Background workers
+  ├── Celery or RQ
+  └── Redis (if required)</pre><p>We don't need to introduce this infrastructure during the initial website MVP.</p><h3>Monitoring background jobs</h3><p>Eventually, our admin dashboard should include a background jobs section.</p><pre>Admin Dashboard
+│
+├── Orders
+├── Products
+├── Customers
+├── Automations
+│
+└── Background Jobs
+    ├── Scheduled Jobs
+    ├── Pending Jobs
+    ├── Running Jobs
+    ├── Completed Jobs
+    ├── Failed Jobs
+    ├── Retry History
+    └── Execution Logs</pre><p>Every important background job should support:</p><ul><li>Execution status</li><li>Retry limits</li><li>Error logging</li><li>Duplicate prevention</li><li>Execution timestamps</li><li>Failure alerts</li><li>Manual retry where appropriate</li></ul><h3>Payment failure drill</h3>
+<ol>
+<li>Create an order using the server-side product price. Send the buyer to test checkout.</li>
+<li>Verify the provider event, payment status, amount, currency and order match. Record the event once.</li>
+<li>Save the paid order and a durable fulfillment request together. The worker creates one entitlement and invoice per order.</li>
+<li>Deliver a limited, expiring link to the matching private file. Retry delivery without a second charge. Keep enough information to reconcile an interrupted send.</li>
+<li>Notify n8n separately for reporting. An n8n or AI outage must not block purchased downloads.</li>
+</ol>
+<h3>Operational drills</h3>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Trigger</th>
+<th>Simulate</th>
+<th>Pass condition</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Payment webhook</td>
+<td>Send identical test payment events twice (Razorpay test events in P1)</td>
+<td>One paid order and one entitlement per item.</td>
+</tr>
+<tr>
+<td>Delivery</td>
+<td>Pause the email destination, then retry</td>
+<td>Buyer receives the correct file without a new charge.</td>
+</tr>
+<tr>
+<td>Lead</td>
+<td>Stop test n8n, submit and replay after recovery</td>
+<td>One durable lead, one intended alert and an accurate status.</td>
+</tr>
+<tr>
+<td>Scheduled job</td>
+<td>Skip a test run during maintenance</td>
+<td>Reconciliation catches the missed interval.</td>
+</tr>
+<tr>
+<td>Reporting</td>
+<td>Billing event arrives before an earlier notification</td>
+<td>Use provider state and event IDs. Keep a review queue for discrepancies.</td>
+</tr>
+<tr>
+<td>Model failure</td>
+<td>Disable test inference</td>
+<td>Lead capture, purchase and deterministic responses continue.</td>
+</tr>
+</tbody>
+</table></div>
+<p>A proposed booking reminder runs 24 hours before a scheduled call. Weekly and monthly summaries and later customer feedback workflows are optional extensions. Keep one scheduler per task. Record the timezone, last success, retry rules and escalation owner.</p></section><section id="build-first"><label>DEVELOPMENT   /   D13</label><h2>GitHub to staging to production</h2><h3>Step 8 · Publish the first preview image</h3>
+<p><strong>Route.</strong> GitHub source → GitHub Actions → GitHub Container Registry (GHCR) → manual Coolify deployment. Coolify pulls the image. GitHub does not need an inbound connection to your private Coolify dashboard.</p>
+<p>The starter includes two inactive examples for a clean web-only workspace. Confirm the VPS is Linux amd64 with <code>uname -m</code> on the server before using this runner target. If it is ARM, adjust the build for the actual platform. Review all dependencies, action revisions, runner billing and registry permissions. Pin reviewed revisions before relying on this for production.</p>
+<pre><code class="language-bash">git switch -c infra/web-preview
+mkdir -p .github/workflows
+cp -n infra/web.Dockerfile.example apps/web/Dockerfile
+cp -n infra/web-ci.yml.example .github/workflows/web-ci.yml
+git add -- apps/web/Dockerfile .github/workflows/web-ci.yml
+git diff --cached
+</code></pre>
+<p>After review, commit the change, push the branch and open a PR. The example checks lint, TypeScript and the Next build. After merge to main it builds an image, checks the local container homepage and publishes a commit-tagged image using the GitHub Actions token. Open Actions → Web preview → publish → Summary. Save the full ghcr.io/rajdac/rsingh-web@sha256 digest. Verify the package is private. A successful push to GHCR does not deploy to either domain.</p>
+<p><strong>Before selling.</strong> Replace this initial template with the complete <a href="#s12">release checks</a> including unit and browser tests, worker image, database migration plan and integration tests. Update the Docker build inputs when adding workspace packages. <a href="https://docs.github.com/en/actions/tutorials/publish-packages/publish-docker-images">GitHub publishing guide</a></p>
+<h3>Step 9 · Connect Coolify to GHCR and DNS</h3>
+<ol>
+<li>Use private network for administration. Check the existing proxy and n8n resources. Keep them untouched. Identify the actual VPS public IP, obtain an off-site backup and verify restore access.</li>
+<li>For a private GHCR image, set up read-only pull credentials for the deployment user on the target host. Use a dedicated classic token with read:packages and package access. Sign in with <code>docker login ghcr.io -u YOUR_GITHUB_USER</code> and enter the token at the password prompt. Never put it into Git, a Dockerfile or chat. Confirm a private pull by digest under the user Coolify uses.</li>
+<li>In Coolify create an RSingh project with separate staging and production environments. Select a Docker Image resource for each. Configure container port 3000 behind the proxy, without exposing that port to the public internet. Keep the internal worker without a public domain.</li>
+<li>In Cloudflare review existing records first. Add an A record named <strong>staging</strong> to the VPS public IPv4. Use AAAA only if IPv6 is working. Keep unrelated MX, TXT, n8n and live records intact. Do not put a private private network address in public DNS.</li>
+<li>Configure the staging resource domain as <strong>https://staging.rsinghsolutions.com</strong>. Configure a valid origin certificate and access protection before making it reachable. For example, use Cloudflare Access with a restricted origin or server-side authentication. Test that direct origin access cannot bypass the restriction. For proxied domains use Full (strict) once the origin certificate is trusted. Check other services before changing any zone-wide TLS setting.</li>
+</ol>
+<p><a href="https://docs.github.com/en/packages/working-with-a-github-packages-registry/working-with-the-container-registry">GHCR access</a> · <a href="https://coolify.io/docs/applications/deployments/docker-image">Coolify images</a> · <a href="https://developers.cloudflare.com/ssl/origin-configuration/ssl-modes/full-strict/">Cloudflare Full (strict)</a></p>
+<h3 id="stage-first">Step 10 · Verify staging.rsinghsolutions.com</h3>
+<p>Paste the full digest reference into the staging image field. Apply the staging-only settings in the environment matrix. For the initial scaffold use / for the health probe. Introduce /api/health before commerce and configure it only after that route exists. Deploy and inspect pull logs and container health. Check the preview while signed in and in a private browser. An anonymous user must see an access challenge or denial.</p>
+<pre><code class="language-bash">dig +short staging.rsinghsolutions.com
+curl -I https://staging.rsinghsolutions.com
+</code></pre>
+<p>Cloudflare proxy addresses may appear instead of the origin IP. A redirect or denial confirms only the boundary. Also sign in, verify the actual page, compare the running digest, test forms with synthetic recipients and rehearse a revert. If testing payment callbacks, protect the rest of staging and accept only verified test events (Razorpay test mode from P1) at the required endpoint.</p>
+<h3 id="live-first">Step 11 · Promote to rsinghsolutions.com</h3>
+<p>After <a href="#s13">release sign-off</a>, select the approved staging digest in the separate production resource. Never rebuild a promotion. Use runtime settings for credentials and domain-specific values. Keep build-time public values environment-neutral. Take a verified backup and document the previous image and DNS records.</p>
+<p>Configure <strong>https://rsinghsolutions.com</strong> in Coolify. Verify the origin, TLS and required dependencies before routing customers. For an existing site, plan a cutover window and prepare certificate validation first. With approval, set the root A record <strong>@</strong> to the VPS public IPv4 in Cloudflare. Optionally set www as a CNAME to rsinghsolutions.com and configure one canonical redirect at the proxy. Preserve mail and n8n records.</p>
+<pre><code class="language-bash">dig +short rsinghsolutions.com
+curl -I https://rsinghsolutions.com
+</code></pre>
+<p>Verify HTTPS and the intended page, order and lead handling, correct release digest, application logs and queue status. Check after 15 minutes and after the first scheduled run. If release checks fail, use the <a href="#rollback">rollback drill</a>. Restoring an image cannot undo data writes. Restore DNS only for a routing problem and reconcile writes first.</p></section><section id="s12"><label>DEVELOPMENT   /   D14</label><h2>Deployment checks and recovery</h2><p>The examples below use the proposed pnpm workspace and apps/web layout. Use them only after the repository and scripts exist. Keep customer contact and checkout disabled in development.</p>
+
+
+<h3>Files to create when the application is scaffolded</h3>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Proposed file</th>
+<th>Purpose</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>apps/web/Dockerfile</td>
+<td>Separate web and worker targets sharing application code. Each has its own start command.</td>
+</tr>
+<tr>
+<td>.dockerignore</td>
+<td>Exclude secrets, paid files, local dependencies and build output from the website build context.</td>
+</tr>
+<tr>
+<td>apps/web/.env.example</td>
+<td>Document required variables without values.</td>
+</tr>
+<tr>
+<td>package.json</td>
+<td>Provide the dev, lint, typecheck, test, build, browser-test and migration scripts used below.</td>
+</tr>
+<tr>
+<td>.github/workflows/checks.yml</td>
+<td>Check pull requests with test-only settings.</td>
+</tr>
+<tr>
+<td>.github/workflows/release.yml</td>
+<td>Recheck main, build images, run container smoke tests, publish and report digests.</td>
+</tr>
+<tr>
+<td>docs/INFRASTRUCTURE.md</td>
+<td>Keep resource names, environment mapping, backup location and rollback instructions.</td>
+</tr>
+</tbody>
+</table></div>
+<h3>GitHub Actions and the image registry</h3>
+<ul>
+<li>For a pull request, install locked dependencies, run lint, type checks, unit tests, a production build and browser tests. Use synthetic records and mocked external services. Fail the check if a required test is skipped.</li>
+<li>For a trusted merge to main, repeat checks against the merged commit. Build for the VPS platform on a GitHub-hosted runner to keep build load off the 8 GB server. Smoke-test each built image before publishing it.</li>
+<li>Publish private web and worker packages to GitHub Container Registry (GHCR). Use the workflow token with read access to repository contents and write access to packages only in the publishing job. Record the Git commit and each image digest in the release summary. Retain previous working images.</li>
+<li>Give the VPS read-only package access through a credential supported by GHCR. Test a private pull as the Coolify deployment user. Keep production secrets out of GitHub builds. The manual flow needs no public access to the Coolify dashboard from GitHub.</li>
+</ul>
+<h3>Coolify and Cloudflare</h3>
+<p>Create separate staging and production environments in Coolify. Use Docker Image resources, initially just the web application. Add the worker when queues are introduced. Leave the existing n8n database and Ollama containers unchanged.</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Setting</th>
+<th>Staging</th>
+<th>Production</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Domain</td>
+<td>staging.rsinghsolutions.com with restricted access</td>
+<td>rsinghsolutions.com after approval</td>
+</tr>
+<tr>
+<td>Database and jobs</td>
+<td>Dedicated test database, user and queue</td>
+<td>Separate live database, user and queue</td>
+</tr>
+<tr>
+<td>Redis</td>
+<td>Isolated test cache</td>
+<td>Isolated live cache</td>
+</tr>
+<tr>
+<td>Payment and email</td>
+<td>Test credentials and email sink</td>
+<td>Live credentials and verified sender</td>
+</tr>
+<tr>
+<td>Downloads</td>
+<td>Private sample objects</td>
+<td>Private versioned paid files</td>
+</tr>
+<tr>
+<td>n8n and Sheets</td>
+<td>Test workflow, Sheet and owner-only destination</td>
+<td>Approved workflow and business destinations</td>
+</tr>
+</tbody>
+</table></div>
+<p>Configure DNS and TLS only when the appropriate resource is ready. Keep administration private over private network. If a payment provider must reach staging, expose only the required test callback through a restricted design that verifies provider signatures. Keep the rest of staging protected. Do not expose the database, cache or worker on a public port.</p>
+<p>For the proposed web container use internal port 3000 and a lightweight /api/health endpoint. Verify the configured port matches the running image. Test database readiness separately. Monitor worker heartbeat and queue age. Configure server secrets at runtime. Keep environment-dependent browser values out of build-time NEXT_PUBLIC_ variables where they would prevent promoting the same image.</p>
+<h3 id="daily-git">Daily feature development</h3>
+<p>Example task W04 adds the automation savings calculator. Start from the repository root after setup. These commands assume main tracks the private remote, pnpm scripts exist and the working tree is clean. If another assistant has uncommitted changes, coordinate before switching branches.</p>
+<pre>git status --short --branch
+git switch main
+git pull --ff-only origin main
+git switch -c feature/w04-savings-calculator
+pnpm install --frozen-lockfile
+pnpm run dev
+</pre>
+<p>Open the local URL printed by Next.js. Test the calculator at phone and desktop widths. The reference inputs of 2 hours per day, 25 days, 70% and ₹500 per hour should produce 35 hours and ₹17,500 per month. Also test zero, invalid inputs and the consultation link.</p>
+<p>Stop the dev server before running the release checks. Configure the browser test script to start its own test server.</p>
+<pre><code class="language-bash">pnpm run lint
+pnpm run typecheck
+pnpm test
+pnpm run build
+pnpm run test:e2e
+git status --short
+git diff
+</code></pre>
+<p>Stage only the reviewed changes. The example path assumes the calculator lives in that feature folder. Include its tests and any related files after inspecting them.</p>
+<pre><code class="language-bash">git add -- apps/web/src/features/savings-calculator/
+git diff --cached --stat
+git diff --cached
+git commit -m "W04: calculate monthly automation savings"
+git push -u origin feature/w04-savings-calculator
+</code></pre>
+<p>Open a pull request into main. Include the feature ID, screenshots, test results, risks and rollback plan. Ask the second assistant to review the diff. The owner reviews the checks and merges when satisfied.</p>
+<h3>Deploy to staging</h3>
+<ol>
+<li>In GitHub Actions, open the successful release run for the merged commit. Copy the full web digest and the worker digest if applicable. Record the current working release first.</li>
+<li>In Coolify, open the staging Docker Image resource. Paste the complete image reference using the actual registry path and digest. For example, <code>ghcr.io/rajdac/rsingh-web@sha256:&lt;64-hex-digits&gt;</code>. Use the worker reference for the worker resource. Never substitute a mutable latest tag.</li>
+<li>Verify staging credentials and test destinations. For schema changes, back up staging, review the migration and run it once as a controlled release step. Prefer additive changes that old and new code can both use.</li>
+<li>Save and deploy. Check the pull log, health result and running version. When job formats change, deploy a worker that can read both formats before the new web producer starts sending them.</li>
+<li>Complete the checks below and record the result. Stop if a required check fails. Fix through Git so the server and repository stay aligned.</li>
+</ol>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Check</th>
+<th>Expected result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Homepage and calculator</td>
+<td>Mobile and desktop render correctly. The known calculation passes.</td>
+</tr>
+<tr>
+<td>Enquiry</td>
+<td>One test lead, one Sheet row, one owner alert. AI failure still preserves the lead.</td>
+</tr>
+<tr>
+<td>Checkout</td>
+<td>A failed test payment grants no access. One successful test payment creates one entitlement.</td>
+</tr>
+<tr>
+<td>Delivery</td>
+<td>Repeat the same event and simulate an email failure. A retry does not create another charge or invoice.</td>
+</tr>
+<tr>
+<td>Download</td>
+<td>The correct sample file opens. Expired and wrong-product access fail.</td>
+</tr>
+<tr>
+<td>Cache and worker</td>
+<td>With staging cache unavailable, prices remain correct. A stopped and resumed test worker drains pending work.</td>
+</tr>
+<tr>
+<td>VPS</td>
+<td>Check memory, swap, CPU, disk space and job delays during rollout. Existing n8n and Ollama still respond.</td>
+</tr>
+</tbody>
+</table></div>
+<p>Test only implemented features for early previews. Record missing checks as pending. Do not treat a visual preview as an approved commerce release.</p>
+<h3>Promote and recover</h3>
+<p><strong>Production decision.</strong> For the practice month, first rehearse promotion on a second protected test target with dummy data. Do not point the live domain at a test checkout. Confirm provider setup, policies, customer support and recovery readiness before accepting real orders.</p>
+<ol>
+<li>Record owner approval, previous digests, runtime settings version, database migration version and a verified off-site backup reference. Avoid concurrent releases.</li>
+<li>Check free memory for overlapping containers. If the VPS lacks headroom, stop unneeded staging resources and use a planned maintenance window. Avoid promising uninterrupted service.</li>
+<li>Confirm production-specific settings and destinations. Apply only the reviewed compatible migration once. Promote the same tested image digests through the production resources. Never copy staging data or test credentials.</li>
+<li>Verify the live version, health, navigation and public pages. Check worker heartbeat, payment callback status, errors and queue age. Use a designated internal lead for verification. Do not create real charges as a routine test.</li>
+<li>Monitor the first 15 minutes and the next scheduled run. Write the release record and update the current MVP handoff.</li>
+</ol>
+<h3 id="rollback">Rollback drill</h3>
+<p>If readiness fails, orders stop progressing, duplicate fulfillment appears or resources become unstable, pause the affected action and preserve logs. Switch the relevant Coolify resources back to the recorded previous digests and redeploy. Restore the matching configuration if changed. Check web health, queued jobs and affected orders before reopening.</p>
+<p><strong>Database changes need their own recovery plan.</strong> Redeploying an image does not undo a migration. Keep older columns until the rollback window closes. If data repair is needed, restore the backup into isolation first and reconcile transactions since the backup. Do not overwrite live orders with an older snapshot.</p>
+<h3>Release paid downloads and n8n workflows</h3>
+<p><strong>Example B01.</strong> Package the clean expense tracker, sample data, instructions, version and license. Verify the ZIP as a new buyer. Upload it privately as <code>products/B01/1.0.0/ai-for-small-business.zip</code> to the proposed R2 bucket. Record its checksum and object key. Test through the staging catalog, then approve the live catalog version. Keep the previous file and track which version each purchase includes.</p>
+<p>When the catalog is database-backed, a file-only update can point new purchases to a new version without a website deployment. A catalog embedded in code still needs the website release process. Never include paid files in public folders or the application image.</p>
+<p><strong>Example T01.</strong> For internal automation, export a sanitized copy, inspect it for identifiers and embedded secrets, import it inactive, bind test credentials and run a sample event. Switch to the approved version without running two production triggers for the same event. Retain the previous workflow for rollback. For a product sale, distribute a separate credential-free template.</p>
+<h3>Release record template</h3>
+<pre><code>Release / date / owner / environment
+Feature IDs / change summary / pull request
+Git commit / workflow run
+New and previous web digests
+New and previous worker digests
+Migration version / backup reference / config revision
+Product version and checksum / n8n workflow version
+Checks passed / skipped / failed
+Promotion decision / rollback result
+Next action / responsible person
+</code></pre>
+<h3>Official references</h3>
+<ul>
+<li><a href="https://docs.github.com/en/actions/tutorials/publish-packages/publish-docker-images">GitHub Actions — publishing Docker images</a></li>
+<li><a href="https://coolify.io/docs/applications/deployments/docker-image">Coolify — Docker Image resources and digests</a></li>
+<li><a href="https://coolify.io/docs/applications/builds/docker-registries">Coolify — private registry access</a></li>
+<li><a href="https://coolify.io/docs/applications/configuration/health-checks">Coolify — health checks</a> and <a href="https://coolify.io/docs/applications/deployments/rolling-updates">rolling updates</a></li>
+<li><a href="https://nextjs.org/docs/app/guides/environment-variables">Next.js — environment variables</a></li>
+</ul><h3>Rehearsal milestones</h3>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Window</th>
+<th>Practice</th>
+<th>Keep as evidence</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Days 1–7</td>
+<td>Deploy and revert a text change on protected staging</td>
+<td>Working image digest and previous digest</td>
+</tr>
+<tr>
+<td>Days 8–14</td>
+<td>Publish a sample book and test the templated workflows</td>
+<td>Download checksum and clean import result</td>
+</tr>
+<tr>
+<td>Days 15–21</td>
+<td>Replay payments, stop and resume the worker, restore data privately</td>
+<td>Order verification, recovery notes and owner decision</td>
+</tr>
+<tr>
+<td>After launch</td>
+<td>Repeat on a fresh host for a fictional second business</td>
+<td>Downtime, measured cost and an operator guide</td>
+</tr>
+</tbody>
+</table></div>
+<p>For later staging automation, use an authenticated deployment integration when a tested image is published. Keep live deployment under manual approval. Retain previous image versions and separate recovery plans for application code, credentials and databases.</p></section><section id="s13"><label>DEVELOPMENT   /   D15</label><h2>Release checks</h2><div class="tracker"><strong class="count"></strong><progress value="0"></progress><small>Local checklist · Record shared results in MVP.md</small></div><h3>Public enquiry release</h3>
+<ul>
+<li class="check"><label><input id="g1" type="checkbox"/>Approved domain, branding, truthful service copy and contact details. No fake testimonials or unlabeled simulations.</label></li>
+<li class="check"><label><input id="g2" type="checkbox"/>Verify mobile at 375 px, desktop at 1440 px, keyboard navigation, focus, contrast, error states and clean browser logs.</label></li>
+<li class="check"><label><input id="g3" type="checkbox"/>Confirm booking, WhatsApp contact and form validation. A duplicate test enquiry creates one lead and one intended notification.</label></li>
+<li class="check"><label><input id="g4" type="checkbox"/>Confirm contact privacy, data retention and optional marketing choices. Keep management interfaces private.</label></li>
+<li class="check"><label><input id="g5" type="checkbox"/>Demonstrate backup recovery and rollback. Check alerts, HTTPS, sitemap and analytics without customer details.</label></li>
+</ul>
+<h3>Additional commerce release (stage P1)</h3>
+<ul>
+<li class="check"><label><input id="g6" type="checkbox"/>All advertised files are final, versioned, licensed and tested by opening a clean download. Templates contain no credentials.</label></li>
+<li class="check"><label><input id="g7" type="checkbox"/>Owner confirms product prices, tax treatment, invoice requirements, payment eligibility, terms, refund and delivery policies.</label></li>
+<li class="check"><label><input id="g8" type="checkbox"/>Test failed, mismatched, repeated and successful payment events. No access before verification. No double fulfillment.</label></li>
+<li class="check"><label><input id="g9" type="checkbox"/>Test expired links, wrong-product requests and email failure. Recover delivery without charging again.</label></li>
+<li class="check"><label><input id="g10" type="checkbox"/>Confirm order reconciliation with n8n unavailable, worker restart and cache failure. Record how to support a buyer manually.</label></li>
+<li class="check"><label><input id="g11" type="checkbox"/>Verify private files, live credentials, authorized callback URLs, monitored inbox and owner sign-off before enabling real checkout.</label></li>
+</ul>
+<p><strong>Release outcomes.</strong> All applicable checks pass → owner may enable the corresponding release. Commerce blocked → publish only verified services and clearly label unavailable products. Enquiry release blocked → keep staging private and record the failed check, owner and next retest.</p><div class="scroll"><table>
+<thead>
+<tr>
+<th>Decide</th>
+<th>Proposed default</th>
+<th>Needed by</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Available time</td>
+<td>Five focused hours per working day. Track actual hours and revise the day 21 target if needed.</td>
+<td>Day 1</td>
+</tr>
+<tr>
+<td>Audience</td>
+<td>Consultants, trainers and small service businesses.</td>
+<td>Day 2</td>
+</tr>
+<tr>
+<td>Offer</td>
+<td>Two practical ebooks, two rules-based workflows, one free checklist.</td>
+<td>Day 2</td>
+</tr>
+<tr>
+<td>Content and pricing</td>
+<td>Approve titles, sales copy, licenses, sample prices and taxes.</td>
+<td>Day 11</td>
+</tr>
+<tr>
+<td>Commercial readiness</td>
+<td>Email and storage checks start in M0. Razorpay starts in P1; the MVP release is services-only.</td>
+<td>Day 1 and P1</td>
+</tr>
+<tr>
+<td>First enhancement</td>
+<td>JSON assistant, followed by Jev only where routing tests show value.</td>
+<td>After release</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Success measure.</strong> A new buyer can understand the offer, see a safe demonstration, complete an approved purchase and use the file. A prospect can request assistance. The owner can follow both journeys, handle failure and explain how the same setup would work for a client.</p></section><section id="migration"><label>DEVELOPMENT   /   D16</label><h2>VPS migration and restore</h2><p>Practice on a separate host before offering managed deployments.</p><h3>VPS migration workflow</h3><pre>         Existing VPS
+                   │
+        ┌──────────┼───────────┐
+        ▼          ▼           ▼
+     GitHub     Database    Off-site
+     Images     Backups     Storage
+        │          │           │
+        └──────────┼───────────┘
+                   ▼
+                New VPS
+                   │
+            Install Docker
+                   ↓
+          Deploy applications
+                   ↓
+           Restore databases
+                   ↓
+          Restore configuration
+                   ↓
+          Verify all modules
+                   ↓
+       Final data synchronization
+                   ↓
+          Switch Cloudflare DNS
+                   ↓
+           Monitor and verify</pre><p>We must also preserve n8n's existing encryption key when restoring its encrypted credentials. n8n encryption key documentation</p><p>I would include a migration rehearsal as a mandatory project milestone before offering managed deployments to clients.</p><h3>Migration inventory and rehearsal</h3><p><strong>Portability test.</strong> A new operator should be able to deploy a clean copy using only the repository, registry images, documented configuration, separately stored secrets and verified backups. A GitHub clone alone cannot restore customer or student data.</p><div class="scroll"><table>
+<thead>
+<tr>
+<th>Asset</th>
+<th>What must move</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Applications</td>
+<td>Versioned Docker images and digests, Compose definitions, ports, health checks and release history. Avoid fixed VPS addresses and machine-specific paths.</td>
+</tr>
+<tr>
+<td>PostgreSQL</td>
+<td>Tested backups per database, roles and grants, extension list and migrations. Record database versions. Include the job state and reconcile in-flight work.</td>
+</tr>
+<tr>
+<td>Redis</td>
+<td>Start empty and rebuild the cache. Keep payments, access rights and progress in PostgreSQL.</td>
+</tr>
+<tr>
+<td>Files</td>
+<td>Keep product packages, blog media and learning assets in external object storage. Record keys, checksums and access rules. Back up originals separately.</td>
+</tr>
+<tr>
+<td>n8n</td>
+<td>Back up its database, persistent data, existing encryption key, workflow versions and provider settings. Preserve the same key when restoring encrypted credentials. Keep test triggers inactive.</td>
+</tr>
+<tr>
+<td>Operations</td>
+<td>Record DNS, TLS, private network access, scheduled tasks, environment variable names, callback URLs, health checks and alert destinations. Store secret values outside Git.</td>
+</tr>
+</tbody>
+</table></div><h3>Migration rehearsal</h3><ol>
+<li>Provision a temporary second VPS or isolated clean environment. Use the same image digests and compatible database versions. Recreate configuration from the repository and protected secret store.</li>
+<li>Restore sanitized databases and media references first. Keep workers, email, scheduled tasks and outbound workflows disabled. Validate with a private hostname.</li>
+<li>Test login permissions, draft visibility, ordering, CRM data, enrollment, course progress and file access. Compare record counts and sample file checksums. Record restore time.</li>
+<li>For a real cutover, schedule a maintenance window. Stop writes, pause old workers and schedules, preserve incoming provider events for reconciliation and take the final consistent backup. Restore and validate it.</li>
+<li>Switch the relevant Cloudflare records and check TLS, payment callbacks and sign-in redirects. Enable workers and schedules on one host only. Check missed events, orders and enrollments. Keep the old host read-only during verification.</li>
+<li>If switching back before new writes, restore the old routing and services. After new writes, reconcile changes first. A DNS reversal alone could lose orders or lesson progress.</li>
+</ol><p><strong>When to split hosts.</strong> Start on the Existing VPS with 4 vCPU, 8 GB RAM and 200 GB reported storage. Keep optional staging services off when idle. Measure CPU, memory, swap, disk latency, worker backlog and response time during AI inference and deployments. Avoid local video transcoding. If Ollama is the measured bottleneck, trial an external model before removing it. If another module is responsible, move that service instead. A separate host still needs a private route to the backend.</p></section></div></main><a href="#contents" id="toplink">↑ Contents</a>
+<script>
+const chapters=[...document.querySelectorAll('section')],links=[...document.querySelectorAll('nav a')],filter=document.querySelector('input[type=search]');
+function mark(){let c=chapters.filter(s=>!s.hidden&&s.getBoundingClientRect().top<150).pop();links.forEach((a,i)=>a.classList.toggle('on',chapters[i]===c))}
+function search(){let q=filter.value.trim().toLowerCase();chapters.forEach((s,i)=>links[i].hidden=s.hidden=!s.textContent.toLowerCase().includes(q));document.querySelector('#empty').hidden=chapters.some(s=>!s.hidden);mark()}
+filter.oninput=()=>{search();window.scrollTo(0,0)};
+function reveal(id){const n=document.getElementById(id.slice(1));if(n?.closest('details')) n.closest('details').open=true;}
+document.querySelectorAll('a[href^="#"]').forEach(a=>a.addEventListener('click',()=>{if(filter.value){filter.value='';search()}reveal(a.hash)}));
+reveal(location.hash);addEventListener('scroll',mark);mark();
+let opened;addEventListener('beforeprint',()=>{opened=document.querySelector('details').open;document.querySelector('details').open=true});addEventListener('afterprint',()=>document.querySelector('details').open=opened);
+const boxes=[...document.querySelectorAll('main input[type=checkbox]')],key='rs-plan-v4';
+function update(){for(const [id,unit] of [['development','setup checks'],['s4','days complete'],['s13','release checks passed']]){
+const section=document.getElementById(id);if(!section) continue;
+const p=section.querySelector('progress'),n=section.querySelectorAll('input:checked').length;
+p.max=section.querySelectorAll('input').length;p.value=n;section.querySelector('.count').textContent=n+' / '+p.max+' '+unit;}}
+function temporary(){document.querySelectorAll('.tracker small').forEach(x=>x.textContent='Session only · record results in MVP.md')}
+try{const ids=JSON.parse(localStorage.getItem(key)||'[]');boxes.forEach(x=>x.checked=ids.includes(x.id))}catch(e){temporary()}
+boxes.forEach(x=>x.onchange=()=>{update();try{localStorage.setItem(key,JSON.stringify(boxes.filter(x=>x.checked).map(x=>x.id)))}catch(e){temporary()}});update()
+</script><style>nav a[hidden]{display:none}</style></html>

@@ -6,7 +6,7 @@
 - M0 accepted by Rajeev on 17 Dec 2026, tag `m0-accepted`. Evidence and lessons are in the [M0 file](milestones/M0-environment.md). Anything M0 turns out to need later is added as new work.
 - Start date: 17 Dec 2026, five focused hours a day. Owner: Rajeev.
 - Works now: local preview, lint, type check, build, GitHub, local n8n, and both assistants with their skills.
-- Known limits: ESLint 10 plugin support and a real phone preview are checked in M1. Python runner for local n8n unavailable. VPS not load tested (M2). Files that are not on GitHub have no second copy yet.
+- Known limits: ESLint 10 plugin support and a real phone preview are checked in M1. Python runner for local n8n unavailable. VPS not load tested (M2). The owner backed up the whole folder on 17 Dec; repeat after each milestone.
 - Next: in a new session, use rs-brainstorm for W01 (homepage), then build on a branch.
 
 ## Decisions needed

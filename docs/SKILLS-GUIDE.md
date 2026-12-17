@@ -63,7 +63,7 @@ Say what you want in plain words, or name the skill: type `/rs-milestone` in Cla
 - Only the owner, Rajeev, accepts a milestone or approves a push. Reply with a clear "I accept M1", because "ok" or "done" is not enough.
 - Looking up a milestone by name works once it has a tag. `git tag` lists them.
 - Everything pushed is public. Read the changes before you approve.
-- It cannot recover ignored files such as `planning/` or `.env`.
+- It cannot recover ignored files such as `planning/archive/` or `.env`.
 
 ## Rules of thumb
 

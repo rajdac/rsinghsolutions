@@ -16,7 +16,7 @@ Read docs/MVP.md → Current, then only the linked active milestone and relevant
 - Product notes: docs/products/PRODUCT-TEMPLATE.md (one file per product)
 - Payments later: docs/milestones/P1-payments.md
 - Skills and plugins, and when to use them: docs/SKILLS-GUIDE.md. Ask the owner before installing any.
-- Full plan, current and future: planning/full_details.html (local only, large; open only for a specific question)
+- Full plan, current and future: planning/full_details.md (public, large; search it for a specific question). It is a copy of full_details.html.
 
 ## Coding principles
 
@@ -70,6 +70,6 @@ Update these only when the change affects them:
 - docs/FEATURES.md: a feature's behaviour or test. docs/STRUCTURE.md: files or folders added, moved or removed.
 - docs/TECH-STACK.md: a dependency, tool or plugin. docs/ARCHITECTURE.md: a boundary. README.md: a command.
 - docs/decisions/: a lasting owner decision. docs/bugs/BUG-NNNN-*.md: every bug, with version, cause commit, fix commit and the test that guards it.
-- planning/full_details.html: only when the owner changes the plan.
+- planning/full_details.html, then its .md copy: only when the owner changes the plan. It is public, so leave out private addresses, server details, business strategy and customer details. Those go in planning/private-details.md (local only).
 
 Record test evidence, owner acceptance and the Git checkpoint before moving to the next milestone. After the owner accepts, tag that commit `m0-accepted`, `m1-accepted` and so on. README.md ("Find or recover an older version") shows how to tag and recover.
