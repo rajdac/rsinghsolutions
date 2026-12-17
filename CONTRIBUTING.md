@@ -4,7 +4,7 @@ Two assistants (Claude Code and Codex) and the owner share this folder.
 
 1. Read docs/MVP.md → Current. Work on one feature ID at a time.
 2. Check `git status` first. One writer per file. Don't switch branches during someone else's task.
-3. Create a branch: `feat/W01-homepage`, `fix/...`, `docs/...`.
+3. Create a branch: `feat/W01-homepage`, `fix/...`. Docs-only updates may go on main.
 4. Make the smallest change that passes the feature's check. Run lint, type checks, tests and build.
 5. Check the staged diff for secrets, paid files and personal data. The repo is public.
 6. Open a pull request with the feature ID, tests run, screenshots, risks and rollback.

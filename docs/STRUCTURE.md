@@ -110,6 +110,7 @@ beginer/
 │   ├── package.json .............. ✅ Next 16.5.3, React 19, Tailwind 4
 │   ├── README.md ................. ✅ App commands and rules
 │   ├── AGENTS.md ................. ✅ Next.js version notes (auto-generated)
+│   ├── CLAUDE.md ................. ✅ One line: @AGENTS.md, so Claude Code reads those notes
 │   ├── next.config.ts ............ ✅
 │   ├── tsconfig.json ............. ✅
 │   ├── eslint.config.mjs ......... ✅

@@ -13,6 +13,8 @@ Install a plugin or skill only when the current milestone needs it, and ask the 
 | M3 | Anthropic document-skills |
 | Later | See the S1 backlog in ROADMAP.md |
 
+Project skills (rs-feature, rs-product, rs-handoff, rs-architect) are kept in both .agents/skills and .claude/skills.
+
 ## Daily flow
 
 | Moment | Claude Code | Codex | Say this |
