@@ -35,6 +35,36 @@ Project skills (rs-feature, rs-product, rs-handoff, rs-architect, rs-milestone) 
 | End of a session | rs-handoff | rs-handoff | "Do the handoff." |
 | Check plan usage | `npx ccusage@latest` (terminal) | `npx @ccusage/codex@latest` | — |
 
+## First time using rs-milestone
+
+This skill saves and publishes work, closes a milestone and recovers older files. It comes with the repository, so there is nothing to install.
+
+**Set up once**
+
+1. Get the project: `git clone https://github.com/rajdac/rsinghsolutions.git`, then `cd rsinghsolutions`. On the owner's Mac the folder is `beginer`.
+2. Follow "First run" and "Sign in to GitHub" in [README.md](../README.md), and set the name and private email under "Everyday Git".
+3. To push, the owner must add you as a collaborator on GitHub. Without that you can still read, and recover older files on your own computer.
+4. Open the project folder itself in Claude Code or Codex. The skill is not found from another folder. If it was already open, start a new session.
+
+**Use it**
+
+Say what you want in plain words, or name the skill: type `/rs-milestone` in Claude Code, or `$rs-milestone` in Codex.
+
+| You want to | Say | What happens |
+|---|---|---|
+| Save and publish | "Use rs-milestone to push my changes." | It runs the checks, shows what will be saved, commits, and asks before pushing |
+| Practise Git yourself | "Use rs-milestone, but let me run the commands." | It gives one command at a time and says what you should see |
+| Finish a milestone | "Use rs-milestone to close M1." | It lists each requirement with its result, gets a review, then asks the owner to accept |
+| Look at older files | "Show me the files from M0." | It lists or opens them without changing anything |
+| Bring an older file back | "Restore docs/TECH-STACK.md from M0." | It warns that the current copy will be replaced and waits for a yes |
+
+**Good to know**
+
+- Only the owner, Rajeev, accepts a milestone or approves a push. Reply with a clear "I accept M1", because "ok" or "done" is not enough.
+- Looking up a milestone by name works once it has a tag. `git tag` lists them.
+- Everything pushed is public. Read the changes before you approve.
+- It cannot recover ignored files such as `planning/` or `.env`.
+
 ## Rules of thumb
 
 - One skill per step. Don't stack several on a small task.

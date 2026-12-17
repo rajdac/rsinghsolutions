@@ -117,7 +117,7 @@ All three options read the same `AGENTS.md` and docs, so any of them can pick up
 - One assistant at a time on a task: Claude builds, then Codex reviews.
 - One feature per session. End with "do the handoff" so the next session can carry on.
 
-[CONTRIBUTING.md](CONTRIBUTING.md) has the full workflow and [docs/SKILLS-GUIDE.md](docs/SKILLS-GUIDE.md) says which skill to use when.
+[CONTRIBUTING.md](CONTRIBUTING.md) has the full workflow and [docs/SKILLS-GUIDE.md](docs/SKILLS-GUIDE.md) says which skill to use when, with a first-time guide to `rs-milestone`.
 
 ## Checks before every commit
 
