@@ -45,7 +45,7 @@ Add a docs/decisions/ record only when the choice is hard to reverse, would surp
 
 ## Large projects
 
-Use the full method when the work is too big for one session or one page, such as scaling past the VPS, complex RAG or a move to AWS or Azure. Check the trigger in the S1 backlog (docs/ROADMAP.md) first, with measurements.
+Use the full method when the work is too big for one session or one page, such as scaling past the VPS, complex RAG, a move to AWS or Azure, Kubernetes, Kafka, a data warehouse, or many linked pipelines and background jobs. Check the trigger in the S1 backlog (docs/ROADMAP.md) first, with measurements.
 
 1. Write the destination and keep a decision map in the design document: decided, still open, not yet clear, out of scope. Settle one open decision per session.
 2. Research facts from current official sources and prototype the riskiest part first.

@@ -35,6 +35,11 @@ Ideas that don't suit the MVP but may later. Nothing here starts on its own: whe
 | Second VPS, larger host or managed PostgreSQL/Redis | VPS memory stays above ~80%, swap is used, or backups/restores get slow | After launch, by measurement |
 | Kubernetes or a cloud provider (AWS/GCP/Azure) | Several hosts or clients need orchestration Coolify can't handle | M17 or later |
 | Move the whole system to AWS or Azure | A larger VPS no longer meets measured load, uptime or client needs. Needs a full design first: cost compared with the VPS, data move, security, rehearsed cutover and rollback | M17 or later |
+| Terraform (servers and cloud resources defined as code) | More than one server or cloud account must be rebuilt the same way, or with any AWS/Azure move | M17 or later |
+| Advanced CI/CD (several environments, staged rollouts, automatic rollback) | Several services or people release often, and the M2 pipeline causes delays or failed releases | M13 or later |
+| Workflow engine for many linked background jobs | Jobs depend on each other, run for hours or need replay, and the worker with Redis/BullMQ and n8n can't track them reliably | After M13 |
+| Kafka or another event stream | Several services must read the same events, replay history or handle volume that Redis/BullMQ measurably can't | After M17 |
+| Snowflake or another data warehouse | Reports combine several large sources, or slow the app's PostgreSQL even with a read copy | After M17 |
 | Supabase or another hosted backend | Only if self-hosting cost or effort clearly exceeds it | Re-evaluate at M17 |
 | CDN or edge caching beyond Cloudflare defaults | Page load or traffic measurements show a need | After launch |
 | Monitoring stack (uptime, logs, alerts dashboard) | First paying customers in P1 | P1 / M6 follow-up |
@@ -48,7 +53,7 @@ Ideas that don't suit the MVP but may later. Nothing here starts on its own: whe
 | Paid AI APIs instead of local Ollama | Measured quality or speed of local models is not enough | M7+ |
 | pgvector retrieval | JSON knowledge base stops giving good answers | M15 |
 | Complex RAG and a larger knowledge system (many sources, access rules, separate search service) | pgvector fails a fixed set of test questions, or the content and users outgrow it | After M15 |
-| Full planning methods: Superpowers full design with builder check, Matt Pocock wayfinder-style decision map | A project is too large for one session or a one-page design, such as complex RAG or a cloud move. Used through "Large projects" in rs-brainstorm | With that project |
+| Full planning methods: Superpowers full design with builder check, Matt Pocock wayfinder-style decision map | A project is too large for one session or a one-page design, such as complex RAG, a cloud move or many linked pipelines. Used through "Large projects" in rs-brainstorm | With that project |
 
 ## After launch
 
