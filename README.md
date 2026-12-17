@@ -81,6 +81,29 @@ git config --global user.name "Your Name"
 git config --global user.email "ID+username@users.noreply.github.com"
 ```
 
+## Find or recover an older version
+
+Git keeps every committed version. When the owner accepts a milestone, we tag its commit (`m0-accepted`, `m1-accepted` and so on), so its files are easy to find later:
+
+```sh
+git tag -a m0-accepted -m "M0 accepted"
+git push origin m0-accepted
+```
+
+| Command | What it does |
+|---|---|
+| `git tag` | Lists the tags |
+| `git ls-tree -r --name-only m0-accepted` | Lists every file as it was at M0 |
+| `git show m0-accepted:docs/TECH-STACK.md` | Opens the M0 version of one file |
+| `git diff m0-accepted main --stat` | Shows what has changed since M0 |
+| `git log --oneline --grep="DEV-001"` | Lists the commits for one feature or bug ID |
+| `git log --oneline -- docs/TECH-STACK.md` | Lists the commits that changed one file, even if it was deleted |
+| `git restore --source=m0-accepted docs/TECH-STACK.md` | Puts the M0 version back in the folder |
+
+Only `git restore` changes your files. It replaces the current copy, so commit your edits first, then review with `git diff` and commit the result.
+
+Git cannot recover files it ignores: `planning/`, `products/private/`, `automations/private/`, `automations/personal/` and the `.env` files. Back those up separately, for example with Time Machine.
+
 ## Work with the assistants
 
 All three options read the same `AGENTS.md` and docs, so any of them can pick up the work. Start each session with: "Read Current in docs/MVP.md and tell me the next step."

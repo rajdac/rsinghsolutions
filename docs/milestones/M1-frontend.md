@@ -19,6 +19,7 @@ Use M0 preview and docs/DESIGN.md. No live transactions or outbound messages.
 
 ## Tasks
 
+- [ ] Carried over from M0: recheck ESLint 10 support in eslint-plugin-react, jsx-a11y and import (fallback: ESLint 9), and open the preview on a real phone.
 - [ ] Apply the RS monogram, Deep Ocean Teal tokens, navigation, hero and footer. Show all seven services and both calls to action.
 - [ ] Render B01, B02, T01 and T02 from fixtures. Add detail pages, cart totals, removal, empty state and clearly marked checkout preview.
 - [ ] Implement calculator, contact validation, WhatsApp link, booking, free checklist, FAQ, policy drafts and page metadata.
