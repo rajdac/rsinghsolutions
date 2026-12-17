@@ -29,7 +29,7 @@ Project skills (rs-feature, rs-product, rs-handoff, rs-architect, rs-milestone) 
 | Something is broken | Superpowers systematic-debugging | same | "Debug why the cart total is wrong. Find the cause first." |
 | Check it in a browser | playwright plugin | Playwright CLI skill | "Open localhost:3000 at 375 px and check the menu works." |
 | Before saying done | Superpowers verification-before-completion | same | "Verify W01 against its check in FEATURES.md." |
-| Review the other assistant's work | code-review | built-in `/review` | "Review this PR." |
+| Review the other assistant's work | code-review, or rs-feature in review mode | built-in `/review`, or rs-feature | "Review this PR." or "Use rs-feature to review W01, findings only." |
 | Prepare an ebook or template | rs-product | rs-product | "Use rs-product for B01." |
 | Save, publish or close a milestone, or recover older files | rs-milestone | rs-milestone | "Use rs-milestone to close M0." or "Show me the files from M0." |
 | End of a session | rs-handoff | rs-handoff | "Do the handoff." |

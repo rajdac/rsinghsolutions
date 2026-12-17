@@ -19,7 +19,7 @@ The owner is learning Git. If they want to run a step themselves, leave the chan
 ## Close a milestone
 
 1. Go through every task and acceptance test in the milestone file. Record the result of each one, including failures and checks not run.
-2. Ask the other assistant for an independent review, findings only. Fix or record each finding.
+2. Ask the other assistant for a requirements review and a code review, as described under "Reviews" in the rs-feature skill. Fix or record each finding.
 3. Add anything deferred to the task list of the milestone that will do it.
 4. Show the owner the requirements, results and known limits, then ask whether they accept. Only their own clear yes counts. "Done" or "ok" to another question is not acceptance.
 5. After they accept, record name and date in the milestone file. In docs/MVP.md update Current, the status table and the Checkpoint column (tag name). Update the status in PROJECT_CONTEXT.md and add a log line.
