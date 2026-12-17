@@ -57,8 +57,9 @@ Start in the beginer root. Inspect existing files and remotes before creating an
 | Playwright CLI 0.1.26 | Pass. Opened the local preview at 375 px and read the heading |
 | Fresh Claude Code session, Terminal | Pass on the Claude Pro plan (Sonnet). Named M0, DEV-001 and W01 correctly, and Superpowers skills loaded. An earlier run on a free non-Claude model got W01 wrong, so the Mac was switched back to the Claude plan |
 | Fresh Codex session | Pass, as reported by the owner. Named M0, DEV-001 and W01 correctly from MVP.md, the M0 file and FEATURES.md |
+| VPS capacity (run by the owner, read-only) | 1.9 of 7.8 GiB memory used, 5.9 GiB available, swap almost unused, 173 GB disk free. One idle snapshot; Ollama under load not measured |
 
-- Not run: VPS measurements, independent review.
+- Not run: independent review.
 - Open issues and retest date: local n8n crash (before M4); ESLint 10 plugin support (M1). Dates to be set by owner.
 - Approval and date: pending
 - Commit SHA: baseline `3eea8918b5e12dc467fb2d9c141afaeebb964241` (first push at `2b0b3a4`)

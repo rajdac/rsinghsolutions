@@ -48,7 +48,7 @@ One assistant builds, the other reviews. Tools, versions and reasons are in [doc
 
 ## Current status (17 December 2026)
 
-Planning is complete and M0 is in progress. The workspace, Next.js scaffold, ignore rules, starter docs and plugin settings exist. The site installs, previews, lints and builds, the public repo is connected, the M0 tools are installed, and both assistants pass the fresh-session check. Still to do in M0: VPS measurements, independent review and owner acceptance. Check [docs/MVP.md](docs/MVP.md) for the live status.
+Planning is complete and M0 is in progress. The workspace, Next.js scaffold, ignore rules, starter docs and plugin settings exist. The site installs, previews, lints and builds, the public repo is connected, the M0 tools are installed, and both assistants pass the fresh-session check. Still to do in M0: independent review and owner acceptance. Check [docs/MVP.md](docs/MVP.md) for the live status.
 
 ## How to resume with Claude Code or Codex
 
