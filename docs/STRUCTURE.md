@@ -92,13 +92,15 @@ beginer/
 │       ├── rs-feature/SKILL.md ... ✅ Build or review one feature by ID
 │       ├── rs-product/SKILL.md ... ✅ Prepare one product for a buyer test
 │       ├── rs-handoff/SKILL.md ... ✅ Update Current for the other assistant
-│       └── rs-architect/SKILL.md . ✅ Architecture decisions within our stack
+│       ├── rs-architect/SKILL.md . ✅ Architecture decisions within our stack
+│       └── rs-milestone/SKILL.md . ✅ Save, publish, close and recover milestones
 ├── .agents/
 │   └── skills/
 │       ├── rs-feature/SKILL.md ... ✅ Same skill for Codex
 │       ├── rs-product/SKILL.md ... ✅
 │       ├── rs-handoff/SKILL.md ... ✅
 │       ├── rs-architect/SKILL.md . ✅
+│       ├── rs-milestone/SKILL.md . ✅
 │       └── playwright-cli/ ....... ✅ (playwright-cli install --skills=agents)
 │   (Codex Superpowers is a Codex plugin, installed from its Plugins screen, outside the repo) ✅
 ├── .vscode/

@@ -40,7 +40,7 @@ The root holds only project files. All planning material lives in `planning/`, w
 |---|---|
 | Claude Code plugins (project scope, `.claude/settings.json`) | superpowers and playwright from `claude-plugins-official`, installed 17 Dec. feature-dev, frontend-design and code-review follow in M1. |
 | Codex | Superpowers (Codex plugin) and the Playwright CLI skill in `.agents/skills`; built-in `/review` |
-| Project skills | rs-feature, rs-product, rs-handoff, rs-architect in both `.claude/skills` and `.agents/skills` |
+| Project skills | rs-feature, rs-product, rs-handoff, rs-architect, rs-milestone in both `.claude/skills` and `.agents/skills` |
 | Usage and context | `npx ccusage@latest` and `npx @ccusage/codex@latest`; Headroom only after the basic setup works |
 | Not needed now | Hermes Agent (candidate for M16); "antai" skill awaiting owner clarification |
 

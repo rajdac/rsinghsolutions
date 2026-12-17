@@ -13,7 +13,7 @@ Install a plugin or skill only when the current milestone needs it, and ask the 
 | M3 | Anthropic document-skills |
 | Later | See the S1 backlog in ROADMAP.md |
 
-Project skills (rs-feature, rs-product, rs-handoff, rs-architect) are kept in both .agents/skills and .claude/skills.
+Project skills (rs-feature, rs-product, rs-handoff, rs-architect, rs-milestone) are kept in both .agents/skills and .claude/skills.
 
 ## Daily flow
 
@@ -31,6 +31,7 @@ Project skills (rs-feature, rs-product, rs-handoff, rs-architect) are kept in bo
 | Before saying done | Superpowers verification-before-completion | same | "Verify W01 against its check in FEATURES.md." |
 | Review the other assistant's work | code-review | built-in `/review` | "Review this PR." |
 | Prepare an ebook or template | rs-product | rs-product | "Use rs-product for B01." |
+| Save, publish or close a milestone, or recover older files | rs-milestone | rs-milestone | "Use rs-milestone to close M0." or "Show me the files from M0." |
 | End of a session | rs-handoff | rs-handoff | "Do the handoff." |
 | Check plan usage | `npx ccusage@latest` (terminal) | `npx @ccusage/codex@latest` | — |
 
