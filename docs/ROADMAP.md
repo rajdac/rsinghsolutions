@@ -37,8 +37,8 @@ Ideas that don't suit the MVP but may later. Nothing here starts on its own: whe
 | Move the whole system to AWS or Azure | A larger VPS no longer meets measured load, uptime or client needs. Needs a full design first: cost compared with the VPS, data move, security, rehearsed cutover and rollback | M17 or later |
 | Terraform (servers and cloud resources defined as code) | More than one server or cloud account must be rebuilt the same way, or with any AWS/Azure move | M17 or later |
 | Advanced CI/CD (several environments, staged rollouts, automatic rollback) | Several services or people release often, and the M2 pipeline causes delays or failed releases | M13 or later |
-| Workflow engine for many linked background jobs | Jobs depend on each other, run for hours or need replay, and the worker with Redis/BullMQ and n8n can't track them reliably | After M13 |
-| Kafka or another event stream | Several services must read the same events, replay history or handle volume that Redis/BullMQ measurably can't | After M17 |
+| Workflow engine for many linked background jobs | Jobs depend on each other, run for hours or need replay, and pg-boss with apps/worker and n8n can't track them reliably | After M13 |
+| Kafka or another event stream | Several services must read the same events, replay history or handle volume that pg-boss measurably can't | After M17 |
 | Snowflake or another data warehouse | Reports combine several large sources, or slow the app's PostgreSQL even with a read copy | After M17 |
 | Supabase or another hosted backend | Only if self-hosting cost or effort clearly exceeds it | Re-evaluate at M17 |
 | CDN or edge caching beyond Cloudflare defaults | Page load or traffic measurements show a need | After launch |
