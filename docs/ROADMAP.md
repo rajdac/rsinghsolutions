@@ -1,6 +1,6 @@
 # RSingh Solutions roadmap
 
-One development MVP, seven acceptance decisions and one services-only production release. Razorpay payments follow in P1. Days are working days. Estimates assume five focused hours per day and include setup. No start date is set yet.
+One development MVP, seven acceptance decisions and one services-only production release. Razorpay payments follow in P1. Days are working days. Estimates assume five focused hours per day and include setup. The start date is 17 Dec 2026.
 
 ## Release 1
 
