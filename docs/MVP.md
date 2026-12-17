@@ -41,6 +41,6 @@ Settled on 17 Dec 2026: keep the `beginer` folder; use Claude Code and Codex in 
 
 ## Handoff rule
 
-Update Current in place and change the matching row after verification. Record owner, test evidence, Git SHA, any blocker and one next action. Detailed checklists live in the linked files. Browser checks do not sync to this file. Do not advance on a failed required check. The MVP release is services-only; product sales open only after P1.
+Update Current in place and change the matching row after verification. Record owner, test evidence, Git SHA, any blocker and one next action. Detailed checklists live in the linked files. Browser checks do not sync to this file. Do not advance on a failed required check. Each accepted milestone gets a Git tag, such as `m0-accepted`, recorded in the Checkpoint column; [README](../README.md#find-or-recover-an-older-version) shows how to open or restore files from it. The MVP release is services-only; product sales open only after P1.
 
 [Full M0–M17 roadmap](ROADMAP.md)

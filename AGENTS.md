@@ -62,4 +62,4 @@ Update these only when the change affects them:
 - docs/decisions/: a lasting owner decision. docs/bugs/BUG-NNNN-*.md: every bug, with version, cause commit, fix commit and the test that guards it.
 - planning/full_details.html: only when the owner changes the plan.
 
-Record test evidence, owner acceptance and the Git checkpoint before moving to the next milestone.
+Record test evidence, owner acceptance and the Git checkpoint before moving to the next milestone. After the owner accepts, tag that commit `m0-accepted`, `m1-accepted` and so on. README.md ("Find or recover an older version") shows how to tag and recover.
