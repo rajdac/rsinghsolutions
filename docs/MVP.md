@@ -4,10 +4,10 @@
 
 - Active: [M0 · Development environment](milestones/M0-environment.md) · DEV-001 · In progress
 - Start date: not set. Owner: Rajeev. No milestones accepted.
-- Verified 17 Dec: dependency install, preview at 375 and 1440 px, hot reload, lint, type check and build. Local Git repository on `main`. Evidence is in the M0 file.
-- Not done: M0 plugins and skills, push to GitHub, VPS measurements, fresh-session check in both assistants, independent review, owner acceptance.
+- Verified 17 Dec: dependency install, preview at 375 and 1440 px, hot reload, lint, type check and build. `main` pushed to the public GitHub repo. Evidence is in the M0 file.
+- Not done: M0 plugins and skills, VPS measurements, fresh-session check in both assistants, independent review, owner acceptance.
 - Blockers: the local n8n 2.40.6 crashes at start because a compiled module needs a rebuild; needed by M4.
-- Next: owner approves the first push (the public repo exists and is connected as origin), then the M0 tool installs.
+- Next: owner approves the M0 tool installs.
 
 ## Decisions needed
 
