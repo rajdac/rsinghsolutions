@@ -1,7 +1,7 @@
 # RSingh Solutions · full folder structure (updated 17 Dec 2026)
 
 Key: ✅ exists now · 🆕 create in M0, before coding · ⏳ later milestone (shown in brackets) · 🔒 ignored by Git (never public)
-✅ items exist. Remaining 🆕: Superpowers for Codex and LICENSE (owner to choose).
+✅ items exist. Remaining 🆕: LICENSE (owner to choose).
 
 ```
 beginer/
@@ -100,7 +100,7 @@ beginer/
 │       ├── rs-handoff/SKILL.md ... ✅
 │       ├── rs-architect/SKILL.md . ✅
 │       └── playwright-cli/ ....... ✅ (playwright-cli install --skills=agents)
-│   (Codex Superpowers is a Codex plugin, installed from its Plugins screen, outside the repo) 🆕
+│   (Codex Superpowers is a Codex plugin, installed from its Plugins screen, outside the repo) ✅
 ├── .vscode/
 │   ├── extensions.json ........... ✅ Recommended extensions
 │   └── settings.json ............. ✅ Format on save, ESLint

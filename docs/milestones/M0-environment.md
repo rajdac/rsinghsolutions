@@ -53,11 +53,12 @@ Start in the beginer root. Inspect existing files and remotes before creating an
 | Local n8n 2.40.6 | Fail. Tested with an empty temporary data folder, so existing workflows were not opened. It stops with "Could not initialize the vm expression engine" (isolated-vm). Its compiled part looks for libllhttp.9.4, which is no longer on this Mac; rebuilding that module is the likely fix |
 | Secret and private-file scan | Pass. No secrets or private files in the commit; planning/, .env files and private folders are ignored. The VPS n8n address was removed from two docs |
 | GitHub remote match | Pass. `main` at `2b0b3a4` on the Mac and on the public repo. History scanned for secrets before the push |
-| Claude plugins | superpowers 7.0.2 and playwright installed at project scope; Playwright server connects |
+| Claude plugins | superpowers 7.0.2 and playwright installed at project scope; Playwright server connects. Codex has superpowers 7.1.0 |
 | Playwright CLI 0.1.26 | Pass. Opened the local preview at 375 px and read the heading |
 | Fresh Claude Code session, Terminal | Pass on the Claude Pro plan (Sonnet). Named M0, DEV-001 and W01 correctly, and Superpowers skills loaded. An earlier run on a free non-Claude model got W01 wrong, so the Mac was switched back to the Claude plan |
+| Fresh Codex session | Pass, as reported by the owner. Named M0, DEV-001 and W01 correctly from MVP.md, the M0 file and FEATURES.md |
 
-- Not run: VPS measurements, fresh session in Codex, independent review.
+- Not run: VPS measurements, independent review.
 - Open issues and retest date: local n8n crash (before M4); ESLint 10 plugin support (M1). Dates to be set by owner.
 - Approval and date: pending
 - Commit SHA: baseline `3eea8918b5e12dc467fb2d9c141afaeebb964241` (first push at `2b0b3a4`)
