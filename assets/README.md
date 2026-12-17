@@ -22,6 +22,6 @@ Rules
 - No video in Git. GitHub blocks files over 100 MB, and large files stay in the history after they are deleted.
 - Use lowercase names with dashes, such as homepage-hero.webp. For versions use -v1, -v2, not "final".
 - Use only media we own or have a licence for, and no customer faces or details without consent.
-- The private folders exist only on this Mac. Keep a second copy on an external drive or private cloud folder.
+- The private folders exist only on this Mac, which had 33 GB free on 17 Dec 2026. Keep original videos and photos on an external drive and only current work here. Keep a second copy of the originals and of products/private/ somewhere else, such as a private cloud folder.
 
 When the site is live, paid files go to private object storage (M5). Site images travel inside the web image. Videos and other large media go to object storage or a video host, not the web image or Git. Choose which when the first video is needed.
