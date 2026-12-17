@@ -1,0 +1,25 @@
+# Keep secrets, private material and local tooling out of every image build.
+.git
+.DS_Store
+**/.env*
+!.env.example
+**/node_modules
+**/.next
+dist/
+coverage/
+playwright-report/
+test-results/
+.venv/
+__pycache__/
+*.log
+**/*.pem
+**/*.key
+*.dump
+*.zip
+*.docx
+planning/
+products/
+automations/
+.claude/
+.agents/
+docs/

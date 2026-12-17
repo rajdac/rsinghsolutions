@@ -1,0 +1,51 @@
+# Inactive template. Copy to .github/workflows/web.yml after owner review.
+# The repository is PUBLIC: Actions logs are public, so never echo secrets.
+# Pull requests from forks get no secrets. After the first push, set the
+# ghcr.io/rajdac/rsingh-web package to private and give Coolify a read-only token.
+name: Web preview
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+      - run: npm install -g "$(node -p 'require("./package.json").packageManager')"
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm -C apps/web exec eslint .
+      - run: pnpm -C apps/web exec tsc --noEmit
+      - run: pnpm -C apps/web build
+  publish:
+    needs: verify
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      packages: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Build, smoke-test and publish the tested web image
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          image="ghcr.io/${GITHUB_REPOSITORY_OWNER,,}/rsingh-web:${GITHUB_SHA}"
+          docker build -f apps/web/Dockerfile -t "$image" .
+          docker run -d --name preview -p 127.0.0.1:3000:3000 "$image"
+          trap 'docker stop preview' EXIT
+          curl --retry 12 --retry-connrefused --retry-delay 2 -fsS http://127.0.0.1:3000/ -o /dev/null
+          echo "$GH_TOKEN" | docker login ghcr.io -u "$GITHUB_ACTOR" --password-stdin
+          docker push "$image"
+          docker inspect --format='{{index .RepoDigests 0}}' "$image" >> "$GITHUB_STEP_SUMMARY"

@@ -1,0 +1,61 @@
+# M0 · Development environment
+
+**Working days** 1–2 · **Budget** 10 hours · **Scope** DEV-001 · shared setup, tooling and Git
+
+## Deliverable
+
+A local Next.js preview and a verified handoff between Codex and Claude Code.
+
+Start in the beginer root. Inspect existing files and remotes before creating anything. A partial scaffold already exists (see Current in MVP.md); verify it instead of recreating it. The GitHub repo is public, so check every staged file.
+
+## Daily work
+
+| Day | Action | Evidence |
+|---|---|---|
+| 1 | Verify shared instructions, Node, pnpm, Docker, local n8n and Git. Measure VPS resources. Choose the email provider. | Clean local run, decisions list updated and baseline measurements. |
+| 2 | Scaffold apps/web, confirm product formats and verify the local preview and shared handoff. | Preview on phone and desktop. |
+
+## Tasks
+
+- [ ] Check Node 26, npm, pnpm, Git identity, Docker Desktop and Compose in a normal shell. Record actual versions and free space. Diagnostic commands: `pwd`, `git --version`, `git status --short --branch`, `node --version`, `pnpm --version`, `python3 --version`, `docker version`, `docker compose version`, `docker context show`, `df -h .`
+- [ ] Verify VS Code extensions, selected skills and the same project path in both assistants. Keep secrets and paid files out of Git. Owner-requested tools (see the skills section of planning/full_details.html): team plugins Superpowers and Playwright at project scope (others in M1, as required, owner approves each install); Playwright CLI skill and Superpowers for Codex; ccusage; Headroom last, after the basic setup works.
+- [ ] Verify the existing pnpm workspace and apps/web. Review ignore rules, local variables and the initial commit. Create or confirm the public GitHub repo rajdac/rsinghsolutions, then connect it as origin.
+- [ ] Check VPS free memory, swap and disk without changing existing services. Confirm the local n8n opens at localhost:5678. Confirm draft product formats. Payment onboarding is deferred to P1.
+
+## Acceptance tests
+
+- [ ] Open a fresh session in each tool. Both identify M0, DEV-001, and W01 from the same files.
+- [ ] Run the preview, change a heading and observe hot reload. Run lint, type checks and a build. Record commands and results.
+- [ ] Verify the public remote and baseline commit match, or record the remote as a blocker. Verify Docker server connectivity. Check the staged diff for secrets, paid files and private notes, and confirm planning/ is ignored.
+
+## Review and Git checkpoint
+
+- [ ] Review the diff and test evidence independently. Record failures and skipped checks.
+- [ ] Record owner acceptance with name and date. Keep the milestone open if required checks fail.
+- [ ] Stage reviewed paths only. Suggested checkpoint message: `chore: establish shared workspace and local preview`. Record the actual commit SHA from `git rev-parse HEAD`.
+- [ ] Update [MVP progress](../MVP.md) with status, evidence, blockers and next action.
+
+**Evidence record**
+
+- Owner and reviewer: pending
+- Test results, 17 Dec 2026 (Claude Code, owner's Mac):
+
+| Check | Result |
+|---|---|
+| Versions | Node 26.15.0, npm 11.21.3, pnpm 12.29.0, Git 2.56.1, Python 3.10.18, Docker client 29.10.2 and engine 29.7.2, Compose 5.5.0, context desktop-linux |
+| Capacity | 43 GB disk free (91% used). Docker may use about 8 GB memory; the plan suggests 4 GB |
+| `pnpm install` | Pass, 344 packages. The lockfile had no app dependencies before; it now does. Warning: three ESLint plugins do not list ESLint 10 as supported |
+| `pnpm lint` | Pass. A deliberately broken sample was rejected, so the rules do run |
+| `pnpm typecheck`, `pnpm build` | Pass |
+| Preview at localhost:3000 | Pass at 375 and 1440 px, no sideways scroll, no console errors. Emulated phone width, not a real phone |
+| Hot reload | Pass. Heading changed without a page reload, then restored |
+| Compose file | Valid with the local `.env`. Containers not started |
+| Local n8n 2.40.6 | Fail. Tested with an empty temporary data folder, so existing workflows were not opened. It stops with "Could not initialize the vm expression engine" (isolated-vm). Its compiled part looks for libllhttp.9.4, which is no longer on this Mac; rebuilding that module is the likely fix |
+| Secret and private-file scan | Pass. No secrets or private files in the commit; planning/, .env files and private folders are ignored. The VPS n8n address was removed from two docs |
+
+- Not run: VPS measurements, GitHub remote match, fresh session in each assistant, independent review.
+- Open issues and retest date: GitHub repo not publicly visible; local n8n crash (before M4); ESLint 10 plugin support (M1). Dates to be set by owner.
+- Approval and date: pending
+- Commit SHA and release digest if applicable: pending
+
+[Next milestone](M1-frontend.md)

@@ -1,0 +1,44 @@
+# MVP progress
+
+## Current
+
+- Active: [M0 · Development environment](milestones/M0-environment.md) · DEV-001 · In progress
+- Start date: not set. Owner: Rajeev. No milestones accepted.
+- Verified 17 Dec: dependency install, preview at 375 and 1440 px, hot reload, lint, type check and build. Local Git repository on `main`. Evidence is in the M0 file.
+- Not done: M0 plugins and skills, push to GitHub, VPS measurements, fresh-session check in both assistants, independent review, owner acceptance.
+- Blockers: (1) GitHub answers "not found" for rajdac/rsinghsolutions, so it does not exist yet or is private. (2) The local n8n 2.40.6 crashes at start because a compiled module needs a rebuild; needed by M4.
+- Next: owner approves the M0 tool installs.
+
+## Decisions needed
+
+| Decision | Needed by | Status |
+|---|---|---|
+| Start date and focused hours per day | M0 | Open |
+| Transactional email provider | M4 | Open |
+| Private object storage and off-site backup target | M5 | Open |
+| Booking tool and WhatsApp business number | M1 (links), M6 (live) | Open |
+| Analytics tool (no customer details) | M6 | Open |
+| Final titles and prices for B01, B02, T01, T02 | M3 | Open (working: ₹299, ₹399, ₹999, ₹1,499) |
+| Razorpay onboarding | P1 | Deferred by owner |
+
+Settled on 17 Dec 2026: keep the `beginer` folder; use Claude Code and Codex in this folder; public GitHub repo rajdac/rsinghsolutions; local n8n for development and VPS n8n for staging and live; Razorpay after the MVP.
+
+## Shared status
+
+| Milestone | State | Checkpoint |
+|---|---|---|
+| [M0 · Development environment](milestones/M0-environment.md) | Current · in progress | — |
+| [M1 · Website frontend](milestones/M1-frontend.md) | Pending | — |
+| [M2 · Private staging](milestones/M2-staging.md) | Pending | — |
+| [M3 · Digital books and free resource](milestones/M3-products.md) | Pending | — |
+| [M4 · Core n8n automation](milestones/M4-automation.md) | Pending | — |
+| [M5 · Backend and protected delivery](milestones/M5-commerce.md) | Pending | — |
+| [M6 · Testing and release decision](milestones/M6-launch.md) | Pending | — |
+| [P1 · Razorpay payments](milestones/P1-payments.md) | Deferred until after M6 | — |
+| [S1 · Scalability and improvements](ROADMAP.md#scalability-and-improvements-backlog-s1) | Backlog, activated by triggers | — |
+
+## Handoff rule
+
+Update Current in place and change the matching row after verification. Record owner, test evidence, Git SHA, any blocker and one next action. Detailed checklists live in the linked files. Browser checks do not sync to this file. Do not advance on a failed required check. The MVP release is services-only; product sales open only after P1.
+
+[Full M0–M17 roadmap](ROADMAP.md)

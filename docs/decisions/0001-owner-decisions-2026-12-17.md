@@ -1,0 +1,14 @@
+# 0001 · Owner decisions, 17 December 2026
+
+Decided by Rajeev.
+
+| Decision | Consequence |
+|---|---|
+| GitHub repo rajdac/rsinghsolutions is public (free plan) | Strict rules on secrets and paid files; GHCR images stay private |
+| Razorpay after the development MVP (stage P1) | M5 uses a test payment step; M6 is a services-only release |
+| Local n8n for development, VPS n8n for staging and live | Workflows are built locally first; VPS testing uses a separate project |
+| Keep the `beginer` folder | Same path in both assistants |
+| Use Claude Code and Codex in one folder | One writer per file; one builds, the other reviews |
+| planning/full_details.html is the master plan | Plan changes go there; it stays local, out of Git |
+| No Supabase, Vercel or n8n Cloud | Everything self-hosted on the existing VPS |
+| Hermes Agent is a candidate for M16, not the MVP | Evaluate after launch |

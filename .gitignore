@@ -1,0 +1,40 @@
+# This repository is PUBLIC. Anything not ignored here can be read by anyone.
+
+# Dependencies and build output
+node_modules/
+.next/
+out/
+dist/
+coverage/
+playwright-report/
+test-results/
+*.tsbuildinfo
+next-env.d.ts
+*.log
+.venv/
+__pycache__/
+
+# Secrets and local settings (only the example file is shared)
+.env*
+!.env.example
+*.pem
+*.key
+.claude/settings.local.json
+
+# Private business material: paid files, customer data, workflow exports, backups
+products/private/
+automations/private/
+automations/personal/
+/private/
+/paid-assets/
+/n8n-exports/
+*.dump
+*.sql.gz
+*.csv
+
+# Planning documents, handbooks, ZIP kit and archive, kept on this Mac only
+/planning/
+*.docx
+~$*
+
+.DS_Store
