@@ -53,6 +53,9 @@ Start in the beginer root. Inspect existing files and remotes before creating an
 | Local n8n 2.40.6 | Fail. Tested with an empty temporary data folder, so existing workflows were not opened. It stops with "Could not initialize the vm expression engine" (isolated-vm). Its compiled part looks for libllhttp.9.4, which is no longer on this Mac; rebuilding that module is the likely fix |
 | Secret and private-file scan | Pass. No secrets or private files in the commit; planning/, .env files and private folders are ignored. The VPS n8n address was removed from two docs |
 | GitHub remote match | Pass. `main` at `2b0b3a4` on the Mac and on the public repo. History scanned for secrets before the push |
+| Claude plugins | superpowers 7.0.2 and playwright installed at project scope; Playwright server connects |
+| Playwright CLI 0.1.26 | Pass. Opened the local preview at 375 px and read the heading |
+| Fresh Claude Code session | Failed to start from the terminal: sign-in error (401) with the custom model settings on this Mac. Retest in a new app session |
 
 - Not run: VPS measurements, fresh session in each assistant, independent review.
 - Open issues and retest date: local n8n crash (before M4); ESLint 10 plugin support (M1). Dates to be set by owner.

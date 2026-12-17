@@ -38,7 +38,7 @@ The root holds only project files. All planning material lives in `planning/`, w
 
 | Tool | Use |
 |---|---|
-| Claude Code plugins (project scope, `.claude/settings.json`) | superpowers and playwright from `claude-plugins-official`, enabled but not yet installed. feature-dev, frontend-design and code-review follow in M1. |
+| Claude Code plugins (project scope, `.claude/settings.json`) | superpowers and playwright from `claude-plugins-official`, installed 17 Dec. feature-dev, frontend-design and code-review follow in M1. |
 | Codex | Superpowers skills and the Playwright CLI skill in `.agents/skills`; built-in `/review` |
 | Project skills | rs-feature, rs-product, rs-handoff, rs-architect in both `.claude/skills` and `.agents/skills` |
 | Usage and context | `npx ccusage@latest` and `npx @ccusage/codex@latest`; Headroom only after the basic setup works |
