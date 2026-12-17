@@ -2,6 +2,26 @@
 
 Each choice, what it does and why it was picked. Versions are the pinned ones in package.json or the latest checked. "When" is the milestone it arrives in. Change a row only with owner approval, and note the reason.
 
+## Versions in use (checked on the Mac, 17 Dec 2026)
+
+| Tool | Version | Set in |
+|---|---|---|
+| Node.js | 26.15.0 | .nvmrc (26) and package.json (>=26 <27) |
+| npm | 11.21.3 | Comes with Node |
+| pnpm | 12.29.0 | package.json, exact |
+| Next.js | 16.5.3 | apps/web/package.json, exact |
+| React | 19.3.1 | apps/web/package.json, exact |
+| TypeScript | 5.9.3 | pnpm-lock.yaml |
+| Tailwind CSS | 4.3.3 | apps/web/package.json, exact |
+| ESLint | 10.17.0 | pnpm-lock.yaml |
+| Python | 3.10.18 | Not pinned; no project code uses it yet. Choose a supported version before it does |
+| Git | 2.56.1 | Mac |
+| GitHub CLI | 2.108.0 | Mac, Homebrew |
+| Docker | Client 29.10.2, engine 29.7.2, Compose 5.5.0 | Mac |
+| n8n (local) | 2.40.6 | Mac, global npm |
+
+Planned services: PostgreSQL 17 and Redis 7, set in compose.local.yaml. Update this table when a version changes.
+
 ## Website and application
 
 | Layer | Choice | Purpose | Why this choice | When |
