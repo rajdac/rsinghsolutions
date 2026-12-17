@@ -69,3 +69,5 @@ Install example: `npx skills add coreyhaines31/marketingskills --skill copywriti
 Reviewed, not installed: mattpocock/skills. Its useful ideas are folded in instead of installing a second method next to Superpowers: "grill me" questioning (brainstorming row), testing at agreed seams (TDD row and rs-feature), and a shared glossary (docs/GLOSSARY.md). The full pack is in the S1 backlog.
 
 Reviewed, not installed: the third-party senior-architect skill (alirezarezvani/claude-skills, MIT). It is generic and recommends tools we ruled out, so rs-architect replaces it.
+
+Reviewed, not installed yet: Graphify (graphifyy on PyPI). It turns the code into a knowledge graph so assistants search with fewer tokens. The codebase is too small for it to help yet, so it waits in the S1 backlog, likely after M3. It needs Python and an owner-approved install.

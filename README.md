@@ -40,6 +40,21 @@ gh auth status                     # shows the signed-in account
 
 Only enter a code shown in your own Terminal, from a command you just ran. Never use a code someone sends you, and never share yours. If the code expires, press Control+C and run the command again.
 
+## Work with the assistants
+
+All three options read the same `AGENTS.md` and docs, so any of them can pick up the work. Start each session with: "Read Current in docs/MVP.md and tell me the next step."
+
+| Option | Open it | Useful commands |
+|---|---|---|
+| Claude Code in VS Code | File → Open Folder → `beginer`, then click the Claude icon. Accept or reject each edit it shows as a diff | `/usage`, `/clear` |
+| Codex in VS Code | Install the ChatGPT extension (`openai.chatgpt`), click the Codex icon and sign in with ChatGPT | `/review` to check Claude's changes, `/status` for limits |
+| Claude in the terminal | `cd` to the `beginer` folder, then run `claude` | `/usage` for limits, `/clear` between tasks, `/compact` during long ones, `/plugin` to see plugins |
+
+- One assistant at a time on a task: Claude builds, then Codex reviews.
+- One feature per session. End with "do the handoff" so the next session can carry on.
+
+[CONTRIBUTING.md](CONTRIBUTING.md) has the full workflow and [docs/SKILLS-GUIDE.md](docs/SKILLS-GUIDE.md) says which skill to use when.
+
 ## Checks before every commit
 
 ```sh

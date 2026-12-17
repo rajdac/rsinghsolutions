@@ -42,6 +42,7 @@ Ideas that don't suit the MVP but may later. Nothing here starts on its own: whe
 | Matt Pocock skills pack (`claude plugin install mattpocock-skills@claude-plugins-official`; Codex: `codex plugin marketplace add mattpocock/skills`) | Superpowers feels too heavy or lacking; replace it rather than run both | Any |
 | Marketing skills: coreyhaines31/marketingskills, picked per milestone, not all at once (`npx skills add coreyhaines31/marketingskills --skill <names>`) | copywriting, cro, free-tools, lead-magnets (M1 copy and F01); pricing, offers (M3); emails (M4); seo-audit, schema, ai-seo, launch (M6); content-strategy (M11 blog) | M1 onward |
 | Headroom context compression | Assistant plans run out regularly (check with ccusage) | Any |
+| Graphify (code knowledge graph for cheaper search) | Codebase is large enough that assistants spend many tokens searching, likely after M3 | Any |
 | Hermes Agent | M16 AI employees pilot | M16 |
 | Paid AI APIs instead of local Ollama | Measured quality or speed of local models is not enough | M7+ |
 | pgvector retrieval | JSON knowledge base stops giving good answers | M15 |
