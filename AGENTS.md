@@ -27,6 +27,14 @@ Karpathy-inspired guidelines, github.com/forrestchang/andrej-karpathy-skills:
 3. Surgical changes. Touch only what the task needs. Match existing style. Mention unrelated dead code instead of deleting it. Remove only what your own change made unused.
 4. Goal-driven. Turn each task into a check (a test or a visible result), state a short plan with a check per step, and loop until it passes.
 
+## Keep improving
+
+The owner wants the code, architecture and process to get better with each milestone.
+
+- When something goes wrong or a review finds a problem, fix it, then add the lesson to the skill, test or doc that would have caught it.
+- Improve code in the area you are working on when it helps the task. Propose larger changes separately, with the reason and cost, and put them in the S1 backlog in docs/ROADMAP.md if they can wait.
+- Explain what was learned to the owner in plain words.
+
 ## Checks
 
 Run the smallest useful check while working. Before every commit that changes code, run `pnpm lint`, `pnpm typecheck` and `pnpm build`. Report evidence, failures and checks not run.

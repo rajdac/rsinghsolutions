@@ -20,12 +20,13 @@ The owner is learning Git. If they want to run a step themselves, leave the chan
 
 1. Go through every task and acceptance test in the milestone file. Record the result of each one, including failures and checks not run.
 2. Ask the other assistant for a requirements review and a code review, as described under "Reviews" in the rs-feature skill. Fix or record each finding.
-3. Add anything deferred to the task list of the milestone that will do it.
-4. Show the owner the requirements, results and known limits, then ask whether they accept. Only their own clear yes counts. "Done" or "ok" to another question is not acceptance.
-5. After they accept, record name and date in the milestone file. In docs/MVP.md update Current, the status table and the Checkpoint column (tag name). Update the status in PROJECT_CONTEXT.md and add a log line.
-6. Commit, then tag that commit: `git tag -a m0-accepted -m "M0 accepted"`, using the milestone's number.
-7. With the owner's approval, push the branch and then the tag: `git push origin m0-accepted`. Check both on GitHub.
-8. Start the next milestone in a new session.
+3. Look back before closing. Run the structure health check in rs-architect. Ask what failed, what was slow and what the code or architecture now needs. Put each lesson in the skill, test or doc that would have caught it, propose at most three improvements to the owner, and record the lessons under "Lessons" in the milestone file.
+4. Add anything deferred to the task list of the milestone that will do it.
+5. Show the owner the requirements, results and known limits, then ask whether they accept. Only their own clear yes counts. "Done" or "ok" to another question is not acceptance.
+6. After they accept, record name and date in the milestone file. In docs/MVP.md update Current, the status table and the Checkpoint column (tag name). Update the status in PROJECT_CONTEXT.md and add a log line.
+7. Commit, then tag that commit: `git tag -a m0-accepted -m "M0 accepted"`, using the milestone's number.
+8. With the owner's approval, push the branch and then the tag: `git push origin m0-accepted`. Check both on GitHub.
+9. Start the next milestone in a new session.
 
 Never move or delete an accepted tag. If something was missed, fix it in a new commit.
 

@@ -71,4 +71,12 @@ Start in the beginer root. Inspect existing files and remotes before creating an
 - Approval and date: pending
 - Commit SHA: baseline `3eea8918b5e12dc467fb2d9c141afaeebb964241` (first push at `2b0b3a4`)
 
+## Lessons
+
+- Files already on the Mac hid a type-check failure. Reviews now test a fresh clone (rs-feature).
+- Start commands and ignore rules in inactive templates can be wrong too. Code reviews now include them (rs-feature).
+- Ignored files have no copy on GitHub, and planning/archive went missing for a while. Bulk cleanup is banned (AGENTS.md), and a separate backup is needed.
+- A model other than Claude misread W01. Project sessions use the Claude plan or Codex.
+- Global tools can break when a system library is updated, as local n8n did (BUG-0001). Check that it starts before M4.
+
 [Next milestone](M1-frontend.md)
