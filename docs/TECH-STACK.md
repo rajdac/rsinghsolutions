@@ -47,6 +47,7 @@ Each choice, what it does and why it was picked. Versions are the pinned ones in
 | Layer | Choice | Purpose | Why | When |
 |---|---|---|---|---|
 | Source control | Git + GitHub (public rajdac/rsinghsolutions) | History, pull requests, reviews | Free plan includes Actions; public means strict secret rules | M0 |
+| GitHub access | GitHub CLI (gh) 2.108.0, via Homebrew | Sign in, push, pull requests from the terminal | Official tool; keeps the sign-in in the Mac keychain | M0 |
 | CI | GitHub Actions | Lint, test, build, publish image | Free for public repos; builds off the 8 GB VPS | M2 |
 | Images | Docker + GHCR (private package) | Package the site for deployment | Same tested image goes to staging and live | M2 |
 | Deploy | Coolify on the Bluehost VPS | Run staging and live containers | Already installed; manual digest promotion and easy rollback | M2 |
