@@ -8,6 +8,7 @@
 - Installed: Superpowers and Playwright (Claude Code), Superpowers, Playwright CLI and its skill (Codex).
 - Reviewed by Codex on 17 Dec. Its fixable findings are closed; details are in the M0 file.
 - Not done: owner acceptance and the start date. ESLint 10 plugin support is rechecked in M1.
+- Codex code review: no blocking defects; its three template findings are fixed (BUG-0002).
 - Local n8n startup verified with empty data after BUG-0001 repair. Python runner unavailable.
 - Next: owner accepts M0.
 

@@ -23,7 +23,7 @@ jobs:
       - run: npm install -g "$(node -p 'require("./package.json").packageManager')"
       - run: pnpm install --frozen-lockfile
       - run: pnpm -C apps/web exec eslint .
-      - run: pnpm -C apps/web exec tsc --noEmit
+      - run: pnpm -C apps/web typecheck
       - run: pnpm -C apps/web build
   publish:
     needs: verify

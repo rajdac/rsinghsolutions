@@ -60,6 +60,8 @@ Start in the beginer root. Inspect existing files and remotes before creating an
 | Fresh Codex session | Pass, as reported by the owner. Named M0, DEV-001 and W01 correctly from MVP.md, the M0 file and FEATURES.md |
 | VPS capacity (run by the owner, read-only) | 1.9 of 7.8 GiB memory used, 5.9 GiB available, swap almost unused, 173 GB disk free. One idle snapshot; Ollama under load not measured |
 | Independent review (Codex) | Six findings, none high. Fixed: saved sign-in files now ignored, email provider set to M4, handoff updated. The remaining owner items were closed the same day. Build, lint, preview, Docker and VPS results were reviewed from this record, not rerun |
+| Code review (Codex) | No blocking defects. Three template findings fixed as BUG-0002. Codex recommends owner acceptance |
+| Fresh clone | Pass. Install, type check, build and start work from a clean copy |
 | VS Code extensions | Claude Code, Python, Pylance, ESLint, Prettier and Tailwind CSS installed. Codex, Playwright, YAML and GitHub Actions extensions wait until needed |
 | ccusage 20.1.3 | Pass. Reports usage for both Claude Code and Codex |
 | Draft product formats | Confirmed by owner, see products/README.md |
