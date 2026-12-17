@@ -42,16 +42,37 @@ Only enter a code shown in your own Terminal, from a command you just ran. Never
 
 ## Everyday Git
 
-Sign in first (above). VS Code uses the same Git and the same sign-in as the terminal, so set it up once.
+Sign in first (above). VS Code uses the same Git and the same sign-in as the terminal, so set it up once. The usual order is pull, status, add, diff, commit, push.
 
 | Step | Terminal | VS Code (Source Control, Ctrl+Shift+G) |
 |---|---|---|
+| Get the latest before you start | `git pull` | ... menu → Pull |
 | See what changed | `git status`, then `git diff` | Click a file under Changes |
 | Choose files to save | `git add README.md` | Click + next to the file |
 | Check what will be saved | `git diff --staged` | Click a file under Staged Changes |
 | Save a commit on this Mac | `git commit -m "docs: DEV-001 short summary"` | Type the message, click Commit |
-| Get changes from GitHub | `git pull` | ... menu → Pull |
 | Publish to GitHub (public) | `git push` | Sync Changes (pulls, then pushes) |
+
+Copy commands without any `#` comment, because the Mac Terminal can treat it as part of the command. Press `q` to leave a long view. [CONTRIBUTING.md](CONTRIBUTING.md) shows how to write commit messages.
+
+For a feature or fix, use a branch:
+
+| Command | What it does |
+|---|---|
+| `git switch -c feat/W01-homepage` | Creates a branch and moves to it |
+| `git push -u origin feat/W01-homepage` | Publishes the branch the first time |
+| `gh pr create` | Opens a pull request for review |
+| `git switch main` | Goes back to the main version |
+
+To look back or undo safely:
+
+| Command | What it does |
+|---|---|
+| `git log --oneline -5` | Shows the last five commits |
+| `git log --oneline origin/main..HEAD` | Shows commits on main that are not on GitHub yet |
+| `git restore --staged README.md` | Unpicks a file but keeps the edits |
+
+Don't use `git clean`, `git reset --hard` or `git push --force` here. They can permanently delete work, and ignored files such as `planning/` have no copy on GitHub.
 
 On a new Mac, also set the name and private email that appear on commits. GitHub shows the address under Settings → Emails:
 
