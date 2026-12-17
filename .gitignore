@@ -31,6 +31,8 @@ automations/personal/
 *.dump
 *.sql.gz
 *.csv
+*.pdf
+*.zip
 
 # Planning documents, handbooks, ZIP kit and archive, kept on this Mac only
 /planning/
