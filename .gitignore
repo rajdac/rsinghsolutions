@@ -23,6 +23,7 @@ __pycache__/
 
 # Private business material: paid files, customer data, workflow exports, backups
 products/private/
+assets/private/
 automations/private/
 automations/personal/
 /private/

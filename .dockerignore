@@ -23,6 +23,7 @@ __pycache__/
 *.docx
 planning/
 products/
+assets/
 automations/
 .claude/
 .agents/

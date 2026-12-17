@@ -124,8 +124,9 @@ beginer/
 │   ├── vitest.config.ts .......... ⏳ (M1) unit tests
 │   ├── playwright.config.ts ...... ⏳ (M1) browser tests at 375 and 1440 px
 │   ├── public/
-│   │   ├── brand/ (logo, monogram, og-image) ... ⏳ (M1)
-│   │   └── previews/ (sample pages only) ...... ⏳ (M3) never full paid files
+│   │   ├── brand/ ................ ✅ Empty; logo, monogram, og-image in M1
+│   │   ├── images/ ............... ✅ Empty; web-ready page images from M1
+│   │   └── previews/ ............. ✅ Empty; sample pages in M3, never full paid files
 │   ├── src/app/
 │   │   ├── layout.tsx ............ ✅ Fonts, metadata
 │   │   ├── globals.css ........... ✅ Brand tokens
@@ -194,8 +195,8 @@ beginer/
 │   ├── README.md ................. ✅ Rule: paid files live only in private/
 │   ├── manifest.json ............. ⏳ (M3) IDs, versions, checksums (no URLs)
 │   └── private/ .................. ✅🔒
-│       ├── B01/ B02/ F01/ ........ ⏳ (M3) Sources and PDFs
-│       └── T01/ T02/ ............. ⏳ (M4) Clean n8n exports, guides, sample data
+│       ├── B01/ B02/ F01/ ........ ✅🔒 Empty; sources and PDFs in M3
+│       └── T01/ T02/ ............. ✅🔒 Empty; M4: clean n8n exports, guides, sample data
 ├── automations/
 │   ├── README.md ................. ✅ What may be committed
 │   ├── n8n/README.md ............. ⏳ (M4) Workflow list, triggers, retry notes (no exports)
@@ -203,8 +204,10 @@ beginer/
 │   ├── private/ .................. ✅🔒 Site's own workflow exports
 │   └── personal/ ................. ✅🔒 Personal automations
 ├── assets/
-│   ├── branding/ ................. ⏳ (M1) Logo source files
-│   └── mockups/ .................. ⏳ (M1) Design screenshots
+│   ├── README.md ................. ✅ Which media goes where, sizes and names
+│   ├── branding/ ................. ✅ Empty; logo source files in M1
+│   ├── mockups/ .................. ✅ Empty; design screenshots in M1
+│   └── private/ .................. ✅🔒 images/ video/ audio/ marketing/ originals
 │
 │ ── Infrastructure and CI ────────────────────────────────────────────────
 ├── infra/

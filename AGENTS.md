@@ -52,7 +52,7 @@ Run the smallest useful check while working. Before every commit that changes co
 ## Safety
 
 - The GitHub repository is PUBLIC. Never commit credentials, .env files, customer or lead data, paid ebooks or templates, workflow exports or backups. Check the staged diff before every commit.
-- Paid files stay in products/private/ and exports in automations/private/. Use synthetic local test data.
+- Paid files stay in products/private/, large or original media in assets/private/ (see assets/README.md) and exports in automations/private/. Use synthetic local test data.
 - Ignored files have no copy on GitHub. Never run `git clean` or bulk-delete ignored files.
 - Build n8n workflows on the local n8n first. Touch the VPS n8n only in a separate test project, never existing workflows.
 - Razorpay is out of scope until stage P1. Use the test payment step in M5.

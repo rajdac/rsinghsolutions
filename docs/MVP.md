@@ -18,7 +18,7 @@
 |---|---|---|
 | Start date and focused hours per day | M0 | Open |
 | Transactional email provider | M4 | Open |
-| Private object storage and off-site backup target | M5 | Open |
+| Private object storage and off-site backup target | M5 | Open (under 10 GB expected; Cloudflare R2 includes 10 GB free per month, checked 17 Dec 2026) |
 | Booking tool and WhatsApp business number | M1 (links), M6 (live) | Open |
 | Analytics tool (no customer details) | M6 | Open |
 | Final titles and prices for B01, B02, T01, T02 | M3 | Open (working: ₹299, ₹399, ₹999, ₹1,499) |
