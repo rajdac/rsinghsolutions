@@ -8,7 +8,7 @@ This repository is public. Never commit secrets, `.env` files, customer data, pa
 
 - Node 26 (see `.nvmrc`) and pnpm 12.29.0 (pinned in `package.json`)
 - Docker Desktop with Compose, for local Postgres, Redis and Mailpit
-- Optional until M4: the local n8n at http://localhost:5678 (needs a rebuild, see docs/MVP.md)
+- Optional until M4: the local n8n at http://localhost:5678
 
 ## First run
 

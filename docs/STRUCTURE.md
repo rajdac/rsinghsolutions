@@ -67,7 +67,7 @@ beginer/
 │   ├── bugs/
 │   │   ├── README.md ............. ✅ How to trace a bug
 │   │   ├── BUG-TEMPLATE.md ....... ✅ Bug record template
-│   │   └── BUG-NNNN-*.md ......... ⏳ One per bug
+│   │   └── BUG-NNNN-*.md ......... ✅ One per bug (including BUG-0001)
 │   ├── decisions/
 │   │   └── 0001-public-repo.md ... ✅ Short decision records (public repo, Razorpay later, no Supabase)
 │   └── modules/ .................. ⏳ (after launch) one file per module

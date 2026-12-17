@@ -6,9 +6,10 @@
 - Start date: not set. Owner: Rajeev. No milestones accepted.
 - Verified 17 Dec: dependency install, preview at 375 and 1440 px, hot reload, lint, type check and build. `main` pushed to the public GitHub repo. Evidence is in the M0 file.
 - Installed: Superpowers and Playwright (Claude Code), Superpowers, Playwright CLI and its skill (Codex).
-- Not done: independent review, owner acceptance.
-- Blockers: the local n8n 2.40.6 crashes at start because a compiled module needs a rebuild; needed by M4.
-- Next: Codex reviews M0 independently, findings only.
+- Reviewed by Codex on 17 Dec. Its fixable findings are closed; details are in the M0 file.
+- Not done: VS Code extensions, ccusage check, draft product formats, owner acceptance. ESLint 10 plugin support is rechecked in M1.
+- Local n8n startup verified with empty data after BUG-0001 repair. Python runner unavailable.
+- Next: owner decides the three open M0 items, then accepts M0.
 
 ## Decisions needed
 

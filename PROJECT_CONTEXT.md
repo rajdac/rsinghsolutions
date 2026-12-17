@@ -12,7 +12,7 @@ The owner also wants hands-on experience developing, deploying and supporting th
 |---|---|
 | Workspace | Develop on the owner's Mac (Intel, 16 GB RAM) in the `beginer` folder. The name stays. |
 | Assistants | Claude Code and Codex both work in this same folder, one writer per file. Both are on entry plans, so keep sessions short and context small. |
-| Local tools | Node 26, pnpm (version pinned in package.json), Git, GitHub CLI, Docker 29.10.2. A local n8n is installed on the Mac but needs a rebuild before it starts. |
+| Local tools | Node 26, pnpm (version pinned in package.json), Git, GitHub CLI, Docker 29.10.2. Local n8n 2.40.6 passed a clean startup check on 17 Dec. |
 | Repository | `rajdac/rsinghsolutions` on GitHub, **public** (free plan). Connected to this folder as `origin`. See "Public repository rules" below. |
 | VPS | Bluehost Ubuntu 24.04, 4 vCPU, 8 GB RAM, 200 GB, reachable. Runs Docker, Coolify, n8n (live, with its own PostgreSQL) and Ollama (llama3.2:3b). Measure free memory before adding workloads. Preserve existing services. |
 | Domain | rsinghsolutions.com is active but serves no site yet. DNS is on Cloudflare. |
@@ -48,7 +48,7 @@ One assistant builds, the other reviews. Tools, versions and reasons are in [doc
 
 ## Current status (17 December 2026)
 
-Planning is complete and M0 is in progress. The workspace, Next.js scaffold, ignore rules, starter docs and plugin settings exist. The site installs, previews, lints and builds, the public repo is connected, the M0 tools are installed, and both assistants pass the fresh-session check. Still to do in M0: independent review and owner acceptance. Check [docs/MVP.md](docs/MVP.md) for the live status.
+Planning is complete and M0 is in progress. The workspace, Next.js scaffold, ignore rules, starter docs and plugin settings exist. The site installs, previews, lints and builds, the public repo is connected, the M0 tools are installed, and both assistants pass the fresh-session check. Still to do in M0: VS Code extensions, a ccusage check, draft product formats and owner acceptance. Check [docs/MVP.md](docs/MVP.md) for the live status.
 
 ## How to resume with Claude Code or Codex
 

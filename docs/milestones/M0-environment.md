@@ -12,7 +12,7 @@ Start in the beginer root. Inspect existing files and remotes before creating an
 
 | Day | Action | Evidence |
 |---|---|---|
-| 1 | Verify shared instructions, Node, pnpm, Docker, local n8n and Git. Measure VPS resources. Choose the email provider. | Clean local run, decisions list updated and baseline measurements. |
+| 1 | Verify shared instructions, Node, pnpm, Docker, local n8n and Git. Measure VPS resources. (The email provider is chosen in M4, see MVP.md.) | Clean local run, decisions list updated and baseline measurements. |
 | 2 | Scaffold apps/web, confirm product formats and verify the local preview and shared handoff. | Preview on phone and desktop. |
 
 ## Tasks
@@ -20,7 +20,8 @@ Start in the beginer root. Inspect existing files and remotes before creating an
 - [x] Check Node 26, npm, pnpm, Git identity, Docker Desktop and Compose in a normal shell. Record actual versions and free space. Diagnostic commands: `pwd`, `git --version`, `git status --short --branch`, `node --version`, `pnpm --version`, `python3 --version`, `docker version`, `docker compose version`, `docker context show`, `df -h .`
 - [ ] Verify VS Code extensions, selected skills and the same project path in both assistants. Keep secrets and paid files out of Git. Owner-requested tools (see the skills section of planning/full_details.html): team plugins Superpowers and Playwright at project scope (others in M1, as required, owner approves each install); Playwright CLI skill and Superpowers for Codex; ccusage; Headroom last, after the basic setup works.
 - [x] Verify the existing pnpm workspace and apps/web. Review ignore rules, local variables and the initial commit. Create or confirm the public GitHub repo rajdac/rsinghsolutions, then connect it as origin.
-- [ ] Check VPS free memory, swap and disk without changing existing services. Confirm the local n8n opens at localhost:5678. Confirm draft product formats. Payment onboarding is deferred to P1.
+- [x] Check VPS free memory, swap and disk without changing existing services. Confirm the local n8n responds at localhost:5678.
+- [ ] Confirm draft product formats. Payment onboarding is deferred to P1.
 
 ## Acceptance tests
 
@@ -30,14 +31,14 @@ Start in the beginer root. Inspect existing files and remotes before creating an
 
 ## Review and Git checkpoint
 
-- [ ] Review the diff and test evidence independently. Record failures and skipped checks.
+- [x] Review the diff and test evidence independently. Record failures and skipped checks.
 - [ ] Record owner acceptance with name and date. Keep the milestone open if required checks fail.
 - [x] Stage reviewed paths only. Suggested checkpoint message: `chore: establish shared workspace and local preview`. Record the actual commit SHA from `git rev-parse HEAD`.
 - [ ] Update [MVP progress](../MVP.md) with status, evidence, blockers and next action.
 
 **Evidence record**
 
-- Owner and reviewer: pending
+- Owner: Rajeev. Reviewer: Codex, 17 Dec 2026, findings only
 - Test results, 17 Dec 2026 (Claude Code, owner's Mac):
 
 | Check | Result |
@@ -50,7 +51,7 @@ Start in the beginer root. Inspect existing files and remotes before creating an
 | Preview at localhost:3000 | Pass at 375 and 1440 px, no sideways scroll, no console errors. Emulated phone width, not a real phone |
 | Hot reload | Pass. Heading changed without a page reload, then restored |
 | Compose file | Valid with the local `.env`. Containers not started |
-| Local n8n 2.40.6 | Fail. Tested with an empty temporary data folder, so existing workflows were not opened. It stops with "Could not initialize the vm expression engine" (isolated-vm). Its compiled part looks for libllhttp.9.4, which is no longer on this Mac; rebuilding that module is the likely fix |
+| Local n8n 2.40.6 | Pass after BUG-0001 repair, empty temporary profile. Readiness ok and editor HTTP 200 on loopback. Python runner unavailable |
 | Secret and private-file scan | Pass. No secrets or private files in the commit; planning/, .env files and private folders are ignored. The VPS n8n address was removed from two docs |
 | GitHub remote match | Pass. `main` at `2b0b3a4` on the Mac and on the public repo. History scanned for secrets before the push |
 | Claude plugins | superpowers 7.0.2 and playwright installed at project scope; Playwright server connects. Codex has superpowers 7.1.0 |
@@ -58,9 +59,12 @@ Start in the beginer root. Inspect existing files and remotes before creating an
 | Fresh Claude Code session, Terminal | Pass on the Claude Pro plan (Sonnet). Named M0, DEV-001 and W01 correctly, and Superpowers skills loaded. An earlier run on a free non-Claude model got W01 wrong, so the Mac was switched back to the Claude plan |
 | Fresh Codex session | Pass, as reported by the owner. Named M0, DEV-001 and W01 correctly from MVP.md, the M0 file and FEATURES.md |
 | VPS capacity (run by the owner, read-only) | 1.9 of 7.8 GiB memory used, 5.9 GiB available, swap almost unused, 173 GB disk free. One idle snapshot; Ollama under load not measured |
+| Independent review (Codex) | Six findings, none high. Fixed: saved sign-in files now ignored, email provider set to M4, handoff updated. Open: the three items below. Build, lint, preview, Docker and VPS results were reviewed from this record, not rerun |
+| VS Code extensions | 3 of 10 recommended are installed: Claude Code, Python, Pylance. Missing: ESLint, Prettier, Tailwind CSS, Codex (openai.chatgpt), Playwright, YAML, GitHub Actions |
 
-- Not run: independent review.
-- Open issues and retest date: local n8n crash (before M4); ESLint 10 plugin support (M1). Dates to be set by owner.
+- Not run: ccusage.
+- Open before acceptance: VS Code extensions, ccusage and draft product formats, each needing an owner decision.
+- Open issue for M1: the newest eslint-plugin-react, jsx-a11y and import releases do not list ESLint 10 (npm checked 17 Dec 2026). Lint works today. Recheck at the start of M1; moving to ESLint 9 is the fallback.
 - Approval and date: pending
 - Commit SHA: baseline `3eea8918b5e12dc467fb2d9c141afaeebb964241` (first push at `2b0b3a4`)
 

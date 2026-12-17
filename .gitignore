@@ -40,5 +40,8 @@ automations/personal/
 ~$*
 
 .DS_Store
-# Playwright CLI output (may contain credentials)
+# Playwright output and saved sign-ins (may contain credentials)
 .playwright-cli/
+.auth/
+auth.json
+storage-state*.json
