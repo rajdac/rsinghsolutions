@@ -55,7 +55,7 @@ Start in the beginer root. Inspect existing files and remotes before creating an
 | GitHub remote match | Pass. `main` at `2b0b3a4` on the Mac and on the public repo. History scanned for secrets before the push |
 | Claude plugins | superpowers 7.0.2 and playwright installed at project scope; Playwright server connects |
 | Playwright CLI 0.1.26 | Pass. Opened the local preview at 375 px and read the heading |
-| Fresh Claude Code session | Failed to start from the terminal: sign-in error (401) with the custom model settings on this Mac. Retest in a new app session |
+| Fresh Claude Code session, Terminal | Partial. It starts, and named M0 and DEV-001 correctly, but described W01 wrongly. It ran on a free non-Claude model set in the Mac's Claude settings. An earlier 401 came from how the test was launched, not from Terminal. Retest on a Claude model |
 
 - Not run: VPS measurements, fresh session in each assistant, independent review.
 - Open issues and retest date: local n8n crash (before M4); ESLint 10 plugin support (M1). Dates to be set by owner.
