@@ -17,6 +17,7 @@ Requires owner-authorized GitHub, Coolify and Cloudflare access plus a known-goo
 ## Tasks
 
 - [ ] Carried over from M0: measure VPS memory again while Ollama is answering, read-only. Confirm the BUG-0002 fixes in a full image build and a live CI run.
+- [ ] With owner approval, run a short, gentle load test on the staging site and record requests per second, response time and memory. Baseline on the owner's Mac, 17 Dec 2026, placeholder page, test tool on the same machine: about 2,000 requests per second, 99% answered within 35 ms.
 - [ ] Review CI configuration, Linux target, Docker build context and exclusions. Build and smoke-test the merged commit before publishing the private image.
 - [ ] Record GHCR digest and configure read-only registry access in Coolify. Use isolated staging credentials, data and recipients.
 - [ ] Configure staging DNS, TLS, access restrictions and health probe. Rehearse switching between two known images.
