@@ -54,7 +54,7 @@ Start in the beginer root. Inspect existing files and remotes before creating an
 | Secret and private-file scan | Pass. No secrets or private files in the commit; planning/, .env files and private folders are ignored. The VPS n8n address was removed from two docs |
 
 - Not run: VPS measurements, GitHub remote match, fresh session in each assistant, independent review.
-- Open issues and retest date: GitHub repo not publicly visible; local n8n crash (before M4); ESLint 10 plugin support (M1). Dates to be set by owner.
+- Open issues and retest date: local n8n crash (before M4); ESLint 10 plugin support (M1). Dates to be set by owner.
 - Approval and date: pending
 - Commit SHA: baseline `3eea8918b5e12dc467fb2d9c141afaeebb964241` (local, not pushed)
 
