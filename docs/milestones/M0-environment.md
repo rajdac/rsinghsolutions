@@ -18,10 +18,10 @@ Start in the beginer root. Inspect existing files and remotes before creating an
 ## Tasks
 
 - [x] Check Node 26, npm, pnpm, Git identity, Docker Desktop and Compose in a normal shell. Record actual versions and free space. Diagnostic commands: `pwd`, `git --version`, `git status --short --branch`, `node --version`, `pnpm --version`, `python3 --version`, `docker version`, `docker compose version`, `docker context show`, `df -h .`
-- [ ] Verify VS Code extensions, selected skills and the same project path in both assistants. Keep secrets and paid files out of Git. Owner-requested tools (see the skills section of planning/full_details.html): team plugins Superpowers and Playwright at project scope (others in M1, as required, owner approves each install); Playwright CLI skill and Superpowers for Codex; ccusage; Headroom last, after the basic setup works.
+- [x] Verify VS Code extensions, selected skills and the same project path in both assistants. Keep secrets and paid files out of Git. Owner-requested tools (see the skills section of planning/full_details.html): team plugins Superpowers and Playwright at project scope (others in M1, as required, owner approves each install); Playwright CLI skill and Superpowers for Codex; ccusage; Headroom last, after the basic setup works.
 - [x] Verify the existing pnpm workspace and apps/web. Review ignore rules, local variables and the initial commit. Create or confirm the public GitHub repo rajdac/rsinghsolutions, then connect it as origin.
 - [x] Check VPS free memory, swap and disk without changing existing services. Confirm the local n8n responds at localhost:5678.
-- [ ] Confirm draft product formats. Payment onboarding is deferred to P1.
+- [x] Confirm draft product formats. Payment onboarding is deferred to P1.
 
 ## Acceptance tests
 
@@ -59,11 +59,12 @@ Start in the beginer root. Inspect existing files and remotes before creating an
 | Fresh Claude Code session, Terminal | Pass on the Claude Pro plan (Sonnet). Named M0, DEV-001 and W01 correctly, and Superpowers skills loaded. An earlier run on a free non-Claude model got W01 wrong, so the Mac was switched back to the Claude plan |
 | Fresh Codex session | Pass, as reported by the owner. Named M0, DEV-001 and W01 correctly from MVP.md, the M0 file and FEATURES.md |
 | VPS capacity (run by the owner, read-only) | 1.9 of 7.8 GiB memory used, 5.9 GiB available, swap almost unused, 173 GB disk free. One idle snapshot; Ollama under load not measured |
-| Independent review (Codex) | Six findings, none high. Fixed: saved sign-in files now ignored, email provider set to M4, handoff updated. Open: the three items below. Build, lint, preview, Docker and VPS results were reviewed from this record, not rerun |
-| VS Code extensions | 3 of 10 recommended are installed: Claude Code, Python, Pylance. Missing: ESLint, Prettier, Tailwind CSS, Codex (openai.chatgpt), Playwright, YAML, GitHub Actions |
+| Independent review (Codex) | Six findings, none high. Fixed: saved sign-in files now ignored, email provider set to M4, handoff updated. The remaining owner items were closed the same day. Build, lint, preview, Docker and VPS results were reviewed from this record, not rerun |
+| VS Code extensions | Claude Code, Python, Pylance, ESLint, Prettier and Tailwind CSS installed. Codex, Playwright, YAML and GitHub Actions extensions wait until needed |
+| ccusage 20.1.3 | Pass. Reports usage for both Claude Code and Codex |
+| Draft product formats | Confirmed by owner, see products/README.md |
 
-- Not run: ccusage.
-- Open before acceptance: VS Code extensions, ccusage and draft product formats, each needing an owner decision.
+- Deferred: Headroom (tried last, only if plans run out) and VPS memory under Ollama load (before M2).
 - Open issue for M1: the newest eslint-plugin-react, jsx-a11y and import releases do not list ESLint 10 (npm checked 17 Dec 2026). Lint works today. Recheck at the start of M1; moving to ESLint 9 is the fallback.
 - Approval and date: pending
 - Commit SHA: baseline `3eea8918b5e12dc467fb2d9c141afaeebb964241` (first push at `2b0b3a4`)

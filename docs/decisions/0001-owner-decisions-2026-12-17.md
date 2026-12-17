@@ -12,3 +12,4 @@ Decided by Rajeev.
 | planning/full_details.html is the master plan | Plan changes go there; it stays local, out of Git |
 | No Supabase, Vercel or n8n Cloud | Everything self-hosted on the existing VPS |
 | Hermes Agent is a candidate for M16, not the MVP | Evaluate after launch |
+| Draft product formats: PDF for B01, B02, F01; ZIP (workflow file, setup guide, sample data) for T01, T02 | M3 and M4 build to these formats |
