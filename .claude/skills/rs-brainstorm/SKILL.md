@@ -43,6 +43,18 @@ Reread it as a builder who missed the conversation and close the gaps. Then ask 
 
 Add a docs/decisions/ record only when the choice is hard to reverse, would surprise a later reader and had a real alternative.
 
-After approval, write the plan (Superpowers writing-plans) and build with rs-feature.
+## Large projects
+
+Use the full method when the work is too big for one session or one page, such as scaling past the VPS, complex RAG or a move to AWS or Azure. Check the trigger in the S1 backlog (docs/ROADMAP.md) first, with measurements.
+
+1. Write the destination and keep a decision map in the design document: decided, still open, not yet clear, out of scope. Settle one open decision per session.
+2. Research facts from current official sources and prototype the riskiest part first.
+3. Write the full design, adding cost per month, security and data access, migration steps, rollback, and how success is measured against today's system.
+4. Have the other assistant read it as the builder and list what is missing. Then ask the owner to approve it.
+5. Split it into milestones that each leave a working system.
+
+## After approval
+
+Write the plan (Superpowers writing-plans) and build with rs-feature.
 
 Ideas adapted from Superpowers brainstorming (obra/superpowers) and Matt Pocock's grilling, domain-modeling and prototype skills (mattpocock/skills), both MIT.
