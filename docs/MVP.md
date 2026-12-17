@@ -2,21 +2,18 @@
 
 ## Current
 
-- Active: [M0 · Development environment](milestones/M0-environment.md) · DEV-001 · In progress
-- Start date: not set. Owner: Rajeev. No milestones accepted.
-- Verified 17 Dec: dependency install, preview at 375 and 1440 px, hot reload, lint, type check and build. `main` pushed to the public GitHub repo. Evidence is in the M0 file.
-- Installed: Superpowers and Playwright (Claude Code), Superpowers, Playwright CLI and its skill (Codex).
-- Reviewed by Codex on 17 Dec. Its fixable findings are closed; details are in the M0 file.
-- Not done: owner acceptance and the start date. ESLint 10 plugin support is rechecked in M1.
-- Codex code review: no blocking defects; its three template findings are fixed (BUG-0002).
-- Local n8n startup verified with empty data after BUG-0001 repair. Python runner unavailable.
-- Next: owner accepts M0.
+- Active: [M1 · Website frontend](milestones/M1-frontend.md) · W01–W06 · not started
+- M0 accepted by Rajeev on 17 Dec 2026, tag `m0-accepted`. Evidence and lessons are in the [M0 file](milestones/M0-environment.md). Anything M0 turns out to need later is added as new work.
+- Start date: 17 Dec 2026, five focused hours a day. Owner: Rajeev.
+- Works now: local preview, lint, type check, build, GitHub, local n8n, and both assistants with their skills.
+- Known limits: ESLint 10 plugin support and a real phone preview are checked in M1. Python runner for local n8n unavailable. VPS not load tested (M2). Files that are not on GitHub have no second copy yet.
+- Next: in a new session, use rs-brainstorm for W01 (homepage), then build on a branch.
 
 ## Decisions needed
 
 | Decision | Needed by | Status |
 |---|---|---|
-| Start date and focused hours per day | M0 | Open |
+| Start date and focused hours per day | M0 | Done: 17 Dec 2026, five hours |
 | Transactional email provider | M4 | Open |
 | Private object storage and off-site backup target | M5 | Open (up to 50 GB expected. Cloudflare R2: 10 GB free per month, then $0.0185 per GB from January 2027, so about $0.74 a month for 50 GB; checked 17 Dec 2026) |
 | Booking tool and WhatsApp business number | M1 (links), M6 (live) | Open |
@@ -30,8 +27,8 @@ Settled on 17 Dec 2026: keep the `beginer` folder; use Claude Code and Codex in 
 
 | Milestone | State | Checkpoint |
 |---|---|---|
-| [M0 · Development environment](milestones/M0-environment.md) | Current · in progress | — |
-| [M1 · Website frontend](milestones/M1-frontend.md) | Pending | — |
+| [M0 · Development environment](milestones/M0-environment.md) | Accepted 17 Dec 2026 | `m0-accepted` |
+| [M1 · Website frontend](milestones/M1-frontend.md) | Current · not started | — |
 | [M2 · Private staging](milestones/M2-staging.md) | Pending | — |
 | [M3 · Digital books and free resource](milestones/M3-products.md) | Pending | — |
 | [M4 · Core n8n automation](milestones/M4-automation.md) | Pending | — |

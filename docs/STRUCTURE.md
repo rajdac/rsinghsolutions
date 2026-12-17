@@ -63,7 +63,7 @@ beginer/
 │   │   └── RELEASE-TEMPLATE.md ... ⏳ (M2) Digest, SHA, checks, approval per release
 │   ├── log/
 │   │   ├── README.md ............. ✅ How to log each finished task
-│   │   └── YYYY-MM-DD.md ......... ⏳ One file per working day (from M0)
+│   │   └── YYYY-MM-DD.md ......... ✅ One file per working day (from M0)
 │   ├── bugs/
 │   │   ├── README.md ............. ✅ How to trace a bug
 │   │   ├── BUG-TEMPLATE.md ....... ✅ Bug record template
@@ -233,7 +233,7 @@ beginer/
 └── node_modules/ ................. ✅🔒 pnpm store (rerun pnpm install)
 ```
 
-## Plugins and tools (install in M0 after go-ahead)
+## Plugins and tools (M0 set installed, the rest after go-ahead)
 - Claude Code, project scope: superpowers and playwright in M0; feature-dev, frontend-design and code-review in M1 (`@claude-plugins-official`).
 - Codex: Superpowers (Codex Plugins screen), Playwright CLI skill (.agents/skills), built-in /review.
 - Both: `npx ccusage@latest` / `npx @ccusage/codex@latest` for plan usage; Headroom last.

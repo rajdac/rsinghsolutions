@@ -48,7 +48,7 @@ One assistant builds, the other reviews. Tools, versions and reasons are in [doc
 
 ## Current status (17 December 2026)
 
-Planning is complete and M0 is in progress. The workspace, Next.js scaffold, ignore rules, starter docs and plugin settings exist. The site installs, previews, lints and builds, the public repo is connected, the M0 tools are installed, and both assistants pass the fresh-session check. Still to do in M0: owner acceptance. Check [docs/MVP.md](docs/MVP.md) for the live status.
+M0 was accepted on 17 December 2026 (tag `m0-accepted`) and M1 is next. The workspace, Next.js scaffold, ignore rules, starter docs and plugin settings exist. The site installs, previews, lints and builds, the public repo is connected, the M0 tools are installed, and both assistants pass the fresh-session check. Check [docs/MVP.md](docs/MVP.md) for the live status.
 
 ## How to resume with Claude Code or Codex
 
@@ -65,7 +65,7 @@ Open the same `beginer` root. [CLAUDE.md](CLAUDE.md) imports [AGENTS.md](AGENTS.
 
 ## What must work in the first release
 
-The target is **one development MVP across seven milestones, 21 working days and roughly 105 focused hours**. Use this as a planning budget. The plan has no start date yet; record one in MVP.md when M0 starts. Day 21 is a release decision, subject to evidence and owner approval.
+The target is **one development MVP across seven milestones, 21 working days and roughly 105 focused hours**. Use this as a planning budget. The start date is 17 December 2026. Day 21 is a release decision, subject to evidence and owner approval.
 
 | Milestone | Days | Outcome |
 |---|---|---|

@@ -32,9 +32,9 @@ Start in the beginer root. Inspect existing files and remotes before creating an
 ## Review and Git checkpoint
 
 - [x] Review the diff and test evidence independently. Record failures and skipped checks.
-- [ ] Record owner acceptance with name and date. Keep the milestone open if required checks fail.
+- [x] Record owner acceptance with name and date. Keep the milestone open if required checks fail.
 - [x] Stage reviewed paths only. Suggested checkpoint message: `chore: establish shared workspace and local preview`. Record the actual commit SHA from `git rev-parse HEAD`.
-- [ ] Update [MVP progress](../MVP.md) with status, evidence, blockers and next action.
+- [x] Update [MVP progress](../MVP.md) with status, evidence, blockers and next action.
 
 **Evidence record**
 
@@ -68,8 +68,8 @@ Start in the beginer root. Inspect existing files and remotes before creating an
 
 - Deferred: Headroom (tried last, only if plans run out) and VPS memory under Ollama load (before M2).
 - Open issue for M1: the newest eslint-plugin-react, jsx-a11y and import releases do not list ESLint 10 (npm checked 17 Dec 2026). Lint works today. Recheck at the start of M1; moving to ESLint 9 is the fallback.
-- Approval and date: pending
-- Commit SHA: baseline `3eea8918b5e12dc467fb2d9c141afaeebb964241` (first push at `2b0b3a4`)
+- Approval and date: accepted by Rajeev, 17 Dec 2026, 22:34 IST, in the project thread: "i accept M0 for now. but as need arises we will add". Later additions are new commits; the tag does not move.
+- Commit SHA: baseline `3eea8918b5e12dc467fb2d9c141afaeebb964241` (first push at `2b0b3a4`). Accepted state: tag `m0-accepted`
 
 ## Lessons
 
