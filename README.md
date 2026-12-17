@@ -26,6 +26,20 @@ docker compose -f compose.local.yaml up -d    # Postgres 5432, Redis 6379, Mailp
 docker compose -f compose.local.yaml down
 ```
 
+## Sign in to GitHub (once per Mac)
+
+```sh
+brew install gh                    # GitHub's command-line tool
+gh auth login --hostname github.com --git-protocol https --web
+gh auth status                     # shows the signed-in account
+```
+
+1. Answer Yes if it asks to authenticate Git with your GitHub credentials. This lets `git push` work.
+2. Terminal shows a one-time code and opens GitHub in the browser. Type the code there and click Continue.
+3. Check that the page names GitHub CLI and the right account, then click Authorize.
+
+Only enter a code shown in your own Terminal, from a command you just ran. Never use a code someone sends you, and never share yours. If the code expires, press Control+C and run the command again.
+
 ## Checks before every commit
 
 ```sh
