@@ -40,6 +40,26 @@ gh auth status                     # shows the signed-in account
 
 Only enter a code shown in your own Terminal, from a command you just ran. Never use a code someone sends you, and never share yours. If the code expires, press Control+C and run the command again.
 
+## Everyday Git
+
+Sign in first (above). VS Code uses the same Git and the same sign-in as the terminal, so set it up once.
+
+| Step | Terminal | VS Code (Source Control, Ctrl+Shift+G) |
+|---|---|---|
+| See what changed | `git status`, then `git diff` | Click a file under Changes |
+| Choose files to save | `git add README.md` | Click + next to the file |
+| Check what will be saved | `git diff --staged` | Click a file under Staged Changes |
+| Save a commit on this Mac | `git commit -m "docs: DEV-001 short summary"` | Type the message, click Commit |
+| Get changes from GitHub | `git pull` | ... menu → Pull |
+| Publish to GitHub (public) | `git push` | Sync Changes (pulls, then pushes) |
+
+On a new Mac, also set the name and private email that appear on commits. GitHub shows the address under Settings → Emails:
+
+```sh
+git config --global user.name "Your Name"
+git config --global user.email "ID+username@users.noreply.github.com"
+```
+
 ## Work with the assistants
 
 All three options read the same `AGENTS.md` and docs, so any of them can pick up the work. Start each session with: "Read Current in docs/MVP.md and tell me the next step."
